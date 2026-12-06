@@ -1,0 +1,2758 @@
+{
+  "settings": {
+    "useAdvancedFormatting": false,
+    "countType": "word",
+    "countConfig": {
+      "customSuffix": "w",
+      "$sessionCountType": "word"
+    },
+    "countType2": "none",
+    "countConfig2": {
+      "$sessionCountType": "word"
+    },
+    "countType3": "none",
+    "countConfig3": {
+      "$sessionCountType": "word"
+    },
+    "pipeSeparator": "|",
+    "abbreviateDescriptions": false,
+    "alignment": "inline",
+    "showSameCountsOnFolders": true,
+    "folderCountType": "word",
+    "folderCountConfig": {
+      "customSuffix": "w",
+      "$sessionCountType": "word"
+    },
+    "folderCountType2": "none",
+    "folderCountConfig2": {
+      "$sessionCountType": "word"
+    },
+    "folderCountType3": "none",
+    "folderCountConfig3": {
+      "$sessionCountType": "word"
+    },
+    "folderPipeSeparator": "|",
+    "folderAbbreviateDescriptions": false,
+    "folderAlignment": "inline",
+    "showSameCountsOnRoot": true,
+    "rootCountType": "word",
+    "rootCountConfig": {
+      "customSuffix": "w",
+      "$sessionCountType": "word"
+    },
+    "rootCountType2": "none",
+    "rootCountConfig2": {
+      "$sessionCountType": "word"
+    },
+    "rootCountType3": "none",
+    "rootCountConfig3": {
+      "$sessionCountType": "word"
+    },
+    "rootPipeSeparator": "|",
+    "rootAbbreviateDescriptions": false,
+    "showAdvanced": false,
+    "labelOpacity": 0.75,
+    "wordsPerMinute": 265,
+    "charsPerMinute": 500,
+    "wordsPerPage": 300,
+    "charsPerPage": 1500,
+    "charsPerPageIncludesWhitespace": false,
+    "characterCountType": "AllCharacters",
+    "pageCountType": "ByWords",
+    "includeDirectories": "",
+    "excludeComments": false,
+    "excludeCodeBlocks": false,
+    "excludeNonVisibleLinkPortions": false,
+    "excludeFootnotes": false,
+    "momentDateFormat": "",
+    "debugMode": false
+  },
+  "cachedCounts": {
+    "SISTEMA RPG/Ideias pro sistema.md": {
+      "isCountable": true,
+      "targetNodeType": "file",
+      "noteCount": 0,
+      "wordCount": 0,
+      "wordCountTowardGoal": 0,
+      "wordGoal": 0,
+      "pageCount": 0,
+      "characterCount": 0,
+      "nonWhitespaceCharacterCount": 0,
+      "newlineCount": 0,
+      "readingTimeInMinutes": 0,
+      "linkCount": 0,
+      "embedCount": 0,
+      "aliases": [],
+      "createdDate": 1796584170240,
+      "modifiedDate": 1793228075617,
+      "sizeInBytes": 105,
+      "sessionStart": {
+        "noteCount": 0,
+        "pageCount": 0,
+        "wordCount": 0,
+        "characterCount": 0,
+        "nonWhitespaceCharacterCount": 0,
+        "newlineCount": 0
+      }
+    },
+    "Sessões/Sessão 3 - O Que os Mortos Deixaram.md": {
+      "isCountable": true,
+      "targetNodeType": "file",
+      "noteCount": 0,
+      "wordCount": 0,
+      "wordCountTowardGoal": 0,
+      "wordGoal": 0,
+      "pageCount": 0,
+      "characterCount": 0,
+      "nonWhitespaceCharacterCount": 0,
+      "newlineCount": 0,
+      "readingTimeInMinutes": 0,
+      "linkCount": 0,
+      "embedCount": 0,
+      "aliases": [],
+      "createdDate": 1796584170242,
+      "modifiedDate": 1773608556422,
+      "sizeInBytes": 7518,
+      "sessionStart": {
+        "noteCount": 0,
+        "pageCount": 0,
+        "wordCount": 0,
+        "characterCount": 0,
+        "nonWhitespaceCharacterCount": 0,
+        "newlineCount": 0
+      }
+    },
+    "Sessões/Sessão 4 - O Peso do que está por vir.md": {
+      "isCountable": true,
+      "targetNodeType": "file",
+      "noteCount": 0,
+      "wordCount": 0,
+      "wordCountTowardGoal": 0,
+      "wordGoal": 0,
+      "pageCount": 0,
+      "characterCount": 0,
+      "nonWhitespaceCharacterCount": 0,
+      "newlineCount": 0,
+      "readingTimeInMinutes": 0,
+      "linkCount": 0,
+      "embedCount": 0,
+      "aliases": [],
+      "createdDate": 1796584170242,
+      "modifiedDate": 1773610398912,
+      "sizeInBytes": 5110,
+      "sessionStart": {
+        "noteCount": 0,
+        "pageCount": 0,
+        "wordCount": 0,
+        "characterCount": 0,
+        "nonWhitespaceCharacterCount": 0,
+        "newlineCount": 0
+      }
+    },
+    "Sessões/Sessão 2 - Bem vestidos, Mal intencionados.md": {
+      "isCountable": true,
+      "targetNodeType": "file",
+      "noteCount": 0,
+      "wordCount": 0,
+      "wordCountTowardGoal": 0,
+      "wordGoal": 0,
+      "pageCount": 0,
+      "characterCount": 0,
+      "nonWhitespaceCharacterCount": 0,
+      "newlineCount": 0,
+      "readingTimeInMinutes": 0,
+      "linkCount": 0,
+      "embedCount": 0,
+      "aliases": [],
+      "createdDate": 1796584170242,
+      "modifiedDate": 1773606095739,
+      "sizeInBytes": 7124,
+      "sessionStart": {
+        "noteCount": 0,
+        "pageCount": 0,
+        "wordCount": 0,
+        "characterCount": 0,
+        "nonWhitespaceCharacterCount": 0,
+        "newlineCount": 0
+      }
+    },
+    "Sessões/Sessão 1 - O Sedimento.md": {
+      "isCountable": true,
+      "targetNodeType": "file",
+      "noteCount": 0,
+      "wordCount": 0,
+      "wordCountTowardGoal": 0,
+      "wordGoal": 0,
+      "pageCount": 0,
+      "characterCount": 0,
+      "nonWhitespaceCharacterCount": 0,
+      "newlineCount": 0,
+      "readingTimeInMinutes": 0,
+      "linkCount": 0,
+      "embedCount": 0,
+      "aliases": [],
+      "createdDate": 1796584170241,
+      "modifiedDate": 1773604421843,
+      "sizeInBytes": 4957,
+      "sessionStart": {
+        "noteCount": 0,
+        "pageCount": 0,
+        "wordCount": 0,
+        "characterCount": 0,
+        "nonWhitespaceCharacterCount": 0,
+        "newlineCount": 0
+      }
+    },
+    "Sessões/Sessão 0 - Primeiros Passos.md": {
+      "isCountable": true,
+      "targetNodeType": "file",
+      "noteCount": 0,
+      "wordCount": 0,
+      "wordCountTowardGoal": 0,
+      "wordGoal": 0,
+      "pageCount": 0,
+      "characterCount": 0,
+      "nonWhitespaceCharacterCount": 0,
+      "newlineCount": 0,
+      "readingTimeInMinutes": 0,
+      "linkCount": 0,
+      "embedCount": 0,
+      "aliases": [],
+      "createdDate": 1796584170241,
+      "modifiedDate": 1773428444234,
+      "sizeInBytes": 9640,
+      "sessionStart": {
+        "noteCount": 0,
+        "pageCount": 0,
+        "wordCount": 0,
+        "characterCount": 0,
+        "nonWhitespaceCharacterCount": 0,
+        "newlineCount": 0
+      }
+    },
+    "Sessão do RPG/Sessão 1 - 'Unidos então pelo Destino'.md": {
+      "isCountable": true,
+      "targetNodeType": "file",
+      "noteCount": 0,
+      "wordCount": 0,
+      "wordCountTowardGoal": 0,
+      "wordGoal": 0,
+      "pageCount": 0,
+      "characterCount": 0,
+      "nonWhitespaceCharacterCount": 0,
+      "newlineCount": 0,
+      "readingTimeInMinutes": 0,
+      "linkCount": 0,
+      "embedCount": 0,
+      "aliases": [],
+      "createdDate": 1796584170241,
+      "modifiedDate": 1796571674503,
+      "sizeInBytes": 0,
+      "sessionStart": {
+        "noteCount": 0,
+        "pageCount": 0,
+        "wordCount": 0,
+        "characterCount": 0,
+        "nonWhitespaceCharacterCount": 0,
+        "newlineCount": 0
+      }
+    },
+    "Ideias para o RPG/Pilares do RPG.md": {
+      "isCountable": true,
+      "targetNodeType": "file",
+      "noteCount": 0,
+      "wordCount": 0,
+      "wordCountTowardGoal": 0,
+      "wordGoal": 0,
+      "pageCount": 0,
+      "characterCount": 0,
+      "nonWhitespaceCharacterCount": 0,
+      "newlineCount": 0,
+      "readingTimeInMinutes": 0,
+      "linkCount": 0,
+      "embedCount": 0,
+      "aliases": [],
+      "createdDate": 1796584170233,
+      "modifiedDate": 1772842261447,
+      "sizeInBytes": 10782,
+      "sessionStart": {
+        "noteCount": 0,
+        "pageCount": 0,
+        "wordCount": 0,
+        "characterCount": 0,
+        "nonWhitespaceCharacterCount": 0,
+        "newlineCount": 0
+      }
+    },
+    "Ideias para o RPG/Sociedade Alucard.md": {
+      "isCountable": true,
+      "targetNodeType": "file",
+      "noteCount": 0,
+      "wordCount": 0,
+      "wordCountTowardGoal": 0,
+      "wordGoal": 0,
+      "pageCount": 0,
+      "characterCount": 0,
+      "nonWhitespaceCharacterCount": 0,
+      "newlineCount": 0,
+      "readingTimeInMinutes": 0,
+      "linkCount": 0,
+      "embedCount": 0,
+      "aliases": [],
+      "createdDate": 1796584170233,
+      "modifiedDate": 1779152680261,
+      "sizeInBytes": 9054,
+      "sessionStart": {
+        "noteCount": 0,
+        "pageCount": 0,
+        "wordCount": 0,
+        "characterCount": 0,
+        "nonWhitespaceCharacterCount": 0,
+        "newlineCount": 0
+      }
+    },
+    "Ideias para o RPG/Inferno.md": {
+      "isCountable": true,
+      "targetNodeType": "file",
+      "noteCount": 0,
+      "wordCount": 0,
+      "wordCountTowardGoal": 0,
+      "wordGoal": 0,
+      "pageCount": 0,
+      "characterCount": 0,
+      "nonWhitespaceCharacterCount": 0,
+      "newlineCount": 0,
+      "readingTimeInMinutes": 0,
+      "linkCount": 0,
+      "embedCount": 0,
+      "aliases": [],
+      "createdDate": 1796584170233,
+      "modifiedDate": 1772843271415,
+      "sizeInBytes": 18930,
+      "sessionStart": {
+        "noteCount": 0,
+        "pageCount": 0,
+        "wordCount": 0,
+        "characterCount": 0,
+        "nonWhitespaceCharacterCount": 0,
+        "newlineCount": 0
+      }
+    },
+    "Ideias para o RPG/Cadaver do São Sagrado.md": {
+      "isCountable": true,
+      "targetNodeType": "file",
+      "noteCount": 0,
+      "wordCount": 0,
+      "wordCountTowardGoal": 0,
+      "wordGoal": 0,
+      "pageCount": 0,
+      "characterCount": 0,
+      "nonWhitespaceCharacterCount": 0,
+      "newlineCount": 0,
+      "readingTimeInMinutes": 0,
+      "linkCount": 0,
+      "embedCount": 0,
+      "aliases": [],
+      "createdDate": 1796584170232,
+      "modifiedDate": 1772841377691,
+      "sizeInBytes": 4429,
+      "sessionStart": {
+        "noteCount": 0,
+        "pageCount": 0,
+        "wordCount": 0,
+        "characterCount": 0,
+        "nonWhitespaceCharacterCount": 0,
+        "newlineCount": 0
+      }
+    },
+    "Ideias para o RPG/1945 - O Ultimo Ato Divino.md": {
+      "isCountable": true,
+      "targetNodeType": "file",
+      "noteCount": 0,
+      "wordCount": 0,
+      "wordCountTowardGoal": 0,
+      "wordGoal": 0,
+      "pageCount": 0,
+      "characterCount": 0,
+      "nonWhitespaceCharacterCount": 0,
+      "newlineCount": 0,
+      "readingTimeInMinutes": 0,
+      "linkCount": 0,
+      "embedCount": 0,
+      "aliases": [],
+      "createdDate": 1796584170232,
+      "modifiedDate": 1772842282131,
+      "sizeInBytes": 7610,
+      "sessionStart": {
+        "noteCount": 0,
+        "pageCount": 0,
+        "wordCount": 0,
+        "characterCount": 0,
+        "nonWhitespaceCharacterCount": 0,
+        "newlineCount": 0
+      }
+    },
+    "Ideias para o RPG/1687 - Presente.md": {
+      "isCountable": true,
+      "targetNodeType": "file",
+      "noteCount": 0,
+      "wordCount": 0,
+      "wordCountTowardGoal": 0,
+      "wordGoal": 0,
+      "pageCount": 0,
+      "characterCount": 0,
+      "nonWhitespaceCharacterCount": 0,
+      "newlineCount": 0,
+      "readingTimeInMinutes": 0,
+      "linkCount": 0,
+      "embedCount": 0,
+      "aliases": [],
+      "createdDate": 1796584170232,
+      "modifiedDate": 1772899091809,
+      "sizeInBytes": 15017,
+      "sessionStart": {
+        "noteCount": 0,
+        "pageCount": 0,
+        "wordCount": 0,
+        "characterCount": 0,
+        "nonWhitespaceCharacterCount": 0,
+        "newlineCount": 0
+      }
+    },
+    "Personagens Do RPG/Vígilia de Segurança/Yoru Niizuki.md": {
+      "isCountable": true,
+      "targetNodeType": "file",
+      "noteCount": 0,
+      "wordCount": 0,
+      "wordCountTowardGoal": 0,
+      "wordGoal": 0,
+      "pageCount": 0,
+      "characterCount": 0,
+      "nonWhitespaceCharacterCount": 0,
+      "newlineCount": 0,
+      "readingTimeInMinutes": 0,
+      "linkCount": 0,
+      "embedCount": 0,
+      "aliases": [],
+      "createdDate": 1796584170239,
+      "modifiedDate": 1796582474374,
+      "sizeInBytes": 14799,
+      "sessionStart": {
+        "noteCount": 0,
+        "pageCount": 0,
+        "wordCount": 0,
+        "characterCount": 0,
+        "nonWhitespaceCharacterCount": 0,
+        "newlineCount": 0
+      }
+    },
+    "Personagens Do RPG/Vígilia de Segurança/Seraphyne Vaelthar.md": {
+      "isCountable": true,
+      "targetNodeType": "file",
+      "noteCount": 0,
+      "wordCount": 0,
+      "wordCountTowardGoal": 0,
+      "wordGoal": 0,
+      "pageCount": 0,
+      "characterCount": 0,
+      "nonWhitespaceCharacterCount": 0,
+      "newlineCount": 0,
+      "readingTimeInMinutes": 0,
+      "linkCount": 0,
+      "embedCount": 0,
+      "aliases": [],
+      "createdDate": 1796584170239,
+      "modifiedDate": 1795469536074,
+      "sizeInBytes": 2536,
+      "sessionStart": {
+        "noteCount": 0,
+        "pageCount": 0,
+        "wordCount": 0,
+        "characterCount": 0,
+        "nonWhitespaceCharacterCount": 0,
+        "newlineCount": 0
+      }
+    },
+    "Personagens Do RPG/Vígilia de Segurança/Miku Hoshizakura.md": {
+      "isCountable": true,
+      "targetNodeType": "file",
+      "noteCount": 0,
+      "wordCount": 0,
+      "wordCountTowardGoal": 0,
+      "wordGoal": 0,
+      "pageCount": 0,
+      "characterCount": 0,
+      "nonWhitespaceCharacterCount": 0,
+      "newlineCount": 0,
+      "readingTimeInMinutes": 0,
+      "linkCount": 0,
+      "embedCount": 0,
+      "aliases": [],
+      "createdDate": 1796584170239,
+      "modifiedDate": 1796570375368,
+      "sizeInBytes": 2261,
+      "sessionStart": {
+        "noteCount": 0,
+        "pageCount": 0,
+        "wordCount": 0,
+        "characterCount": 0,
+        "nonWhitespaceCharacterCount": 0,
+        "newlineCount": 0
+      }
+    },
+    "Personagens Do RPG/Convergência/Dylan.md": {
+      "isCountable": true,
+      "targetNodeType": "file",
+      "noteCount": 0,
+      "wordCount": 0,
+      "wordCountTowardGoal": 0,
+      "wordGoal": 0,
+      "pageCount": 0,
+      "characterCount": 0,
+      "nonWhitespaceCharacterCount": 0,
+      "newlineCount": 0,
+      "readingTimeInMinutes": 0,
+      "linkCount": 0,
+      "embedCount": 0,
+      "aliases": [],
+      "createdDate": 1796584170235,
+      "modifiedDate": 1772849931967,
+      "sizeInBytes": 7139,
+      "sessionStart": {
+        "noteCount": 0,
+        "pageCount": 0,
+        "wordCount": 0,
+        "characterCount": 0,
+        "nonWhitespaceCharacterCount": 0,
+        "newlineCount": 0
+      }
+    },
+    "Personagens Do RPG/Convergência/Gin Yabusane.md": {
+      "isCountable": true,
+      "targetNodeType": "file",
+      "noteCount": 0,
+      "wordCount": 0,
+      "wordCountTowardGoal": 0,
+      "wordGoal": 0,
+      "pageCount": 0,
+      "characterCount": 0,
+      "nonWhitespaceCharacterCount": 0,
+      "newlineCount": 0,
+      "readingTimeInMinutes": 0,
+      "linkCount": 0,
+      "embedCount": 0,
+      "aliases": [],
+      "createdDate": 1796584170235,
+      "modifiedDate": 1772851810187,
+      "sizeInBytes": 6016,
+      "sessionStart": {
+        "noteCount": 0,
+        "pageCount": 0,
+        "wordCount": 0,
+        "characterCount": 0,
+        "nonWhitespaceCharacterCount": 0,
+        "newlineCount": 0
+      }
+    },
+    "Personagens Do RPG/Convergência/Yomi Fye.md": {
+      "isCountable": true,
+      "targetNodeType": "file",
+      "noteCount": 0,
+      "wordCount": 0,
+      "wordCountTowardGoal": 0,
+      "wordGoal": 0,
+      "pageCount": 0,
+      "characterCount": 0,
+      "nonWhitespaceCharacterCount": 0,
+      "newlineCount": 0,
+      "readingTimeInMinutes": 0,
+      "linkCount": 0,
+      "embedCount": 0,
+      "aliases": [],
+      "createdDate": 1796584170237,
+      "modifiedDate": 1772851779847,
+      "sizeInBytes": 6359,
+      "sessionStart": {
+        "noteCount": 0,
+        "pageCount": 0,
+        "wordCount": 0,
+        "characterCount": 0,
+        "nonWhitespaceCharacterCount": 0,
+        "newlineCount": 0
+      }
+    },
+    "Personagens Do RPG/Convergência/Tsuki Kurayami.md": {
+      "isCountable": true,
+      "targetNodeType": "file",
+      "noteCount": 0,
+      "wordCount": 0,
+      "wordCountTowardGoal": 0,
+      "wordGoal": 0,
+      "pageCount": 0,
+      "characterCount": 0,
+      "nonWhitespaceCharacterCount": 0,
+      "newlineCount": 0,
+      "readingTimeInMinutes": 0,
+      "linkCount": 0,
+      "embedCount": 0,
+      "aliases": [],
+      "createdDate": 1796584170237,
+      "modifiedDate": 1772847400659,
+      "sizeInBytes": 6275,
+      "sessionStart": {
+        "noteCount": 0,
+        "pageCount": 0,
+        "wordCount": 0,
+        "characterCount": 0,
+        "nonWhitespaceCharacterCount": 0,
+        "newlineCount": 0
+      }
+    },
+    "Personagens Do RPG/Convergência/Lucy.md": {
+      "isCountable": true,
+      "targetNodeType": "file",
+      "noteCount": 0,
+      "wordCount": 0,
+      "wordCountTowardGoal": 0,
+      "wordGoal": 0,
+      "pageCount": 0,
+      "characterCount": 0,
+      "nonWhitespaceCharacterCount": 0,
+      "newlineCount": 0,
+      "readingTimeInMinutes": 0,
+      "linkCount": 0,
+      "embedCount": 0,
+      "aliases": [],
+      "createdDate": 1796584170236,
+      "modifiedDate": 1772852824091,
+      "sizeInBytes": 6410,
+      "sessionStart": {
+        "noteCount": 0,
+        "pageCount": 0,
+        "wordCount": 0,
+        "characterCount": 0,
+        "nonWhitespaceCharacterCount": 0,
+        "newlineCount": 0
+      }
+    },
+    "Personagens Do RPG/Convergência/Lara Ao Naosu.md": {
+      "isCountable": true,
+      "targetNodeType": "file",
+      "noteCount": 0,
+      "wordCount": 0,
+      "wordCountTowardGoal": 0,
+      "wordGoal": 0,
+      "pageCount": 0,
+      "characterCount": 0,
+      "nonWhitespaceCharacterCount": 0,
+      "newlineCount": 0,
+      "readingTimeInMinutes": 0,
+      "linkCount": 0,
+      "embedCount": 0,
+      "aliases": [],
+      "createdDate": 1796584170236,
+      "modifiedDate": 1772848650779,
+      "sizeInBytes": 7792,
+      "sessionStart": {
+        "noteCount": 0,
+        "pageCount": 0,
+        "wordCount": 0,
+        "characterCount": 0,
+        "nonWhitespaceCharacterCount": 0,
+        "newlineCount": 0
+      }
+    },
+    "Personagens Do RPG/Convergência/Hiro Yamada Bushi.md": {
+      "isCountable": true,
+      "targetNodeType": "file",
+      "noteCount": 0,
+      "wordCount": 0,
+      "wordCountTowardGoal": 0,
+      "wordGoal": 0,
+      "pageCount": 0,
+      "characterCount": 0,
+      "nonWhitespaceCharacterCount": 0,
+      "newlineCount": 0,
+      "readingTimeInMinutes": 0,
+      "linkCount": 0,
+      "embedCount": 0,
+      "aliases": [],
+      "createdDate": 1796584170236,
+      "modifiedDate": 1772851842351,
+      "sizeInBytes": 8360,
+      "sessionStart": {
+        "noteCount": 0,
+        "pageCount": 0,
+        "wordCount": 0,
+        "characterCount": 0,
+        "nonWhitespaceCharacterCount": 0,
+        "newlineCount": 0
+      }
+    },
+    "Personagens Do RPG/Convergência/David.md": {
+      "isCountable": true,
+      "targetNodeType": "file",
+      "noteCount": 0,
+      "wordCount": 0,
+      "wordCountTowardGoal": 0,
+      "wordGoal": 0,
+      "pageCount": 0,
+      "characterCount": 0,
+      "nonWhitespaceCharacterCount": 0,
+      "newlineCount": 0,
+      "readingTimeInMinutes": 0,
+      "linkCount": 0,
+      "embedCount": 0,
+      "aliases": [],
+      "createdDate": 1796584170234,
+      "modifiedDate": 1772849383439,
+      "sizeInBytes": 8905,
+      "sessionStart": {
+        "noteCount": 0,
+        "pageCount": 0,
+        "wordCount": 0,
+        "characterCount": 0,
+        "nonWhitespaceCharacterCount": 0,
+        "newlineCount": 0
+      }
+    },
+    "Personagens Do RPG/Convergência/Dark Akomoshi.md": {
+      "isCountable": true,
+      "targetNodeType": "file",
+      "noteCount": 0,
+      "wordCount": 0,
+      "wordCountTowardGoal": 0,
+      "wordGoal": 0,
+      "pageCount": 0,
+      "characterCount": 0,
+      "nonWhitespaceCharacterCount": 0,
+      "newlineCount": 0,
+      "readingTimeInMinutes": 0,
+      "linkCount": 0,
+      "embedCount": 0,
+      "aliases": [],
+      "createdDate": 1796584170234,
+      "modifiedDate": 1772847241235,
+      "sizeInBytes": 9494,
+      "sessionStart": {
+        "noteCount": 0,
+        "pageCount": 0,
+        "wordCount": 0,
+        "characterCount": 0,
+        "nonWhitespaceCharacterCount": 0,
+        "newlineCount": 0
+      }
+    },
+    "Personagens Do RPG/Sociedade Alucard/Lev Morozov.md": {
+      "isCountable": true,
+      "targetNodeType": "file",
+      "noteCount": 0,
+      "wordCount": 0,
+      "wordCountTowardGoal": 0,
+      "wordGoal": 0,
+      "pageCount": 0,
+      "characterCount": 0,
+      "nonWhitespaceCharacterCount": 0,
+      "newlineCount": 0,
+      "readingTimeInMinutes": 0,
+      "linkCount": 0,
+      "embedCount": 0,
+      "aliases": [],
+      "createdDate": 1796584170238,
+      "modifiedDate": 1778982214821,
+      "sizeInBytes": 0,
+      "sessionStart": {
+        "noteCount": 0,
+        "pageCount": 0,
+        "wordCount": 0,
+        "characterCount": 0,
+        "nonWhitespaceCharacterCount": 0,
+        "newlineCount": 0
+      }
+    },
+    "Personagens Do RPG/Sociedade Alucard/Isolde.md": {
+      "isCountable": true,
+      "targetNodeType": "file",
+      "noteCount": 0,
+      "wordCount": 0,
+      "wordCountTowardGoal": 0,
+      "wordGoal": 0,
+      "pageCount": 0,
+      "characterCount": 0,
+      "nonWhitespaceCharacterCount": 0,
+      "newlineCount": 0,
+      "readingTimeInMinutes": 0,
+      "linkCount": 0,
+      "embedCount": 0,
+      "aliases": [],
+      "createdDate": 1796584170238,
+      "modifiedDate": 1778982226717,
+      "sizeInBytes": 0,
+      "sessionStart": {
+        "noteCount": 0,
+        "pageCount": 0,
+        "wordCount": 0,
+        "characterCount": 0,
+        "nonWhitespaceCharacterCount": 0,
+        "newlineCount": 0
+      }
+    },
+    "Personagens Do RPG/Sociedade Alucard/Eloise.md": {
+      "isCountable": true,
+      "targetNodeType": "file",
+      "noteCount": 0,
+      "wordCount": 0,
+      "wordCountTowardGoal": 0,
+      "wordGoal": 0,
+      "pageCount": 0,
+      "characterCount": 0,
+      "nonWhitespaceCharacterCount": 0,
+      "newlineCount": 0,
+      "readingTimeInMinutes": 0,
+      "linkCount": 0,
+      "embedCount": 0,
+      "aliases": [],
+      "createdDate": 1796584170238,
+      "modifiedDate": 1778982238461,
+      "sizeInBytes": 0,
+      "sessionStart": {
+        "noteCount": 0,
+        "pageCount": 0,
+        "wordCount": 0,
+        "characterCount": 0,
+        "nonWhitespaceCharacterCount": 0,
+        "newlineCount": 0
+      }
+    },
+    "Personagens Do RPG/Sociedade Alucard/Aldric Beaumont.md": {
+      "isCountable": true,
+      "targetNodeType": "file",
+      "noteCount": 0,
+      "wordCount": 0,
+      "wordCountTowardGoal": 0,
+      "wordGoal": 0,
+      "pageCount": 0,
+      "characterCount": 0,
+      "nonWhitespaceCharacterCount": 0,
+      "newlineCount": 0,
+      "readingTimeInMinutes": 0,
+      "linkCount": 0,
+      "embedCount": 0,
+      "aliases": [],
+      "createdDate": 1796584170237,
+      "modifiedDate": 1778982243161,
+      "sizeInBytes": 0,
+      "sessionStart": {
+        "noteCount": 0,
+        "pageCount": 0,
+        "wordCount": 0,
+        "characterCount": 0,
+        "nonWhitespaceCharacterCount": 0,
+        "newlineCount": 0
+      }
+    },
+    "História Covenant Souls/Arco 4 - As Engrenagens do Caos.md": {
+      "isCountable": true,
+      "targetNodeType": "file",
+      "noteCount": 0,
+      "wordCount": 0,
+      "wordCountTowardGoal": 0,
+      "wordGoal": 0,
+      "pageCount": 0,
+      "characterCount": 0,
+      "nonWhitespaceCharacterCount": 0,
+      "newlineCount": 0,
+      "readingTimeInMinutes": 0,
+      "linkCount": 0,
+      "embedCount": 0,
+      "aliases": [],
+      "createdDate": 1796584170231,
+      "modifiedDate": 1785802274337,
+      "sizeInBytes": 73109,
+      "sessionStart": {
+        "noteCount": 0,
+        "pageCount": 0,
+        "wordCount": 0,
+        "characterCount": 0,
+        "nonWhitespaceCharacterCount": 0,
+        "newlineCount": 0
+      }
+    },
+    "História Covenant Souls/Arco 3 - O Preço do Coração.md": {
+      "isCountable": true,
+      "targetNodeType": "file",
+      "noteCount": 0,
+      "wordCount": 0,
+      "wordCountTowardGoal": 0,
+      "wordGoal": 0,
+      "pageCount": 0,
+      "characterCount": 0,
+      "nonWhitespaceCharacterCount": 0,
+      "newlineCount": 0,
+      "readingTimeInMinutes": 0,
+      "linkCount": 0,
+      "embedCount": 0,
+      "aliases": [],
+      "createdDate": 1796584170230,
+      "modifiedDate": 1788285541703,
+      "sizeInBytes": 76836,
+      "sessionStart": {
+        "noteCount": 0,
+        "pageCount": 0,
+        "wordCount": 0,
+        "characterCount": 0,
+        "nonWhitespaceCharacterCount": 0,
+        "newlineCount": 0
+      }
+    },
+    "História Covenant Souls/Arco 2 - Herança Gélida.md": {
+      "isCountable": true,
+      "targetNodeType": "file",
+      "noteCount": 0,
+      "wordCount": 0,
+      "wordCountTowardGoal": 0,
+      "wordGoal": 0,
+      "pageCount": 0,
+      "characterCount": 0,
+      "nonWhitespaceCharacterCount": 0,
+      "newlineCount": 0,
+      "readingTimeInMinutes": 0,
+      "linkCount": 0,
+      "embedCount": 0,
+      "aliases": [],
+      "createdDate": 1796584170230,
+      "modifiedDate": 1788284960187,
+      "sizeInBytes": 27757,
+      "sessionStart": {
+        "noteCount": 0,
+        "pageCount": 0,
+        "wordCount": 0,
+        "characterCount": 0,
+        "nonWhitespaceCharacterCount": 0,
+        "newlineCount": 0
+      }
+    },
+    "História Covenant Souls/Arco 1 - A Praga de Kyoto.md": {
+      "isCountable": true,
+      "targetNodeType": "file",
+      "noteCount": 1,
+      "wordCount": 2851,
+      "wordCountTowardGoal": 0,
+      "wordGoal": null,
+      "pageCount": 9.503333333333334,
+      "characterCount": 16738,
+      "nonWhitespaceCharacterCount": 13748,
+      "newlineCount": 221,
+      "readingTimeInMinutes": 10.756716981132076,
+      "linkCount": 0,
+      "embedCount": 0,
+      "aliases": null,
+      "createdDate": 1796584170230,
+      "modifiedDate": 1785636636155,
+      "sizeInBytes": 17177,
+      "sessionStart": {
+        "noteCount": 1,
+        "pageCount": 9.503333333333334,
+        "wordCount": 2851,
+        "characterCount": 16738,
+        "nonWhitespaceCharacterCount": 13748,
+        "newlineCount": 221
+      }
+    },
+    "Fichas de NPC/Yomi Fye.md": {
+      "isCountable": true,
+      "targetNodeType": "file",
+      "noteCount": 1,
+      "wordCount": 475,
+      "wordCountTowardGoal": 0,
+      "wordGoal": null,
+      "pageCount": 1.5833333333333333,
+      "characterCount": 18597,
+      "nonWhitespaceCharacterCount": 17870,
+      "newlineCount": 190,
+      "readingTimeInMinutes": 1.7924528301886793,
+      "linkCount": 0,
+      "embedCount": 0,
+      "aliases": null,
+      "createdDate": 1796584170229,
+      "modifiedDate": 1776899487583,
+      "sizeInBytes": 22264,
+      "sessionStart": {
+        "noteCount": 1,
+        "pageCount": 1.5833333333333333,
+        "wordCount": 475,
+        "characterCount": 18597,
+        "nonWhitespaceCharacterCount": 17870,
+        "newlineCount": 190
+      },
+      "frontmatter": {
+        "nome": "Yomi Fye",
+        "titulo": "A Copista",
+        "versao": "Quarto Arco",
+        "raca": "humano",
+        "classe": "",
+        "trilha": "",
+        "nivel": 12,
+        "forca": 1,
+        "agilidade": 2,
+        "corpo": 1,
+        "intelecto": 4,
+        "alma": 3,
+        "pa_base": 25,
+        "pa_bonus": 0,
+        "tipo_ficha": "lore",
+        "natureza": "Humana com poder almico em desenvolvimento — a copia nao veio de ritual nem de heranca, veio de observacao.",
+        "essencia": "Copia de tecnicas, armas e objetos almicos. Qualidade proporcional a profundidade de observacao e absorcao de essencia.",
+        "marca": "Um anel no dedo indicador esquerdo que nao e apenas um anel.",
+        "motivacao": "Entender inclui entender o que acontece quando ninguem intervem.",
+        "papel_narrativo": "Interesse romantico de Tsuki. Primeiro contato da Convergencia com um civil que descobre o substrato de forma organica — nao por escolha, por exposicao.",
+        "habilidades": [
+          {
+            "nome": "Copia Almica",
+            "tipo": "Alma",
+            "gatilho": "Ao observar uma tecnica, arma ou objeto almico por tempo suficiente (definido pelo GM conforme a complexidade)",
+            "efeito": "Yomi absorve a essencia do que observou e pode replicar com qualidade proporcional ao tempo e profundidade de observacao. Copias de tecnicas simples sao imediatas. Tecnicas complexas podem exigir multiplas exposicoes.",
+            "custo": "3 PA por copia ativada",
+            "limite": "Copias armazenadas no anel-dimensao. Maximo de copias ativas definido pelo nivel de Alma."
+          },
+          {
+            "nome": "Anel-Dimensao",
+            "tipo": "Tecnica",
+            "gatilho": "Passiva — o anel funciona sempre",
+            "efeito": "O anel contem um espaco dimensional de bolso onde Yomi armazena as copias. Pode acessar e ativar qualquer copia armazenada como acao de movimento.",
+            "custo": "—",
+            "limite": "Capacidade de armazenamento cresce com o nivel de Alma. Copias deterioram se nao usadas por mais de 1 sessao."
+          },
+          {
+            "nome": "Observacao Profunda",
+            "tipo": "Fundacional",
+            "gatilho": "Ao focar atencao em qualquer tecnica ou objeto almico por pelo menos 1 rodada sem interrupcao",
+            "efeito": "Yomi absorve detalhes que outros perderiam. Ganha +2 dados em qualquer teste relacionado a identificar, copiar ou contra-atacar com base no que observou.",
+            "custo": "—",
+            "limite": "Requer que Yomi nao esteja sob ameaca direta durante a observacao."
+          },
+          {
+            "nome": "Ceticismo Ativo",
+            "tipo": "Fundacional",
+            "gatilho": "Ao se deparar com fenomenos sobrenaturais inexplicaveis",
+            "efeito": "Yomi tenta racionalizar o que ve. Isso a protege de efeitos de panico e terror — testes de Sanidade tem +1 dado. Como desvantagem, ocasionalmente interpreta mal situacoes que exigiriam aceitar o sobrenatural sem questionar.",
+            "custo": "—",
+            "limite": "O GM pode determinar quando o ceticismo se torna obstaculo narrativo."
+          }
+        ],
+        "relacoes": [
+          {
+            "personagem": "Tsuki Kurayami",
+            "tipo": "Interesse romantico — confianca construida sem que nenhum dos dois planejasse",
+            "desc": "Viveram tres meses no mesmo apartamento. Ela ficava de olho. Ele deixava. Ela foi exposta ao sobrenatural quando viu Tsuki salvar a faculdade inteira de uma criatura."
+          },
+          {
+            "personagem": "Convergencia",
+            "tipo": "Descoberta gradual",
+            "desc": "Entrou na historia da Convergencia como civil exposta. A integracao e lenta e organica."
+          }
+        ],
+        "arco_aparicao": "Quarto arco. Primeiro contato com Tsuki antecede — ela ja estava la antes de qualquer coisa comecar.",
+        "dicas": "Gotica e alternativa — o estilo contrasta com a energia expansiva e o humor ironico. Cética mesmo vendo. Direta ao ponto. Nao e ingênua — e metodica. O poder dela e proporcional ao quanto ela presta atencao, o que a torna unica na Convergencia.",
+        "spoilers": "O anel-dimensao nao e um item comum — sua origem sera revelada em arco posterior. A profundidade que a Copia Almica pode atingir vai alem do que Yomi imagina atualmente."
+      }
+    },
+    "Fichas de NPC/Tsuki Kurayami.md": {
+      "isCountable": true,
+      "targetNodeType": "file",
+      "noteCount": 1,
+      "wordCount": 475,
+      "wordCountTowardGoal": 0,
+      "wordGoal": null,
+      "pageCount": 1.5833333333333333,
+      "characterCount": 18597,
+      "nonWhitespaceCharacterCount": 17870,
+      "newlineCount": 190,
+      "readingTimeInMinutes": 1.7924528301886793,
+      "linkCount": 0,
+      "embedCount": 0,
+      "aliases": null,
+      "createdDate": 1796584170229,
+      "modifiedDate": 1776899222038,
+      "sizeInBytes": 22276,
+      "sessionStart": {
+        "noteCount": 1,
+        "pageCount": 1.5833333333333333,
+        "wordCount": 475,
+        "characterCount": 18597,
+        "nonWhitespaceCharacterCount": 17870,
+        "newlineCount": 190
+      },
+      "frontmatter": {
+        "nome": "Tsuki Kurayami",
+        "titulo": "A Lua da Escuridão",
+        "versao": "Presente desde o Inicio",
+        "raca": "humano",
+        "classe": "combatente",
+        "trilha": "bastiao",
+        "nivel": 52,
+        "forca": 2,
+        "agilidade": 4,
+        "corpo": 3,
+        "intelecto": 2,
+        "alma": 2,
+        "pa_base": 25,
+        "pa_bonus": 20,
+        "natureza": "Humano puro — nenhuma alteracao biologica ou sobrenatural detectavel",
+        "essencia": "Reencarnacao de Mizuki, Deus da Lua e da Escuridao",
+        "marca": "Simbolo lunar no ombro esquerdo — pulsa em noites de lua cheia e locais de Sedimento denso",
+        "motivacao": "A contencao foi uma escolha aprendida. O que esta por dentro nao precisa ser mostrado para ser real.",
+        "habilidades": [
+          {
+            "nome": "Pele de Aco",
+            "tipo": "Trilha",
+            "gatilho": "Acao principal do turno",
+            "efeito": "Aumenta vida maxima em 50% do limite atual. Dano causado reduzido em 1 dado enquanto ativo.",
+            "custo": "3 STA",
+            "limite": "Dura ate o inicio do proximo turno de Tsuki."
+          },
+          {
+            "nome": "Leitura de Padrao",
+            "tipo": "Fundacional",
+            "gatilho": "Apos observar o mesmo oponente por 2 rodadas consecutivas",
+            "efeito": "Identifica o padrao de ataque do alvo. Ganha +1 dado em Reflexos e Desvio contra esse oponente pelo restante da cena.",
+            "custo": "—",
+            "limite": "Um alvo por vez. Desfaz se Tsuki for deslocado ou perder concentracao."
+          },
+          {
+            "nome": "Ponto de Encerramento",
+            "tipo": "Tecnica",
+            "gatilho": "Acao principal, contra oponente cujo padrao Tsuki ja leu",
+            "efeito": "Golpe preciso no ponto de menor resistencia. Causa 2d8 de dano e aplica Paralisado por 1 rodada.",
+            "custo": "4 STA",
+            "limite": "1x por cena contra o mesmo alvo."
+          },
+          {
+            "nome": "Percepcao Lunar",
+            "tipo": "Alma",
+            "gatilho": "Passiva — ativa com a Alma Desperta",
+            "efeito": "Tsuki percebe intencoes hostis antes do movimento. Nunca e surpreendido. Em noites de lua cheia ou locais de alto Sedimento, o raio de percepcao dobra.",
+            "custo": "2 PA para ativar por cena",
+            "limite": "Nao funciona com Alma suprimida."
+          },
+          {
+            "nome": "Arma do Momento",
+            "tipo": "Tecnica",
+            "gatilho": "Acao de movimento — saca ou improvisa arma especifica para a situacao",
+            "efeito": "Tsuki usa a arma mais eficiente para o contexto imediato. Ganha +1 dado de acerto naquele turno especifico com essa arma.",
+            "custo": "1 STA",
+            "limite": "1x por turno."
+          }
+        ],
+        "relacoes": [
+          {
+            "personagem": "Dark Akomoshi",
+            "tipo": "Melhor amigo desde a infancia",
+            "desc": "O unico com quem Tsuki nao precisa fazer esforco de parecer menos do que e. Se potencializam — juntos sao mais do que separados, para o bem e o mal."
+          },
+          {
+            "personagem": "Yomi Fye",
+            "tipo": "Interesse romantico — quarto arco",
+            "desc": "Viveram tres meses no mesmo apartamento. Tsuki sabia que ela o observava e ficava de olho. Ela suspeitava, ele deixava."
+          },
+          {
+            "personagem": "Hiro Yamada Bushi",
+            "tipo": "Guia — conexao silenciosa e funda",
+            "desc": "Orienta Hiro com exemplo, nao com discurso. A conexao entre eles e funda sem ser ruidosa."
+          },
+          {
+            "personagem": "Gin",
+            "tipo": "Respeito mutuo",
+            "desc": "Reconhecem um no outro a mesma economia de palavras e a mesma precisao de julgamento."
+          }
+        ],
+        "arco_aparicao": "Presente desde o inicio. A revelacao da essencia de Mizuki ocorre em arco posterior, no momento de maior peso narrativo junto com Dark.",
+        "dicas": "Raramente demonstra emocao — e extremamente emocional por dentro. Em combate busca sempre o ponto de menor resistencia. Usa armas variadas conforme a situacao pede. Porte fisico mais denso e solido que Dark. Potencial almico menor, compensa no fisico e nas armas.",
+        "spoilers": "Portador de Mizuki, Deus da Lua e da Escuridao — irmao divino de Dark/Hikari sem que nenhum dos dois saiba. A ironia maior — o portador do Deus da Escuridao e o humano puro dos dois. O Sedimento de Kyoto os trouxe para o mesmo lugar antes de qualquer escolha consciente."
+      }
+    },
+    "Fichas de NPC/Lucy.md": {
+      "isCountable": true,
+      "targetNodeType": "file",
+      "noteCount": 1,
+      "wordCount": 475,
+      "wordCountTowardGoal": 0,
+      "wordGoal": null,
+      "pageCount": 1.5833333333333333,
+      "characterCount": 18597,
+      "nonWhitespaceCharacterCount": 17870,
+      "newlineCount": 190,
+      "readingTimeInMinutes": 1.7924528301886793,
+      "linkCount": 0,
+      "embedCount": 0,
+      "aliases": null,
+      "createdDate": 1796584170228,
+      "modifiedDate": 1776899261478,
+      "sizeInBytes": 22553,
+      "sessionStart": {
+        "noteCount": 1,
+        "pageCount": 1.5833333333333333,
+        "wordCount": 475,
+        "characterCount": 18597,
+        "nonWhitespaceCharacterCount": 17870,
+        "newlineCount": 190
+      },
+      "frontmatter": {
+        "nome": "Lucy",
+        "titulo": "CEO Absoluta do Inferno",
+        "versao": "Presente desde o Inicio",
+        "raca": "demonio",
+        "classe": "",
+        "trilha": "",
+        "nivel": 85,
+        "forca": 2,
+        "agilidade": 3,
+        "corpo": 4,
+        "intelecto": 5,
+        "alma": 5,
+        "pa_base": 25,
+        "pa_bonus": 80,
+        "tipo_ficha": "lore",
+        "natureza": "Demonio de alto escalao — CEO Absoluta do Inferno por capacidade intelectual e manobra politica",
+        "essencia": "A unica a ter descido a Setima Camada da Caveira de Norskov e voltado. Nao fala sobre o que encontrou.",
+        "marca": "Nenhuma visivel. A presenca dela e a marca.",
+        "motivacao": "Alguem complexo que quer amar alguem que nao pode ser amado.",
+        "papel_narrativo": "Ponto de autoridade no substrato, aliada da Convergencia por afeto genuino a Dark. Fonte de informacao e recursos sem igual.",
+        "habilidades": [
+          {
+            "nome": "Autoridade Absoluta",
+            "tipo": "Institucional",
+            "gatilho": "Quando Lucy fala com qualquer demonio ou ser do substrato que reconheca a hierarquia do Inferno",
+            "efeito": "Sua palavra tem peso de lei. Testes de Presenca e Intimidacao sao automaticamente bem-sucedidos contra demônios de patente menor. Demônios de patente igual ou superior ainda resistem, mas com desvantagem.",
+            "custo": "—",
+            "limite": "Nao funciona contra seres do Abismo ou entidades primordiais."
+          },
+          {
+            "nome": "Rede Onisciente",
+            "tipo": "Passiva",
+            "gatilho": "Passiva — sempre ativa",
+            "efeito": "Lucy tem acesso a uma rede de capangas e informantes que transforma projetos de anos em semanas. Qualquer informacao sobre o substrato mundial pode ser obtida por ela em tempo narrativo — o GM define o prazo com base na raridade da informacao.",
+            "custo": "—",
+            "limite": "Informacoes da Setima Camada e do Abismo nao estao na rede."
+          },
+          {
+            "nome": "Sangue Transformador",
+            "tipo": "Alma",
+            "gatilho": "Acao deliberada — Lucy oferece o proprio sangue a alguem",
+            "efeito": "O sangue de Lucy tem propriedades transformadoras. Quem o consome pode desenvolver caracteristicas demonioaces sem escolher. Lucy conhece as consequencias e escolhe quando e para quem oferece.",
+            "custo": "10 PA",
+            "limite": "Uso extremamente raro — Lucy so faz isso quando sente algo que nao consegue expressar de outra forma."
+          },
+          {
+            "nome": "Vislumbre do Abismo",
+            "tipo": "Manifestacao",
+            "gatilho": "Quando Lucy decide encerrar uma discussao ou confronto de forma definitiva",
+            "efeito": "Exibe por um instante o que ela viu na Setima Camada. Todos presentes (aliados e inimigos) fazem teste de Sanidade CD 23. Falha — estado Confuso por 2 rodadas e penalidade narrativa a criterio do GM. Sucesso — impressao permanente de que ha algo muito maior e muito mais antigo do que eles.",
+            "custo": "15 PA",
+            "limite": "1x por sessao. Lucy nao usa isso levianamente."
+          }
+        ],
+        "relacoes": [
+          {
+            "personagem": "Dark Akomoshi",
+            "tipo": "Amizade genuina — sentimentos reprimidos",
+            "desc": "Desenvolveu sentimentos por ele. Reprimiu pela idade e pelo relacionamento com Lara. Como agradecimento por ele ter mostrado seu lado mais humano, deu sangue a ele — a unica forma de dar algo real sem explicar o que sentia."
+          },
+          {
+            "personagem": "David",
+            "tipo": "Relacao entre realeza — sem performance",
+            "desc": "Duas pessoas de nobreza extrema que se conhecem bem e dispensam performance entre si. Amigavel. Funcional."
+          },
+          {
+            "personagem": "Convergencia",
+            "tipo": "Aliada por afeto — nao por obrigacao",
+            "desc": "Apoia a Convergencia por causa de Dark. O afeto e genuino mas os limites sao claros."
+          }
+        ],
+        "arco_aparicao": "Presente desde o inicio como ponto de contato com o Inferno. O backstory do sangue que transformou Dark e revelado gradualmente.",
+        "dicas": "Simplista, estrategista, elegante. Flertativa de forma seletiva — flerte como ferramenta de avaliacao. Age com o conhecimento a mais. Sabe de quase tudo. Quando nao sabe, ja mandou alguem buscar.",
+        "spoilers": "Lucy sabia que o sangue tornaria Dark hibrido. Tinha razoes verdadeiras mas incompletas para nao avisar. A Setima Camada — o que ela viu la e misterio de lore a revelar no momento certo. Nao e uma revelacao de arco menor."
+      }
+    },
+    "Fichas de NPC/Lara Ao Naosu.md": {
+      "isCountable": true,
+      "targetNodeType": "file",
+      "noteCount": 1,
+      "wordCount": 475,
+      "wordCountTowardGoal": 0,
+      "wordGoal": null,
+      "pageCount": 1.5833333333333333,
+      "characterCount": 18597,
+      "nonWhitespaceCharacterCount": 17870,
+      "newlineCount": 190,
+      "readingTimeInMinutes": 1.7924528301886793,
+      "linkCount": 0,
+      "embedCount": 0,
+      "aliases": null,
+      "createdDate": 1796584170228,
+      "modifiedDate": 1776899228294,
+      "sizeInBytes": 22279,
+      "sessionStart": {
+        "noteCount": 1,
+        "pageCount": 1.5833333333333333,
+        "wordCount": 475,
+        "characterCount": 18597,
+        "nonWhitespaceCharacterCount": 17870,
+        "newlineCount": 190
+      },
+      "frontmatter": {
+        "nome": "Lara Ao Naosu",
+        "titulo": "A Portadora da Fenix",
+        "versao": "Presente desde o Inicio",
+        "raca": "humano",
+        "classe": "suporte",
+        "trilha": "curandeiro",
+        "nivel": 45,
+        "forca": 1,
+        "agilidade": 2,
+        "corpo": 2,
+        "intelecto": 3,
+        "alma": 4,
+        "pa_base": 25,
+        "pa_bonus": 35,
+        "natureza": "Humana — portadora de um poder sobrenatural que a escolheu, nao o contrario",
+        "essencia": "A Fenix a escolheu independentemente do culto familiar. Nao veio do ritual — veio da alma.",
+        "marca": "Chama fenicea discreta no peito — visivel apenas quando Lara usa o poder ativamente",
+        "motivacao": "Nao usar o poder quando pode seria violencia passiva.",
+        "habilidades": [
+          {
+            "nome": "Chama da Fenix",
+            "tipo": "Alma",
+            "gatilho": "Acao principal, aliado ou si mesmo como alvo",
+            "efeito": "Projeta fogo fenicea de cura sobre o alvo. Recupera 4d8 de HP. Se o alvo estiver em estado Derrubado, estabiliza imediatamente e recupera 2d8 adicional.",
+            "custo": "5 PA",
+            "limite": "3x por cena. Lara nao pode usar como ataque — o poder se recusa."
+          },
+          {
+            "nome": "Veu de Brasa",
+            "tipo": "Alma",
+            "gatilho": "Reacao, quando aliado em alcance de 10 metros for atingido",
+            "efeito": "Projeta escudo de chamas fenicea. Reduz o dano recebido em 50%. Qualquer dano residual nao provoca estados negativos naquele golpe.",
+            "custo": "4 PA",
+            "limite": "1x por rodada. Nao pode proteger a si mesma."
+          },
+          {
+            "nome": "Kit Medico Superior",
+            "tipo": "Trilha",
+            "gatilho": "Acao principal, aliado como alvo fora de combate ativo ou em pausa",
+            "efeito": "Cura 5d6 de HP com materiais medicos. Remove Sangramento e Queimadura ativos.",
+            "custo": "Consome esparadrapos, alcool e ervas medicinais",
+            "limite": "Limitado pelo estoque de materiais."
+          },
+          {
+            "nome": "Spray Gelado",
+            "tipo": "Trilha",
+            "gatilho": "Acao de movimento, aliado como alvo",
+            "efeito": "Cessa imediatamente os efeitos de Sangramento e Queimadura. Nao cura HP.",
+            "custo": "Consome 1 lata de spray e gelo seco",
+            "limite": "1 uso por item."
+          },
+          {
+            "nome": "Presenca da Fenix",
+            "tipo": "Passiva",
+            "gatilho": "Passiva — sempre ativa",
+            "efeito": "Aliados proximos de Lara (raio de 5 metros) recuperam 1 HP por rodada passiva, sem acao de Lara. Em combate, esse efeito nao ocorre — apenas em descanso ou cenas sem conflito ativo.",
+            "custo": "—",
+            "limite": "Nao se acumula. Nao funciona sobre Lara."
+          }
+        ],
+        "relacoes": [
+          {
+            "personagem": "Dark Akomoshi",
+            "tipo": "Parceira",
+            "desc": "Moram juntos. Passaram por um termino e voltaram. Dark flerta constantemente como se estivessem na fase da paquera — Lara fica envergonhada e retribui do proprio jeito."
+          },
+          {
+            "personagem": "David",
+            "tipo": "Ve como filho",
+            "desc": "Escolha afetiva desenvolvida com o tempo. Lara sabe que David reescreveu as memorias — e nao se importa."
+          },
+          {
+            "personagem": "Hiro Yamada Bushi",
+            "tipo": "Figura materna",
+            "desc": "Hiro ve Lara como referencia materna de forma instintiva. Lara corresponde sem cerimonia."
+          },
+          {
+            "personagem": "Familia Ao Naosu",
+            "tipo": "Origem",
+            "desc": "Familia cultista — praticas sobrenaturais normalizadas em casa. Pai falecido. Mae, avo e padrasto presentes."
+          }
+        ],
+        "arco_aparicao": "Presente desde o inicio. A conexao com Dark antecede a campanha. A revelacao de que a Fenix a escolheu independentemente do culto e um arco interno.",
+        "dicas": "Nao encontra palavras para sentimentos — demonstra por toque fisico e acoes. Veste as calcas da relacao com Dark, assumindo decisoes e direcao. Nunca usara a Fenix como arma em nenhuma circunstancia. Quando sozinha demonstra afeto com presentes e lembracinhas pequenas.",
+        "spoilers": "A Fenix foi surpresa para David — nao estava no calculo dele ao escolher a familia Ao Naosu. A essencia fenicea de Lara reage ao Sedimento Almico de formas que ela mesma nao compreende ainda — revelacao de arco posterior."
+      }
+    },
+    "Fichas de NPC/Ficha_NPC_Template.md": {
+      "isCountable": true,
+      "targetNodeType": "file",
+      "noteCount": 1,
+      "wordCount": 336,
+      "wordCountTowardGoal": 0,
+      "wordGoal": null,
+      "pageCount": 1.12,
+      "characterCount": 8912,
+      "nonWhitespaceCharacterCount": 8246,
+      "newlineCount": 114,
+      "readingTimeInMinutes": 1.2679245283018867,
+      "linkCount": 0,
+      "embedCount": 0,
+      "aliases": null,
+      "createdDate": 1796584170227,
+      "modifiedDate": 1776210069889,
+      "sizeInBytes": 12135,
+      "sessionStart": {
+        "noteCount": 1,
+        "pageCount": 1.12,
+        "wordCount": 336,
+        "characterCount": 8912,
+        "nonWhitespaceCharacterCount": 8246,
+        "newlineCount": 114
+      },
+      "frontmatter": {
+        "nome": "Gin",
+        "titulo": "O Maior Shinobi do Mundo",
+        "nivel_estimado": "70–85",
+        "natureza": "Humano Puro",
+        "grupo": "Mentores & Aliados",
+        "hp": 180,
+        "sta": 200,
+        "def": 155,
+        "forca": 4,
+        "agilidade": 5,
+        "corpo": 3,
+        "intelecto": 4,
+        "alma": 2,
+        "pa": 25,
+        "contexto": "Gin é 100% humano. Essa é a escolha mais importante que define quem ele é. Num mundo de almas despertas, híbridos e vampiros, o maior shinobi do mundo nunca acessou o sobrenatural — só dominou o humano até o limite. O clã e a guarda foram queimados vivos pelo clã rival. Gin invadiu e matou todos. Perdeu um braço no processo — não por arrependimento, como registro. Houve uma aprendiz antes de Hiro. Houve uma ruptura. Gin entende. Ainda dói.\n",
+        "personalidade": "Severo mas justo. Quieto. Fala pelo exemplo mais do que pela palavra. Quando fala, é direto sem crueldade. Não suaviza o que não precisa ser suavizado. O silêncio é informação — se Gin está quieto, preste atenção no que ele faz.\n",
+        "habilidades": [
+          {
+            "nome": "Shinobi Completo",
+            "tipo": "Trilha",
+            "gatilho": "Passiva — sempre ativa",
+            "efeito": "Sem penalidades por ter um braço. Vantagem em testes de Furtividade e Agilidade.",
+            "custo": "Nenhum",
+            "limite": "Permanente"
+          },
+          {
+            "nome": "Máxima Eficiência",
+            "tipo": "Trilha",
+            "gatilho": "Uma vez por turno",
+            "efeito": "Realiza uma ação de reação sem gastar STA.",
+            "custo": "Nenhum",
+            "limite": "1x por turno"
+          },
+          {
+            "nome": "Linha de Contenção",
+            "tipo": "Técnica",
+            "gatilho": "Quando um aliado sofre um ataque",
+            "efeito": "Intercepta o ataque direcionado ao aliado sem gastar turno próprio. Teste de Agilidade vs. ataque do inimigo.",
+            "custo": "2 STA",
+            "limite": "1x por rodada"
+          },
+          {
+            "nome": "Leitura de Combate",
+            "tipo": "Técnica",
+            "gatilho": "Ação principal do turno, com observação prévia do oponente",
+            "efeito": "Declara qual ação o inimigo vai realizar no próximo turno. Se correto, cancela a ação automaticamente.",
+            "custo": "3 STA",
+            "limite": "1x por cena"
+          },
+          {
+            "nome": "Passo Mínimo",
+            "tipo": "Técnica",
+            "gatilho": "Ação de movimento",
+            "efeito": "Deslocamento não provoca ataques de oportunidade. Pode agir logo após se reposicionar sem custo adicional.",
+            "custo": "1 STA",
+            "limite": "Sem limite"
+          }
+        ],
+        "relacoes": [
+          {
+            "personagem": "Hiro Yamada Bushi",
+            "tipo": "Aprendiz atual",
+            "desc": "Gin exige muito porque respeita o potencial — e faz questão de que Hiro sinta isso mesmo quando a exigência dói."
+          },
+          {
+            "personagem": "Aprendiz Anterior",
+            "tipo": "Ruptura — nome a definir",
+            "desc": "Ela sofreu uma quase morte, viu brutalidade demais. Gin entende por que foi. Ainda sente o peso disso."
+          },
+          {
+            "personagem": "Convergência",
+            "tipo": "Aliado externo",
+            "desc": "Orbita o grupo sem pertencer formalmente a ele. Está quando importa."
+          }
+        ],
+        "arco_aparicao": "Presente desde o início. Referência constante de combate e mentor central de Hiro.",
+        "dicas": "Gin fala pouco e move muito. A linha 'Agressivo. Previsível. Tente de novo.' captura o tom dele. O braço que falta não é fraqueza — é contexto. Gin é o único que viu o que os PJs ainda não são.",
+        "spoilers": "Gin conhece o teto de cada personagem antes que eles mesmos saibam. A aprendiz anterior pode retornar como arco secundário. Sua humanidade pura num mundo sobrenatural é uma declaração — não uma limitação."
+      }
+    },
+    "Fichas de NPC/Hiro Yamada Bushi.md": {
+      "isCountable": true,
+      "targetNodeType": "file",
+      "noteCount": 1,
+      "wordCount": 475,
+      "wordCountTowardGoal": 0,
+      "wordGoal": null,
+      "pageCount": 1.5833333333333333,
+      "characterCount": 18597,
+      "nonWhitespaceCharacterCount": 17870,
+      "newlineCount": 190,
+      "readingTimeInMinutes": 1.7924528301886793,
+      "linkCount": 0,
+      "embedCount": 0,
+      "aliases": null,
+      "createdDate": 1796584170228,
+      "modifiedDate": 1776899238610,
+      "sizeInBytes": 22078,
+      "sessionStart": {
+        "noteCount": 1,
+        "pageCount": 1.5833333333333333,
+        "wordCount": 475,
+        "characterCount": 18597,
+        "nonWhitespaceCharacterCount": 17870,
+        "newlineCount": 190
+      },
+      "frontmatter": {
+        "nome": "Hiro Yamada Bushi",
+        "titulo": "O Paladino de Ferro",
+        "versao": "Presente desde o Inicio",
+        "raca": "hibrido",
+        "classe": "espadachim",
+        "trilha": "samurai_no_michi",
+        "nivel": 22,
+        "forca": 3,
+        "agilidade": 3,
+        "corpo": 2,
+        "intelecto": 1,
+        "alma": 3,
+        "pa_base": 25,
+        "pa_bonus": 5,
+        "natureza": "Humano — tornou-se Hibrido ao ingerir o coracao de Death. A transicao nao foi limpa.",
+        "essencia": "Death, Revena de Ferro, Paladino da Morte — um dos deuses primais mais poderosos",
+        "marca": "Nenhuma visivel. A essencia de Death se manifesta nos olhos durante uso intenso da Alma.",
+        "motivacao": "Resposta silenciosa ao que nao conseguiu proteger antes.",
+        "habilidades": [
+          {
+            "nome": "Cortes Profundos",
+            "tipo": "Trilha",
+            "gatilho": "Passiva — ativa automaticamente em criticos de katana",
+            "efeito": "No critico da katana, aplica stack de Sangramento no alvo atingido. Cada critico consecutivo contra o mesmo alvo aumenta o limite do stack em 1.",
+            "custo": "—",
+            "limite": "Passiva. Apenas com katana ou arma de corte equipada."
+          },
+          {
+            "nome": "Desembainhar",
+            "tipo": "Tecnica",
+            "gatilho": "Acao principal — katana deve estar embainhada",
+            "efeito": "Puxa a katana num unico movimento acumulado. Causa dano da arma mais 1d4 por turno que permaneceu embainhada (max 4d4 acumulado).",
+            "custo": "3 STA",
+            "limite": "Requer katana embainhada. Nao pode ser usada no mesmo turno em que desembainhada."
+          },
+          {
+            "nome": "Pulso de Death",
+            "tipo": "Alma",
+            "gatilho": "Acao principal, com a Alma Desperta e abaixo de 40% de HP",
+            "efeito": "A essencia de Death pulsa atraves de Hiro. Causa 3d10 de dano e aplica Quebra de Defesa por 2 rodadas. Hiro recupera HP igual a 25% do dano causado.",
+            "custo": "8 PA",
+            "limite": "1x por combate. Apos o uso, Hiro fica Cansado por 1 rodada."
+          },
+          {
+            "nome": "Instinto de Sobrevivencia",
+            "tipo": "Fundacional",
+            "gatilho": "Ao entrar em estado Derrubado",
+            "efeito": "Resiste ao colapso por mais 1 rodada — age normalmente antes de cair. Ao fim da rodada extra, entra em Derrubado normalmente.",
+            "custo": "5 PA",
+            "limite": "1x por combate."
+          }
+        ],
+        "relacoes": [
+          {
+            "personagem": "Dark Akomoshi",
+            "tipo": "Figura paterna",
+            "desc": "Dark funciona como referencia paterna para Hiro de forma instintiva. Hiro nao precisou escolher isso — aconteceu."
+          },
+          {
+            "personagem": "Lara Ao Naosu",
+            "tipo": "Figura materna",
+            "desc": "O mesmo processo instintivo. Lara correspondeu sem cerimonia."
+          },
+          {
+            "personagem": "Tsuki Kurayami",
+            "tipo": "Guia — conexao silenciosa",
+            "desc": "A conexao entre eles nao precisa de muitas palavras. Tsuki orienta com presenca, nao com discurso."
+          },
+          {
+            "personagem": "Gin",
+            "tipo": "Mentor e mestre",
+            "desc": "O maior mentor de Hiro. Gin exige muito — Hiro entende que exigencia e respeito."
+          },
+          {
+            "personagem": "Aiken Einno",
+            "tipo": "Amor da vida",
+            "desc": "Aiken ensinou Hiro a amar, a se esforcar, a aprender. O que aconteceu depois nao cancela o que foi."
+          }
+        ],
+        "arco_aparicao": "Presente desde o inicio. A transformacao em Hibrido ocorre durante a campanha. O arco de Aiken e o de maior peso emocional de Hiro.",
+        "dicas": "Comeca extrovertido, atencioso, cheio de sorriso aberto. Com o passar dos arcos fica amargo, calado, impulsivo. O arco de Aiken e o ponto de virada. Poderoso alem do que a idade sugere — nao jogue isso como fraqueza ou piada.",
+        "spoilers": "O assedio sexual de quem ofereceu o coracao de Death e parte do custo que Hiro pagou. Revelacao no momento certo, nao como plot twist — como verdade que pesou antes mesmo de ser dita. A familia de Hiro pode ter sido destruida por Zardy — revelacao de arco."
+      }
+    },
+    "Fichas de NPC/Gin_Yabusane.md": {
+      "isCountable": true,
+      "targetNodeType": "file",
+      "noteCount": 1,
+      "wordCount": 475,
+      "wordCountTowardGoal": 0,
+      "wordGoal": null,
+      "pageCount": 1.5833333333333333,
+      "characterCount": 18597,
+      "nonWhitespaceCharacterCount": 17870,
+      "newlineCount": 190,
+      "readingTimeInMinutes": 1.7924528301886793,
+      "linkCount": 0,
+      "embedCount": 0,
+      "aliases": null,
+      "createdDate": 1796584170227,
+      "modifiedDate": 1776899233846,
+      "sizeInBytes": 22197,
+      "sessionStart": {
+        "noteCount": 1,
+        "pageCount": 1.5833333333333333,
+        "wordCount": 475,
+        "characterCount": 18597,
+        "nonWhitespaceCharacterCount": 17870,
+        "newlineCount": 190
+      },
+      "frontmatter": {
+        "nome": "Gin Yabusane",
+        "titulo": "O Maior Shinobi do Mundo",
+        "versao": "Presente desde o Inicio",
+        "raca": "humano",
+        "classe": "espadachim",
+        "trilha": "shinobi_no_kage",
+        "nivel": 75,
+        "forca": 3,
+        "agilidade": 5,
+        "corpo": 3,
+        "intelecto": 4,
+        "alma": 1,
+        "pa_base": 25,
+        "pa_bonus": 0,
+        "natureza": "100% humano — nenhuma essencia sobrenatural. Nenhuma excecao ate o final da historia.",
+        "essencia": "Decadas de violencia refinada em algo que parece sobrenatural mas nao e.",
+        "marca": "Braco perdido no ataque ao cla rival — registro permanente de uma escolha, nao arrependimento.",
+        "motivacao": "Exigir muito e a unica forma honesta de respeitar o potencial de alguem.",
+        "habilidades": [
+          {
+            "nome": "Nuvem do Sumico",
+            "tipo": "Trilha",
+            "gatilho": "Acao principal — estoura bomba de fumaca e entra em modo Furtivo",
+            "efeito": "Desaparece em combate. Em modo Furtivo, o proximo ataque tem vantagem e nao pode ser desviado. Inimigos perdem rastro de posicionamento.",
+            "custo": "1 STA para usar. 2 STA + 1 turno para produzir cada bomba (max 5 carregadas).",
+            "limite": "Modo Furtivo se desfaz ao atacar ou ser detectado."
+          },
+          {
+            "nome": "Defletir",
+            "tipo": "Trilha",
+            "gatilho": "Reacao — quando recebe um ataque",
+            "efeito": "Tenta defletir o golpe. Com 20 natural (sem modificadores), cancela o ataque completamente e quebra a postura do oponente, permitindo Ataque Mortal (50% da vida total do alvo).",
+            "custo": "—",
+            "limite": "1x por rodada."
+          },
+          {
+            "nome": "Adaptacao de Braco Unico",
+            "tipo": "Tecnica",
+            "gatilho": "Passiva — sempre ativa em combate",
+            "efeito": "O estilo de Gin foi completamente reconstruido para um braco. Nao sofre penalidade alguma por ter um braco a menos. Dois bracos observariam o resultado com desconforto.",
+            "custo": "—",
+            "limite": "Passiva permanente."
+          },
+          {
+            "nome": "Leitura de Decadas",
+            "tipo": "Fundacional",
+            "gatilho": "Ao entrar em combate contra qualquer oponente",
+            "efeito": "Gin identifica a escola, o nivel de treinamento e dois pontos fracos do oponente na primeira rodada, sem teste. Pode compartilhar essa informacao com aliados como acao livre.",
+            "custo": "—",
+            "limite": "1x por cena por oponente novo."
+          },
+          {
+            "nome": "O Corte que Encerra",
+            "tipo": "Manifestacao",
+            "gatilho": "Quando Gin decide que o combate deve terminar agora",
+            "efeito": "Um unico movimento que nao pode ser desviado nem bloqueado. Causa dano igual a 40% do HP maximo do alvo, independente de armadura ou resistencia. Gin fica Cansado por 2 rodadas apos o uso.",
+            "custo": "8 STA",
+            "limite": "1x por combate."
+          }
+        ],
+        "relacoes": [
+          {
+            "personagem": "Hiro Yamada Bushi",
+            "tipo": "Aprendiz — relacao de respeito proporcional ao potencial",
+            "desc": "Desafiou e viu potencial. Trata Hiro como aprendiz com respeito — nao como crianca. Exige muito porque reconhece o que esta ali."
+          },
+          {
+            "personagem": "Aprendiz anterior",
+            "tipo": "Ruptura — ela sofreu demais",
+            "desc": "Ela viu brutalidade demais e quase morreu. Gin entende. Ainda doe. Nome nao definido."
+          },
+          {
+            "personagem": "Tsuki Kurayami",
+            "tipo": "Respeito mutuo — mesma linguagem",
+            "desc": "Reconhecem um no outro a mesma economia e a mesma precisao. Nao e necessario explicar muito."
+          }
+        ],
+        "arco_aparicao": "Presente no arco do aprendizado de Hiro. Aparece quando o peso e grande o suficiente para justificar sua presenca.",
+        "dicas": "Severo mas justo. Quieto — fala pelo exemplo. Nao suaviza o que nao precisa ser suavizado. O silencio de Gin e informacao. Quando faz uma pergunta, a resposta importa de verdade.",
+        "spoilers": "100% humano ate o final — isso nao e fraqueza, e a declaracao mais deliberada de toda a Convergencia. O que ele alcancou sem alma e a prova viva de que o sistema nao define o teto."
+      }
+    },
+    "Fichas de NPC/Dylan.md": {
+      "isCountable": true,
+      "targetNodeType": "file",
+      "noteCount": 1,
+      "wordCount": 475,
+      "wordCountTowardGoal": 0,
+      "wordGoal": null,
+      "pageCount": 1.5833333333333333,
+      "characterCount": 18597,
+      "nonWhitespaceCharacterCount": 17870,
+      "newlineCount": 190,
+      "readingTimeInMinutes": 1.7924528301886793,
+      "linkCount": 0,
+      "embedCount": 0,
+      "aliases": null,
+      "createdDate": 1796584170226,
+      "modifiedDate": 1776899251286,
+      "sizeInBytes": 22081,
+      "sessionStart": {
+        "noteCount": 1,
+        "pageCount": 1.5833333333333333,
+        "wordCount": 475,
+        "characterCount": 18597,
+        "nonWhitespaceCharacterCount": 17870,
+        "newlineCount": 190
+      },
+      "frontmatter": {
+        "nome": "Dylan",
+        "titulo": "O Ceifeiro Carmesim",
+        "versao": "Presente desde o Inicio",
+        "raca": "demonio",
+        "classe": "combatente",
+        "trilha": "supressao",
+        "nivel": 55,
+        "forca": 3,
+        "agilidade": 4,
+        "corpo": 4,
+        "intelecto": 1,
+        "alma": 2,
+        "pa_base": 25,
+        "pa_bonus": 20,
+        "natureza": "Demonio — Ceifeiro potencialmente imortal. Quando morre, volta para consumir o sangue de quem o matou.",
+        "essencia": "Afinidade com sangue despertada ao vingar a morte do pai. Nunca escolheu isso — apenas acordou.",
+        "marca": "Cicatrizes permanentes no rosto e corpo — marcas do dia em que matou os assassinos do pai nas revoltas da Parede da Nevada.",
+        "motivacao": "David esta la. Isso e suficiente.",
+        "habilidades": [
+          {
+            "nome": "Impacto Violento",
+            "tipo": "Trilha",
+            "gatilho": "Acao principal, com deslocamento em direcao ao oponente naquele turno",
+            "efeito": "Ataque com impulso total. Causa dano da arma mais 1d8 adicional. Ganha vantagem no proximo contra-ataque naquele turno.",
+            "custo": "3 STA",
+            "limite": "Disponivel sempre que Dylan se deslocou em direcao ao alvo no mesmo turno."
+          },
+          {
+            "nome": "Foices Sangrentas",
+            "tipo": "Tecnica",
+            "gatilho": "Acao principal — Dylan usa suas foices como arma",
+            "efeito": "Golpe duplo com as foices. Causa 2d8 de dano cortante. Se ambos os golpes acertarem o mesmo alvo, aplica 2 stacks de Sangramento.",
+            "custo": "3 STA",
+            "limite": "Requer duas foices equipadas. 1x por turno."
+          },
+          {
+            "nome": "Manipulacao de Sangue",
+            "tipo": "Alma",
+            "gatilho": "Acao principal — requer sangue visivel no campo (proprio, aliado ou inimigo)",
+            "efeito": "Controle absoluto de sangue no ambiente. Pode usar sangue como projetil (2d6 perfuracao), como barreira (absorve 1 ataque), ou para drenar um alvo sangrando (recupera 1d8 HP por rodada enquanto mantiver contato visual). Apenas um efeito por uso.",
+            "custo": "4 PA",
+            "limite": "Requer sangue presente no campo. 1 efeito por vez."
+          },
+          {
+            "nome": "Retorno Carmesim",
+            "tipo": "Manifestacao",
+            "gatilho": "Quando Dylan e reduzido a 0 HP e nao e finalizado imediatamente",
+            "efeito": "Dylan nao morre. Em vez disso, entra em estado de Nocauteado por 1 rodada e volta com HP igual a 50% do maximo, consumindo o sangue mais proximo disponivel (prioriza quem o feriu). Quem o feriu perde 15% do HP maximo como custo do sangue consumido.",
+            "custo": "—",
+            "limite": "1x por combate. Se for finalizado (golpe especifico de finalizacao) nao funciona."
+          }
+        ],
+        "relacoes": [
+          {
+            "personagem": "David",
+            "tipo": "Lealdade absoluta — a unica pessoa que Dylan respeita de verdade",
+            "desc": "Leal a David mas David nao o controla. Dylan faz o que quer. David e o unico que ele respeita de verdade. Afasta todos os outros por escolha propria."
+          },
+          {
+            "personagem": "Familia Ao Naosu",
+            "tipo": "Tolerado — por David",
+            "desc": "Nao e proximo da familia de David por escolha. Esta presente porque David esta presente."
+          }
+        ],
+        "arco_aparicao": "Presente desde o inicio como protecao historica de David. Aparece quando David precisa de algo que nao quer fazer com as proprias maos.",
+        "dicas": "Referencia Hisoka (HxH). Age por impulso quando o impulso e interessante. Brinca com violencia com prazer genuino. Faz piada no momento errado com consistencia total. Logica interna propria que ninguem mais entende. Alívio comico — mas o humor nao reduz o perigo.",
+        "spoilers": "Origem na Parede da Nevada — a regiao mais pobre e esquecida do Inferno. Viu o pai ser assassinado nas revoltas, matou os assassinos, ganhou as cicatrizes. A afinidade com sangue acordou naquele momento — nao foi escolha, foi consequencia."
+      }
+    },
+    "Fichas de NPC/David.md": {
+      "isCountable": true,
+      "targetNodeType": "file",
+      "noteCount": 1,
+      "wordCount": 475,
+      "wordCountTowardGoal": 0,
+      "wordGoal": null,
+      "pageCount": 1.5833333333333333,
+      "characterCount": 18597,
+      "nonWhitespaceCharacterCount": 17870,
+      "newlineCount": 190,
+      "readingTimeInMinutes": 1.7924528301886793,
+      "linkCount": 0,
+      "embedCount": 0,
+      "aliases": null,
+      "createdDate": 1796584170226,
+      "modifiedDate": 1776899244518,
+      "sizeInBytes": 22722,
+      "sessionStart": {
+        "noteCount": 1,
+        "pageCount": 1.5833333333333333,
+        "wordCount": 475,
+        "characterCount": 18597,
+        "nonWhitespaceCharacterCount": 17870,
+        "newlineCount": 190
+      },
+      "frontmatter": {
+        "nome": "David",
+        "titulo": "O Principe de Cinzas",
+        "versao": "Presente desde o Inicio",
+        "raca": "demonio",
+        "classe": "lutador",
+        "trilha": "braco_de_ferro",
+        "nivel": 58,
+        "forca": 4,
+        "agilidade": 2,
+        "corpo": 3,
+        "intelecto": 5,
+        "alma": 4,
+        "pa_base": 25,
+        "pa_bonus": 45,
+        "natureza": "Demonio — Principe destronado do Inferno. Aceitou a destituicao sem planos de recuperar o trono.",
+        "essencia": "O usuario mais forte e habilidoso de tecnicas de alma de fogo de toda a lore. Chamas primais como expressao maxima.",
+        "marca": "Nenhuma visivel. A temperatura ao redor de David sobe imperceptivelmente quando ele esta calculando algo.",
+        "motivacao": "Tres passos a frente. Sempre.",
+        "habilidades": [
+          {
+            "nome": "Chamas Primais",
+            "tipo": "Alma",
+            "gatilho": "Acao principal, com a Alma Desperta",
+            "efeito": "Projeta chamas de natureza demonioaca primordial — nao fogo comum. Causa 5d10 de dano almico de fogo. Aplica Queimadura independente de resistencia a fogo do alvo. Estruturas e defesas espirituais nao sao imunes.",
+            "custo": "10 PA",
+            "limite": "2x por cena. Apos o segundo uso, David fica Cansado por 2 rodadas."
+          },
+          {
+            "nome": "Clinch",
+            "tipo": "Trilha",
+            "gatilho": "Acao principal, contra oponente no alcance corpo a corpo",
+            "efeito": "Agarra e imobiliza o oponente. O alvo nao pode se deslocar. Ataques de terceiros tem vantagem contra o alvo imobilizado.",
+            "custo": "2 STA",
+            "limite": "Mantem ate teste de Forca do alvo contra David."
+          },
+          {
+            "nome": "Gancho Incandescente",
+            "tipo": "Tecnica",
+            "gatilho": "Acao principal, contra oponente no alcance corpo a corpo",
+            "efeito": "Gancho circular carregado com chamas primais. Causa 3d6 de dano fisico mais 2d6 de dano de fogo. No critico, aplica Queimadura imediatamente sem necessidade de stack.",
+            "custo": "4 STA + 3 PA",
+            "limite": "1x por turno. Nao pode ser usada no mesmo turno que Clinch."
+          },
+          {
+            "nome": "Calculo Antecipado",
+            "tipo": "Fundacional",
+            "gatilho": "Ao inicio de qualquer confronto ou negociacao",
+            "efeito": "David ja processou os cenarios possiveis. Ganha +1 dado em todos os testes de Intelecto e Presenca na cena. Se o oponente tentar algo fora do que David calculou, o GM deve avisar o jogador que David nao esperava isso — e o bonus cai.",
+            "custo": "—",
+            "limite": "Passiva. Nao funciona em situacoes de total imprevisibilidade."
+          },
+          {
+            "nome": "Pira Absoluta",
+            "tipo": "Manifestacao",
+            "gatilho": "Quando David decide encerrar uma ameaca de forma definitiva",
+            "efeito": "Cria uma zona de chamas primais de 8 metros de raio. Todos dentro tomam 4d10 por rodada. A zona dura 3 rodadas e nao pode ser atravessada sem custo alto. David pode excluir aliados especificos do dano.",
+            "custo": "15 PA",
+            "limite": "1x por combate. Nao pode ser usado duas vezes na mesma cena."
+          }
+        ],
+        "relacoes": [
+          {
+            "personagem": "Lara Ao Naosu",
+            "tipo": "Familia genuina",
+            "desc": "Chegou como calculo de seguranca. Ficou como algo que nao planejou ter. Tem uma irma. Nao escolheu. Tem."
+          },
+          {
+            "personagem": "Dylan",
+            "tipo": "A unica pessoa alem da familia que David mantem proxima",
+            "desc": "Dylan faz o que quer. David e a unica pessoa que Dylan respeita de verdade. Isso e o suficiente para David."
+          },
+          {
+            "personagem": "Dark Akomoshi",
+            "tipo": "Monitorado — inseguranca real",
+            "desc": "Nao se sente seguro sobre Dark, especialmente apos o termino. Mantem Dark por perto por razoes que dependem de outros personagens. Monitora de longe."
+          },
+          {
+            "personagem": "Lucy",
+            "tipo": "Relacao entre realeza — sem performance",
+            "desc": "Duas pessoas de nobreza extrema que se conhecem bem e dispensam performance entre si. Amigavel. Funcional."
+          }
+        ],
+        "arco_aparicao": "Presente desde o inicio como irmao adotivo de Lara. A historia de como escolheu a familia Ao Naosu e revelada gradualmente.",
+        "dicas": "Calculista e frio — sempre tres passos a frente. Fala o suficiente. Silencio e informacao. O unico lugar onde o controle escorrega completamente e quando fuma. Nao demonstra afeto diretamente — demonstra atraves de protecao e antecipacao.",
+        "spoilers": "David reescreveu as memorias de toda a familia Ao Naosu para se inserir como irmao. A Fenix de Lara foi uma surpresa genuina — nao estava no calculo. Escolheu a familia por motivos pessoais de seguranca, nao estrategicos."
+      }
+    },
+    "Fichas de NPC/Dark Akomoshi.md": {
+      "isCountable": true,
+      "targetNodeType": "file",
+      "noteCount": 1,
+      "wordCount": 498,
+      "wordCountTowardGoal": 0,
+      "wordGoal": null,
+      "pageCount": 1.66,
+      "characterCount": 18685,
+      "nonWhitespaceCharacterCount": 17900,
+      "newlineCount": 199,
+      "readingTimeInMinutes": 1.879245283018868,
+      "linkCount": 0,
+      "embedCount": 0,
+      "aliases": null,
+      "createdDate": 1796584170225,
+      "modifiedDate": 1776278356293,
+      "sizeInBytes": 22719,
+      "sessionStart": {
+        "noteCount": 1,
+        "pageCount": 1.66,
+        "wordCount": 498,
+        "characterCount": 18685,
+        "nonWhitespaceCharacterCount": 17900,
+        "newlineCount": 199
+      },
+      "frontmatter": {
+        "nome": "Dark Akomoshi",
+        "titulo": "Portador de Hikari",
+        "versao": "Introducao da Campanha",
+        "raca": "hibrido",
+        "nivel": 55,
+        "classe": "lutador",
+        "forca": 3,
+        "agilidade": 4,
+        "corpo": 2,
+        "intelecto": 1,
+        "alma": 3,
+        "pa_base": 25,
+        "pa_bonus": 35,
+        "natureza": "Hibrido — Humano-Demonio",
+        "essencia": "Reencarnacao de Hikari, Deus do Sol",
+        "marca": "Simbolo solar no ombro direito",
+        "motivacao": "Seja forte. Ajude todos que puder.",
+        "habilidades": [
+          {
+            "nome": "Ponto de Ruptura",
+            "tipo": "Trilha",
+            "gatilho": "Apos agarrar ou prender o oponente via Clinch",
+            "efeito": "Golpeia ponto fraco do oponente. Causa 2d6 de dano e aplica Quebra de Defesa por 1 rodada.",
+            "custo": "4 STA",
+            "limite": "1x por turno. Nao pode ser usada no mesmo turno que Clinch."
+          },
+          {
+            "nome": "Sem Saida",
+            "tipo": "Trilha",
+            "gatilho": "Quando o oponente tenta se deslocar para fora do alcance de Dark",
+            "efeito": "Intercepta o movimento. O alvo nao conclui o deslocamento e perde a acao de movimento do turno.",
+            "custo": "3 STA",
+            "limite": "1x por rodada. So funciona contra oponentes ja atingidos."
+          },
+          {
+            "nome": "Colapso Forcado",
+            "tipo": "Trilha",
+            "gatilho": "Quando o oponente tem Quebra de Defesa ativa ou abaixo de 40% de HP",
+            "efeito": "Sequencia de golpes nos pontos fracos. Causa 4d6 de dano e o alvo fica Derrubado por 2 rodadas.",
+            "custo": "7 STA",
+            "limite": "1x por cena."
+          },
+          {
+            "nome": "Clinch",
+            "tipo": "Tecnica",
+            "gatilho": "Acao principal do turno, contra oponente no alcance corpo a corpo",
+            "efeito": "Agarra e imobiliza o oponente. O alvo nao pode se deslocar. Ataques de terceiros tem vantagem.",
+            "custo": "2 STA",
+            "limite": "1x por turno. Mantem ate teste de Forca do alvo contra Dark."
+          },
+          {
+            "nome": "Manji Kick com Agarray",
+            "tipo": "Tecnica",
+            "gatilho": "Acao principal do turno, contra oponente no alcance corpo a corpo",
+            "efeito": "Chute poderoso seguido de agarray. Causa 4d6 de dano. No critico aplica Quebra de Defesa por 1 rodada.",
+            "custo": "5 STA",
+            "limite": "1x por turno. Nao pode ser usada no mesmo turno que Clinch."
+          },
+          {
+            "nome": "Flechas de Fotons",
+            "tipo": "Alma",
+            "gatilho": "Acao principal do turno, com a Alma desperta",
+            "efeito": "Dispara ate 3 flechas de fotons. Causa 3d8 de dano perfurante por flecha.",
+            "custo": "5 PA por flecha. Cada flecha adicional custa +3 PA.",
+            "limite": "1x por turno. Nao combinavel com outra habilidade de Alma no mesmo turno."
+          },
+          {
+            "nome": "Flash Step",
+            "tipo": "Alma",
+            "gatilho": "Acao de movimento, ou reacao a um ataque recebido",
+            "efeito": "Desloca-se instantaneamente ate 15 metros sem provocar ataques de oportunidade. Como reacao, cancela o ataque e reposiciona.",
+            "custo": "3 PA",
+            "limite": "2x por cena. Como reacao, apenas 1x por rodada."
+          },
+          {
+            "nome": "Pressao Espiritual",
+            "tipo": "Alma",
+            "gatilho": "Acao principal do turno, com a Alma desperta",
+            "efeito": "Onda de pressao em cone de 10 metros. Alvos empurrados 4 metros e perdem acao de movimento. Colisao com estrutura causa 1d6.",
+            "custo": "6 PA",
+            "limite": "1x por cena. Na cena seguinte o custo dobra para 12 PA."
+          }
+        ],
+        "relacoes": [
+          {
+            "personagem": "Tsuki Kurayami",
+            "tipo": "Melhor amigo desde a infancia",
+            "desc": "O unico com quem Dark nao precisa manter nenhuma performance."
+          },
+          {
+            "personagem": "Lara Ao Naosu",
+            "tipo": "Parceira",
+            "desc": "Moram juntos. Passaram por um termino e voltaram."
+          },
+          {
+            "personagem": "Lucy (Lucifer)",
+            "tipo": "Amiga — tensao latente",
+            "desc": "Amizade genuina. Lucy desenvolveu sentimentos por ele e os reprimiu."
+          },
+          {
+            "personagem": "Hiro Yamada Bushi",
+            "tipo": "Figura paterna",
+            "desc": "Dark funciona como referencia paterna para Hiro de forma instintiva."
+          }
+        ],
+        "arco_aparicao": "Presente desde o inicio. Introducao, Revelacao Hibrida e arcos posteriores.",
+        "dicas": "Dark nao sabe que é hibrido nesta versao. Em combate sempre avança, nunca recua. Flash Step define o visual do combate dele.",
+        "spoilers": "Portador de Hikari — revelacao no momento de maior peso narrativo. Lucy sabia que o sangue o tornaria hibrido. A marca reage a outros portadores de essencias divinas."
+      }
+    },
+    "Fichas de NPC/Aiken Einno.md": {
+      "isCountable": true,
+      "targetNodeType": "file",
+      "noteCount": 1,
+      "wordCount": 475,
+      "wordCountTowardGoal": 0,
+      "wordGoal": null,
+      "pageCount": 1.5833333333333333,
+      "characterCount": 18597,
+      "nonWhitespaceCharacterCount": 17870,
+      "newlineCount": 190,
+      "readingTimeInMinutes": 1.7924528301886793,
+      "linkCount": 0,
+      "embedCount": 0,
+      "aliases": null,
+      "createdDate": 1796584170225,
+      "modifiedDate": 1776899492467,
+      "sizeInBytes": 22313,
+      "sessionStart": {
+        "noteCount": 1,
+        "pageCount": 1.5833333333333333,
+        "wordCount": 475,
+        "characterCount": 18597,
+        "nonWhitespaceCharacterCount": 17870,
+        "newlineCount": 190
+      },
+      "frontmatter": {
+        "nome": "Aiken Einno",
+        "titulo": "O Amor que Ensina",
+        "versao": "Quarto Arco — Versao Lore",
+        "raca": "hibrido",
+        "classe": "",
+        "trilha": "",
+        "nivel": 18,
+        "forca": 2,
+        "agilidade": 4,
+        "corpo": 2,
+        "intelecto": 3,
+        "alma": 3,
+        "pa_base": 25,
+        "pa_bonus": 10,
+        "tipo_ficha": "lore",
+        "natureza": "Hibrido — ligada ao demonio do assassinato. A ligacao nao e escolha nem heranca — e algo que habita nela.",
+        "essencia": "Ai = Amor / Naosu = Incondicional. O nome nao e coincidencia.",
+        "marca": "Nenhuma visivel em condicoes normais. Quando o demonio do assassinato se manifesta, algo muda nos olhos.",
+        "motivacao": "Amar, ensinar, ancorar. Enquanto puder.",
+        "papel_narrativo": "Amor da vida de Hiro. Ensinou-o a amar, a se esforcar, a aprender. Referencia ao arco da Reze (Chainsaw Man). Ficha de ameaca disponivel separadamente no Bestiario.",
+        "habilidades": [
+          {
+            "nome": "Ligacao com o Demonio do Assassinato",
+            "tipo": "Passiva",
+            "gatilho": "Passiva — sempre presente, geralmente dormente",
+            "efeito": "Aiken carrega o demonio do assassinato em estado latente. Em situacoes de ameaca extrema ao seu corpo ou a alguem que ama, o demonio pode emergir sem controle dela. Quando emerge, o GM assume controle temporario de suas acoes.",
+            "custo": "—",
+            "limite": "O demonio nao emerge por escolha de Aiken. Apenas em condicoes de estresse extremo definidas pelo GM."
+          },
+          {
+            "nome": "Ancora Emocional",
+            "tipo": "Fundacional",
+            "gatilho": "Em qualquer cena de vinculo com Hiro ou outro membro da Convergencia",
+            "efeito": "A presenca de Aiken estabiliza o estado emocional do personagem afetado. Remove estados de Confuso e Concussao de origem psicologica. Em termos narrativos, Hiro funciona melhor quando ela esta presente — e pior quando nao esta.",
+            "custo": "—",
+            "limite": "Efeito narrativo. O GM aplica conforme a cena."
+          },
+          {
+            "nome": "Instinto Fatal",
+            "tipo": "Tecnica",
+            "gatilho": "Quando Aiken ou alguem proximo esta em perigo imediato de morte",
+            "efeito": "Aiken reage com precisao cirurgica que ela mesma nao consegue explicar. Um unico ataque que causa 3d8 de dano e ignora DEF do alvo. Depois do ataque, Aiken fica Paralisada por 1 rodada — o demonio se retrai.",
+            "custo": "6 PA",
+            "limite": "1x por cena. Apos o uso, Aiken nao tem memoria clara do que fez."
+          },
+          {
+            "nome": "Ensinamentos",
+            "tipo": "Fundacional",
+            "gatilho": "Em cenas de treinamento ou aprendizado com Hiro",
+            "efeito": "Aiken transfere aprendizado de forma que se fixa fundo demais para ser esquecido. Qualquer capacidade que Hiro aprender com Aiken presente tem o bonus de nivel aplicado com 1 ponto adicional de eficiencia.",
+            "custo": "—",
+            "limite": "Efeito permanente — persiste mesmo apos Aiken nao estar mais presente."
+          }
+        ],
+        "relacoes": [
+          {
+            "personagem": "Hiro Yamada Bushi",
+            "tipo": "Amor da vida",
+            "desc": "Ensinou Hiro a amar, a se esforcar, a aprender. A ligacao deles e o eixo emocional do arco de Hiro."
+          },
+          {
+            "personagem": "Demonio do Assassinato",
+            "tipo": "Habitante interno — nao e aliado nem inimigo",
+            "desc": "O demonio existe nela. Nao conversa com ela, nao a guia. Apenas habita. E acorda quando precisa."
+          }
+        ],
+        "arco_aparicao": "Quarto arco — presente e central. Lute contra Hiro para salvar civis. O que aconteceu depois com o cadaver de Aiken e uma das cenas mais pesadas da campanha.",
+        "dicas": "Nao e fragil. Nao e vitima. E alguem que amou completamente e pagou por isso. Tratar Aiken como plot device para o trauma de Hiro diminui quem ela e — ela e uma pessoa inteira, nao um instrumento narrativo.",
+        "spoilers": "A luta de Hiro contra Aiken foi para salvar civis — nao havia outra saida. O cadaver foi esquartejado brutalmente. O peso disso em Hiro e um dos traumas cronologicos listados no perfil dele. Ficha de ameaca de Aiken possuida pelo demonio do assassinato esta no Bestiario."
+      }
+    },
+    "Fichas de Jogadores/Jogador_Template.md": {
+      "isCountable": true,
+      "targetNodeType": "file",
+      "noteCount": 1,
+      "wordCount": 366,
+      "wordCountTowardGoal": 0,
+      "wordGoal": null,
+      "pageCount": 1.22,
+      "characterCount": 16680,
+      "nonWhitespaceCharacterCount": 15942,
+      "newlineCount": 177,
+      "readingTimeInMinutes": 1.381132075471698,
+      "linkCount": 0,
+      "embedCount": 0,
+      "aliases": null,
+      "createdDate": 1796584170224,
+      "modifiedDate": 1779041204575,
+      "sizeInBytes": 18594,
+      "sessionStart": {
+        "noteCount": 1,
+        "pageCount": 1.22,
+        "wordCount": 366,
+        "characterCount": 16680,
+        "nonWhitespaceCharacterCount": 15942,
+        "newlineCount": 177
+      },
+      "frontmatter": {
+        "nome": "TEMPLATE",
+        "titulo": "TEMPLATE",
+        "tags": [
+          "personagem",
+          "covenant-souls"
+        ],
+        "raca": "humano",
+        "classe": "lutador",
+        "trilha": "Pé de Aço",
+        "nivel": 1,
+        "xp": 0,
+        "forca": 3,
+        "agilidade": 2,
+        "corpo": 3,
+        "intelecto": 1,
+        "alma": 1,
+        "pa_base": 25,
+        "pa_bonus": 0,
+        "hp_atual": 23,
+        "sta_atual": 38,
+        "pa_atual": 25,
+        "estado": "Normal",
+        "status_alma": "Hibernando",
+        "res_corte": 0,
+        "res_perfuracao": 0,
+        "res_impacto": 0,
+        "res_balistica": 0,
+        "res_almica": 0,
+        "personalidade": null,
+        "backstory": null,
+        "stacks": [
+          {
+            "nome": "",
+            "atual": 5,
+            "max": 7
+          }
+        ],
+        "capacidades": [
+          {
+            "nome": "Corpo-a-Corpo",
+            "nivel": 1
+          },
+          {
+            "nome": "Agilidade",
+            "nivel": 1
+          },
+          {
+            "nome": "Reflexos",
+            "nivel": 1
+          },
+          {
+            "nome": "Furtividade",
+            "nivel": 0
+          },
+          {
+            "nome": "Pontaria",
+            "nivel": 0
+          },
+          {
+            "nome": "Fortitude",
+            "nivel": 0
+          },
+          {
+            "nome": "Base Corporal",
+            "nivel": 1
+          },
+          {
+            "nome": "Resiliencia",
+            "nivel": 0
+          },
+          {
+            "nome": "Analisar",
+            "nivel": 0
+          },
+          {
+            "nome": "Medicina",
+            "nivel": 0
+          },
+          {
+            "nome": "Sanidade",
+            "nivel": 0
+          },
+          {
+            "nome": "Tecnologia",
+            "nivel": 0
+          },
+          {
+            "nome": "Presenca",
+            "nivel": 0
+          },
+          {
+            "nome": "Energia de Alma",
+            "nivel": 0
+          }
+        ],
+        "trilha_habilidades": [
+          {
+            "nome": "",
+            "desbloqueada": true,
+            "desc": ""
+          }
+        ],
+        "habilidades": [
+          {
+            "nome": "Músculos Reforçados",
+            "tipo": "Passiva",
+            "gatilho": "Nenhum",
+            "efeito": "A cada ponto extra alocado no atributo de força, o dano de golpes físicos aumentam um dado a mais",
+            "custo": "Nenhum",
+            "limite": "Nenhum"
+          },
+          {
+            "nome": "Adrenalina",
+            "tipo": "Fundacional",
+            "gatilho": "Ao entrar em combate com HP abaixo de 50%",
+            "efeito": "A cada ponto extra alocado no atributo de força, o dano de golpes físicos aumentam um dado a mais",
+            "custo": "+1 dado em todos os testes de ataque por 2 rodadas.",
+            "limite": "Uma vez por combate. Não acumula com Limiar Ativo."
+          }
+        ],
+        "equipamentos": [
+          {
+            "nome": "Atadura de Combate",
+            "tipo": "Item",
+            "desc": "Ataduras parcialmente sujas e com gotas de sangue, utilizadas para amenizar calos nas mãos em lutas"
+          },
+          {
+            "nome": "Garrafa de Saquê usada",
+            "tipo": "Miscelâneo",
+            "desc": "Uma garrafa de lacre ja violado e com metade ja vazia, o dono provavelmente ama beber"
+          }
+        ],
+        "notas": ""
+      }
+    },
+    "Fichas de Jogadores/Ficha de Vitor.md": {
+      "isCountable": true,
+      "targetNodeType": "file",
+      "noteCount": 1,
+      "wordCount": 549,
+      "wordCountTowardGoal": 0,
+      "wordGoal": null,
+      "pageCount": 1.83,
+      "characterCount": 20555,
+      "nonWhitespaceCharacterCount": 19669,
+      "newlineCount": 234,
+      "readingTimeInMinutes": 2.0716981132075474,
+      "linkCount": 0,
+      "embedCount": 0,
+      "aliases": null,
+      "createdDate": 1796584170224,
+      "modifiedDate": 1776367033454,
+      "sizeInBytes": 24452,
+      "sessionStart": {
+        "noteCount": 1,
+        "pageCount": 1.83,
+        "wordCount": 549,
+        "characterCount": 20555,
+        "nonWhitespaceCharacterCount": 19669,
+        "newlineCount": 234
+      },
+      "frontmatter": {
+        "nome": "Futashi Jin",
+        "titulo": "O Bebado da Capoeira",
+        "tags": [
+          "personagem",
+          "covenant-souls"
+        ],
+        "raca": "humano",
+        "classe": "lutador",
+        "trilha": "Pé de Aço",
+        "nivel": 1,
+        "xp": 0,
+        "forca": 3,
+        "agilidade": 2,
+        "corpo": 3,
+        "intelecto": 1,
+        "alma": 1,
+        "pa_base": 25,
+        "pa_bonus": 0,
+        "hp_atual": 24,
+        "sta_atual": 8,
+        "pa_atual": 25,
+        "estado": "Normal",
+        "status_alma": "Hibernando",
+        "res_corte": 0,
+        "res_perfuracao": 0,
+        "res_impacto": 0,
+        "res_balistica": 0,
+        "res_almica": 0,
+        "personalidade": null,
+        "backstory": "Jin dava aula de capoeira num galpão alugado em Salvador há onze anos. Não era academia chique — era o tipo de espaço que existe porque alguém acreditou o suficiente para alugar um lugar ruim e transformá-lo em algo que importava. Os alunos eram em maioria crianças do bairro que pagavam o que podiam e às vezes não pagavam nada. Jin cobrava o que dava. Quando não dava, deixava passar. Isso explica parte da dívida. A força sobrenatural que entrou no galpão naquela noite não tinha motivo claro. O que sabe é que havia alunos dentro quando aconteceu, que ele chegou depois, e que o que encontrou ao abrir a porta transformou permanentemente a forma como ele processa imagens. Fugiu para o Japão porque era longe o suficiente e porque havia uma dívida que ficaria mais perigosa que qualquer coisa sobrenatural se ele ficasse. O japonês foi aprendido na necessidade. A capoeira ficou no corpo porque o corpo não esquece o que a cabeça tenta abandonar. Sobreviveu como conseguiu — trabalhos que não perguntavam sobre documentação, lugares para dormir sem contrato, e a cachaça que entrou na categoria de essencial num determinado ponto do caminho. A Vigilância da Segurança o encontrou num estado que Jin descreveria como funcional. Viram o que havia sobrado — alguém que tinha visto o sobrenatural de perto, sobrevivido, e ainda estava de pé mesmo que o de pé fosse relativo. Foi contratado. As ordens chegam, ele cumpre, recebe o suficiente para pagar parte do que deve e manter o nível de cachaça necessário para que os dias sejam navegáveis. O olho morto é de quem já viu o suficiente para saber que pode sempre ficar pior. E a capoeira ainda está lá, nos reflexos e no gingado que aparece quando a situação exige, lembrando a todos que aquele homem de aparência cansada foi, em algum lugar e em algum tempo, algo considerável.",
+        "stacks": [
+          {
+            "nome": "",
+            "atual": 5,
+            "max": 7
+          }
+        ],
+        "capacidades": [
+          {
+            "nome": "Corpo-a-Corpo",
+            "nivel": 1
+          },
+          {
+            "nome": "Agilidade",
+            "nivel": 1
+          },
+          {
+            "nome": "Reflexos",
+            "nivel": 1
+          },
+          {
+            "nome": "Furtividade",
+            "nivel": 0
+          },
+          {
+            "nome": "Pontaria",
+            "nivel": 0
+          },
+          {
+            "nome": "Fortitude",
+            "nivel": 0
+          },
+          {
+            "nome": "Base Corporal",
+            "nivel": 1
+          },
+          {
+            "nome": "Resiliencia",
+            "nivel": 0
+          },
+          {
+            "nome": "Analisar",
+            "nivel": 0
+          },
+          {
+            "nome": "Medicina",
+            "nivel": 0
+          },
+          {
+            "nome": "Sanidade",
+            "nivel": 0
+          },
+          {
+            "nome": "Tecnologia",
+            "nivel": 0
+          },
+          {
+            "nome": "Presenca",
+            "nivel": 0
+          },
+          {
+            "nome": "Energia de Alma",
+            "nivel": 0
+          }
+        ],
+        "trilha_habilidades": [
+          {
+            "nome": "",
+            "desbloqueada": true,
+            "desc": ""
+          }
+        ],
+        "habilidades": [
+          {
+            "nome": "Músculos Reforçados",
+            "tipo": "Passiva",
+            "gatilho": "Nenhum",
+            "efeito": "A cada ponto extra alocado no atributo de força, o dano de golpes físicos aumentam um dado a mais",
+            "custo": "Nenhum",
+            "limite": "Nenhum"
+          },
+          {
+            "nome": "Adrenalina",
+            "tipo": "Fundacional",
+            "gatilho": "Ao entrar em combate com HP abaixo de 50%",
+            "efeito": "+1 dado em todos os testes de ataque por 2 rodadas.",
+            "custo": "Nenhum",
+            "limite": "Uma vez por combate. Não acumula com Limiar Ativo."
+          }
+        ],
+        "equipamentos": [
+          {
+            "nome": "Atadura de Combate",
+            "tipo": "Item",
+            "desc": "Ataduras parcialmente sujas e com gotas de sangue, utilizadas para amenizar calos nas mãos em lutas"
+          },
+          {
+            "nome": "Garrafa de Saquê usada",
+            "tipo": "Miscelâneo",
+            "desc": "Uma garrafa de lacre ja violado e com metade ja vazia, o dono provavelmente ama beber"
+          }
+        ],
+        "notas": ""
+      }
+    },
+    "Fichas de Jogadores/Ficha de Antoin.md": {
+      "isCountable": true,
+      "targetNodeType": "file",
+      "noteCount": 0,
+      "wordCount": 0,
+      "wordCountTowardGoal": 0,
+      "wordGoal": 0,
+      "pageCount": 0,
+      "characterCount": 0,
+      "nonWhitespaceCharacterCount": 0,
+      "newlineCount": 0,
+      "readingTimeInMinutes": 0,
+      "linkCount": 0,
+      "embedCount": 0,
+      "aliases": [],
+      "createdDate": 1796584170224,
+      "modifiedDate": 1776207553917,
+      "sizeInBytes": 23882,
+      "sessionStart": {
+        "noteCount": 0,
+        "pageCount": 0,
+        "wordCount": 0,
+        "characterCount": 0,
+        "nonWhitespaceCharacterCount": 0,
+        "newlineCount": 0
+      }
+    },
+    "Anotações Gerais/Painel_da_Campanha.md": {
+      "isCountable": true,
+      "targetNodeType": "file",
+      "noteCount": 0,
+      "wordCount": 0,
+      "wordCountTowardGoal": 0,
+      "wordGoal": 0,
+      "pageCount": 0,
+      "characterCount": 0,
+      "nonWhitespaceCharacterCount": 0,
+      "newlineCount": 0,
+      "readingTimeInMinutes": 0,
+      "linkCount": 0,
+      "embedCount": 0,
+      "aliases": [],
+      "createdDate": 1796584170223,
+      "modifiedDate": 1773420951919,
+      "sizeInBytes": 1787,
+      "sessionStart": {
+        "noteCount": 0,
+        "pageCount": 0,
+        "wordCount": 0,
+        "characterCount": 0,
+        "nonWhitespaceCharacterCount": 0,
+        "newlineCount": 0
+      }
+    },
+    "Anotações Gerais/Sem título.md": {
+      "isCountable": true,
+      "targetNodeType": "file",
+      "noteCount": 0,
+      "wordCount": 0,
+      "wordCountTowardGoal": 0,
+      "wordGoal": 0,
+      "pageCount": 0,
+      "characterCount": 0,
+      "nonWhitespaceCharacterCount": 0,
+      "newlineCount": 0,
+      "readingTimeInMinutes": 0,
+      "linkCount": 0,
+      "embedCount": 0,
+      "aliases": [],
+      "createdDate": 1796584170223,
+      "modifiedDate": 1793235401957,
+      "sizeInBytes": 5934,
+      "sessionStart": {
+        "noteCount": 0,
+        "pageCount": 0,
+        "wordCount": 0,
+        "characterCount": 0,
+        "nonWhitespaceCharacterCount": 0,
+        "newlineCount": 0
+      }
+    },
+    "Anotações Gerais/LEIA_PRIMEIRO.md": {
+      "isCountable": true,
+      "targetNodeType": "file",
+      "noteCount": 0,
+      "wordCount": 0,
+      "wordCountTowardGoal": 0,
+      "wordGoal": 0,
+      "pageCount": 0,
+      "characterCount": 0,
+      "nonWhitespaceCharacterCount": 0,
+      "newlineCount": 0,
+      "readingTimeInMinutes": 0,
+      "linkCount": 0,
+      "embedCount": 0,
+      "aliases": [],
+      "createdDate": 1796584170222,
+      "modifiedDate": 1773420946867,
+      "sizeInBytes": 2114,
+      "sessionStart": {
+        "noteCount": 0,
+        "pageCount": 0,
+        "wordCount": 0,
+        "characterCount": 0,
+        "nonWhitespaceCharacterCount": 0,
+        "newlineCount": 0
+      }
+    },
+    "Anotações Gerais/Arcos.md": {
+      "isCountable": true,
+      "targetNodeType": "file",
+      "noteCount": 0,
+      "wordCount": 0,
+      "wordCountTowardGoal": 0,
+      "wordGoal": 0,
+      "pageCount": 0,
+      "characterCount": 0,
+      "nonWhitespaceCharacterCount": 0,
+      "newlineCount": 0,
+      "readingTimeInMinutes": 0,
+      "linkCount": 0,
+      "embedCount": 0,
+      "aliases": [],
+      "createdDate": 1796584170221,
+      "modifiedDate": 1779134234990,
+      "sizeInBytes": 71457,
+      "sessionStart": {
+        "noteCount": 0,
+        "pageCount": 0,
+        "wordCount": 0,
+        "characterCount": 0,
+        "nonWhitespaceCharacterCount": 0,
+        "newlineCount": 0
+      }
+    },
+    "Anotações Gerais/COMANDO_ANALISE_ARCOS.md": {
+      "isCountable": true,
+      "targetNodeType": "file",
+      "noteCount": 0,
+      "wordCount": 0,
+      "wordCountTowardGoal": 0,
+      "wordGoal": 0,
+      "pageCount": 0,
+      "characterCount": 0,
+      "nonWhitespaceCharacterCount": 0,
+      "newlineCount": 0,
+      "readingTimeInMinutes": 0,
+      "linkCount": 0,
+      "embedCount": 0,
+      "aliases": [],
+      "createdDate": 1796584170222,
+      "modifiedDate": 1778967705718,
+      "sizeInBytes": 4325,
+      "sessionStart": {
+        "noteCount": 0,
+        "pageCount": 0,
+        "wordCount": 0,
+        "characterCount": 0,
+        "nonWhitespaceCharacterCount": 0,
+        "newlineCount": 0
+      }
+    },
+    "Anotações Gerais/Atualizar_XP_Em_Massa.md": {
+      "isCountable": true,
+      "targetNodeType": "file",
+      "noteCount": 0,
+      "wordCount": 0,
+      "wordCountTowardGoal": 0,
+      "wordGoal": 0,
+      "pageCount": 0,
+      "characterCount": 0,
+      "nonWhitespaceCharacterCount": 0,
+      "newlineCount": 0,
+      "readingTimeInMinutes": 0,
+      "linkCount": 0,
+      "embedCount": 0,
+      "aliases": [],
+      "createdDate": 1796584170222,
+      "modifiedDate": 1773420958007,
+      "sizeInBytes": 1579,
+      "sessionStart": {
+        "noteCount": 0,
+        "pageCount": 0,
+        "wordCount": 0,
+        "characterCount": 0,
+        "nonWhitespaceCharacterCount": 0,
+        "newlineCount": 0
+      }
+    },
+    "Anotações Gerais/Arco_03_-_O_Preco_do_Coracao_Expandido.md": {
+      "isCountable": true,
+      "targetNodeType": "file",
+      "noteCount": 0,
+      "wordCount": 0,
+      "wordCountTowardGoal": 0,
+      "wordGoal": 0,
+      "pageCount": 0,
+      "characterCount": 0,
+      "nonWhitespaceCharacterCount": 0,
+      "newlineCount": 0,
+      "readingTimeInMinutes": 0,
+      "linkCount": 0,
+      "embedCount": 0,
+      "aliases": [],
+      "createdDate": 1796584170220,
+      "modifiedDate": 1783638672194,
+      "sizeInBytes": 65634,
+      "sessionStart": {
+        "noteCount": 0,
+        "pageCount": 0,
+        "wordCount": 0,
+        "characterCount": 0,
+        "nonWhitespaceCharacterCount": 0,
+        "newlineCount": 0
+      }
+    },
+    "Anotações Gerais/Arco 4 - Parte 2.md": {
+      "isCountable": true,
+      "targetNodeType": "file",
+      "noteCount": 0,
+      "wordCount": 0,
+      "wordCountTowardGoal": 0,
+      "wordGoal": 0,
+      "pageCount": 0,
+      "characterCount": 0,
+      "nonWhitespaceCharacterCount": 0,
+      "newlineCount": 0,
+      "readingTimeInMinutes": 0,
+      "linkCount": 0,
+      "embedCount": 0,
+      "aliases": [],
+      "createdDate": 1796584170220,
+      "modifiedDate": 1794332362411,
+      "sizeInBytes": 54010,
+      "sessionStart": {
+        "noteCount": 0,
+        "pageCount": 0,
+        "wordCount": 0,
+        "characterCount": 0,
+        "nonWhitespaceCharacterCount": 0,
+        "newlineCount": 0
+      }
+    },
+    "Anotações Gerais/Arco 4 - Parte 1.md": {
+      "isCountable": true,
+      "targetNodeType": "file",
+      "noteCount": 0,
+      "wordCount": 0,
+      "wordCountTowardGoal": 0,
+      "wordGoal": 0,
+      "pageCount": 0,
+      "characterCount": 0,
+      "nonWhitespaceCharacterCount": 0,
+      "newlineCount": 0,
+      "readingTimeInMinutes": 0,
+      "linkCount": 0,
+      "embedCount": 0,
+      "aliases": [],
+      "createdDate": 1796584170219,
+      "modifiedDate": 1785640098411,
+      "sizeInBytes": 82087,
+      "sessionStart": {
+        "noteCount": 0,
+        "pageCount": 0,
+        "wordCount": 0,
+        "characterCount": 0,
+        "nonWhitespaceCharacterCount": 0,
+        "newlineCount": 0
+      }
+    }
+  }
+}
