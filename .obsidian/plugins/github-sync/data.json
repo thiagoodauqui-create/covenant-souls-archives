@@ -1,0 +1,9 @@
+{
+  "remoteURL": "https://github.com/thiagoodauqui-create/covenant-souls-archives.git",
+  "gitLocation": "",
+  "syncinterval": 0,
+  "isSyncOnLoad": true,
+  "checkStatusOnLoad": true,
+  "noticeLevel": "ALL",
+  "showSyncSuccessNotice": true
+}
