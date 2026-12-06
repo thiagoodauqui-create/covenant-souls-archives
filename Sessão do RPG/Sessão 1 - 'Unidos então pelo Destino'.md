@@ -1,0 +1,1 @@
+Micael ai fica preso no onibus e se encontra com seus amiguinhos
