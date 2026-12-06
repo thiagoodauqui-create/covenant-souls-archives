@@ -11,10 +11,14 @@
             "id": "b2ff23ab12f32769",
             "type": "leaf",
             "state": {
-              "type": "empty",
-              "state": {},
+              "type": "markdown",
+              "state": {
+                "file": "Sessão do RPG/Sessão 1 - 'Unidos então pelo Destino'.md",
+                "mode": "source",
+                "source": false
+              },
               "icon": "lucide-file",
-              "title": "Nova aba"
+              "title": "Sessão 1 - 'Unidos então pelo Destino'"
             }
           }
         ]
@@ -172,6 +176,8 @@
   },
   "left-ribbon": {
     "hiddenItems": {
+      "templater-obsidian:Templater": false,
+      "github-sync:Sync with Remote": false,
       "switcher:Abrir a troca rápida": false,
       "graph:Abrir visualização em gráfico": false,
       "canvas:Criar novo canvas": false,
@@ -182,5 +188,19 @@
     }
   },
   "active": "b2ff23ab12f32769",
-  "lastOpenFiles": []
+  "lastOpenFiles": [
+    "workspace.json",
+    "workspace-mobile.json",
+    "plugins/templater-obsidian/styles.css",
+    "plugins/templater-obsidian/manifest.json",
+    "plugins/templater-obsidian/main.js",
+    "plugins/templater-obsidian/data.json",
+    "plugins/obsidian-minimal-settings/styles.css",
+    "plugins/obsidian-minimal-settings/manifest.json",
+    "plugins/obsidian-minimal-settings/main.js",
+    "plugins/obsidian-minimal-settings/data.json",
+    "plugins/novel-word-count/styles.css",
+    "Sessões/Sessão 0 - Primeiros Passos.md",
+    "Ideias para o RPG/1687 - Presente.md"
+  ]
 }
