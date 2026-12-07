@@ -68,6 +68,33 @@
     "debugMode": false
   },
   "cachedCounts": {
+    "workspace-mobile.json": {
+      "isCountable": false,
+      "targetNodeType": "file",
+      "noteCount": 0,
+      "wordCount": 0,
+      "wordCountTowardGoal": 0,
+      "wordGoal": 0,
+      "pageCount": 0,
+      "characterCount": 0,
+      "nonWhitespaceCharacterCount": 0,
+      "newlineCount": 0,
+      "readingTimeInMinutes": 0,
+      "linkCount": 0,
+      "embedCount": 0,
+      "aliases": [],
+      "createdDate": 1796598764586,
+      "modifiedDate": 1796598764586,
+      "sizeInBytes": 6485,
+      "sessionStart": {
+        "noteCount": 0,
+        "pageCount": 0,
+        "wordCount": 0,
+        "characterCount": 0,
+        "nonWhitespaceCharacterCount": 0,
+        "newlineCount": 0
+      }
+    },
     "workspace.json": {
       "isCountable": false,
       "targetNodeType": "file",
@@ -95,31 +122,85 @@
         "newlineCount": 0
       }
     },
-    "workspace-mobile.json": {
-      "isCountable": false,
+    "SISTEMA RPG/Ideias pro sistema.md": {
+      "isCountable": true,
       "targetNodeType": "file",
-      "noteCount": 0,
-      "wordCount": 0,
+      "noteCount": 1,
+      "wordCount": 15,
       "wordCountTowardGoal": 0,
-      "wordGoal": 0,
-      "pageCount": 0,
-      "characterCount": 0,
-      "nonWhitespaceCharacterCount": 0,
-      "newlineCount": 0,
-      "readingTimeInMinutes": 0,
+      "wordGoal": null,
+      "pageCount": 0.05,
+      "characterCount": 103,
+      "nonWhitespaceCharacterCount": 87,
+      "newlineCount": 4,
+      "readingTimeInMinutes": 0.05660377358490566,
       "linkCount": 0,
       "embedCount": 0,
-      "aliases": [],
-      "createdDate": 1796598764586,
-      "modifiedDate": 1796598764586,
-      "sizeInBytes": 6485,
+      "aliases": null,
+      "createdDate": 1796584170240,
+      "modifiedDate": 1793228075617,
+      "sizeInBytes": 105,
       "sessionStart": {
-        "noteCount": 0,
-        "pageCount": 0,
-        "wordCount": 0,
-        "characterCount": 0,
-        "nonWhitespaceCharacterCount": 0,
-        "newlineCount": 0
+        "noteCount": 1,
+        "pageCount": 0.05,
+        "wordCount": 15,
+        "characterCount": 103,
+        "nonWhitespaceCharacterCount": 87,
+        "newlineCount": 4
+      }
+    },
+    "Sessões/Sessão 1 - O Sedimento.md": {
+      "isCountable": true,
+      "targetNodeType": "file",
+      "noteCount": 1,
+      "wordCount": 794,
+      "wordCountTowardGoal": 0,
+      "wordGoal": null,
+      "pageCount": 2.6466666666666665,
+      "characterCount": 4790,
+      "nonWhitespaceCharacterCount": 3936,
+      "newlineCount": 69,
+      "readingTimeInMinutes": 2.9962264150943394,
+      "linkCount": 0,
+      "embedCount": 0,
+      "aliases": null,
+      "createdDate": 1796584170241,
+      "modifiedDate": 1773604421843,
+      "sizeInBytes": 4957,
+      "sessionStart": {
+        "noteCount": 1,
+        "pageCount": 2.6466666666666665,
+        "wordCount": 794,
+        "characterCount": 4790,
+        "nonWhitespaceCharacterCount": 3936,
+        "newlineCount": 69
+      }
+    },
+    "Sessões/Sessão 3 - O Que os Mortos Deixaram.md": {
+      "isCountable": true,
+      "targetNodeType": "file",
+      "noteCount": 1,
+      "wordCount": 1234,
+      "wordCountTowardGoal": 0,
+      "wordGoal": null,
+      "pageCount": 4.113333333333333,
+      "characterCount": 7246,
+      "nonWhitespaceCharacterCount": 5923,
+      "newlineCount": 94,
+      "readingTimeInMinutes": 4.656603773584906,
+      "linkCount": 0,
+      "embedCount": 0,
+      "aliases": null,
+      "createdDate": 1796584170242,
+      "modifiedDate": 1773608556422,
+      "sizeInBytes": 7518,
+      "sessionStart": {
+        "noteCount": 1,
+        "pageCount": 4.113333333333333,
+        "wordCount": 1234,
+        "characterCount": 7246,
+        "nonWhitespaceCharacterCount": 5923,
+        "newlineCount": 94
       }
     },
     "Sessões/Sessão 4 - O Peso do que está por vir.md": {
@@ -176,60 +257,6 @@
         "newlineCount": 89
       }
     },
-    "Sessões/Sessão 3 - O Que os Mortos Deixaram.md": {
-      "isCountable": true,
-      "targetNodeType": "file",
-      "noteCount": 1,
-      "wordCount": 1234,
-      "wordCountTowardGoal": 0,
-      "wordGoal": null,
-      "pageCount": 4.113333333333333,
-      "characterCount": 7246,
-      "nonWhitespaceCharacterCount": 5923,
-      "newlineCount": 94,
-      "readingTimeInMinutes": 4.656603773584906,
-      "linkCount": 0,
-      "embedCount": 0,
-      "aliases": null,
-      "createdDate": 1796584170242,
-      "modifiedDate": 1773608556422,
-      "sizeInBytes": 7518,
-      "sessionStart": {
-        "noteCount": 1,
-        "pageCount": 4.113333333333333,
-        "wordCount": 1234,
-        "characterCount": 7246,
-        "nonWhitespaceCharacterCount": 5923,
-        "newlineCount": 94
-      }
-    },
-    "Sessões/Sessão 1 - O Sedimento.md": {
-      "isCountable": true,
-      "targetNodeType": "file",
-      "noteCount": 1,
-      "wordCount": 794,
-      "wordCountTowardGoal": 0,
-      "wordGoal": null,
-      "pageCount": 2.6466666666666665,
-      "characterCount": 4790,
-      "nonWhitespaceCharacterCount": 3936,
-      "newlineCount": 69,
-      "readingTimeInMinutes": 2.9962264150943394,
-      "linkCount": 0,
-      "embedCount": 0,
-      "aliases": null,
-      "createdDate": 1796584170241,
-      "modifiedDate": 1773604421843,
-      "sizeInBytes": 4957,
-      "sessionStart": {
-        "noteCount": 1,
-        "pageCount": 2.6466666666666665,
-        "wordCount": 794,
-        "characterCount": 4790,
-        "nonWhitespaceCharacterCount": 3936,
-        "newlineCount": 69
-      }
-    },
     "Sessões/Sessão 0 - Primeiros Passos.md": {
       "isCountable": true,
       "targetNodeType": "file",
@@ -255,87 +282,6 @@
         "characterCount": 9337,
         "nonWhitespaceCharacterCount": 7691,
         "newlineCount": 125
-      }
-    },
-    "SISTEMA RPG/Ideias pro sistema.md": {
-      "isCountable": true,
-      "targetNodeType": "file",
-      "noteCount": 1,
-      "wordCount": 15,
-      "wordCountTowardGoal": 0,
-      "wordGoal": null,
-      "pageCount": 0.05,
-      "characterCount": 103,
-      "nonWhitespaceCharacterCount": 87,
-      "newlineCount": 4,
-      "readingTimeInMinutes": 0.05660377358490566,
-      "linkCount": 0,
-      "embedCount": 0,
-      "aliases": null,
-      "createdDate": 1796584170240,
-      "modifiedDate": 1793228075617,
-      "sizeInBytes": 105,
-      "sessionStart": {
-        "noteCount": 1,
-        "pageCount": 0.05,
-        "wordCount": 15,
-        "characterCount": 103,
-        "nonWhitespaceCharacterCount": 87,
-        "newlineCount": 4
-      }
-    },
-    "Sessão do RPG/Sessão 1 - 'Unidos então pelo Destino'.md": {
-      "isCountable": true,
-      "targetNodeType": "file",
-      "noteCount": 1,
-      "wordCount": 462,
-      "wordCountTowardGoal": 0,
-      "wordGoal": null,
-      "pageCount": 1.54,
-      "characterCount": 2745,
-      "nonWhitespaceCharacterCount": 2262,
-      "newlineCount": 26,
-      "readingTimeInMinutes": 1.7433962264150944,
-      "linkCount": 0,
-      "embedCount": 0,
-      "aliases": null,
-      "createdDate": 1796600867785,
-      "modifiedDate": 1796606273378,
-      "sizeInBytes": 2794,
-      "sessionStart": {
-        "noteCount": 1,
-        "pageCount": 0.04,
-        "wordCount": 12,
-        "characterCount": 64,
-        "nonWhitespaceCharacterCount": 53,
-        "newlineCount": 1
-      }
-    },
-    "Sem título.md": {
-      "isCountable": true,
-      "targetNodeType": "file",
-      "noteCount": 1,
-      "wordCount": 0,
-      "wordCountTowardGoal": 0,
-      "wordGoal": null,
-      "pageCount": 0,
-      "characterCount": 0,
-      "nonWhitespaceCharacterCount": 0,
-      "newlineCount": 0,
-      "readingTimeInMinutes": 0,
-      "linkCount": 0,
-      "embedCount": 0,
-      "aliases": null,
-      "createdDate": 1796600867846,
-      "modifiedDate": 1796600867846,
-      "sizeInBytes": 0,
-      "sessionStart": {
-        "noteCount": 1,
-        "pageCount": 0,
-        "wordCount": 0,
-        "characterCount": 0,
-        "nonWhitespaceCharacterCount": 0,
-        "newlineCount": 0
       }
     },
     "Personagens Do RPG/Vígilia de Segurança/Yoru Niizuki.md": {
@@ -365,33 +311,6 @@
         "newlineCount": 218
       }
     },
-    "Personagens Do RPG/Vígilia de Segurança/Miku Hoshizakura.md": {
-      "isCountable": true,
-      "targetNodeType": "file",
-      "noteCount": 1,
-      "wordCount": 384,
-      "wordCountTowardGoal": 0,
-      "wordGoal": null,
-      "pageCount": 1.28,
-      "characterCount": 2221,
-      "nonWhitespaceCharacterCount": 1834,
-      "newlineCount": 9,
-      "readingTimeInMinutes": 1.4490566037735848,
-      "linkCount": 0,
-      "embedCount": 0,
-      "aliases": null,
-      "createdDate": 1796584170239,
-      "modifiedDate": 1796570375368,
-      "sizeInBytes": 2261,
-      "sessionStart": {
-        "noteCount": 1,
-        "pageCount": 1.28,
-        "wordCount": 384,
-        "characterCount": 2221,
-        "nonWhitespaceCharacterCount": 1834,
-        "newlineCount": 9
-      }
-    },
     "Personagens Do RPG/Vígilia de Segurança/Seraphyne Vaelthar.md": {
       "isCountable": true,
       "targetNodeType": "file",
@@ -419,112 +338,31 @@
         "newlineCount": 7
       }
     },
-    "Personagens Do RPG/Sociedade Alucard/Eloise.md": {
+    "Personagens Do RPG/Vígilia de Segurança/Miku Hoshizakura.md": {
       "isCountable": true,
       "targetNodeType": "file",
       "noteCount": 1,
-      "wordCount": 0,
+      "wordCount": 384,
       "wordCountTowardGoal": 0,
       "wordGoal": null,
-      "pageCount": 0,
-      "characterCount": 0,
-      "nonWhitespaceCharacterCount": 0,
-      "newlineCount": 0,
-      "readingTimeInMinutes": 0,
+      "pageCount": 1.28,
+      "characterCount": 2221,
+      "nonWhitespaceCharacterCount": 1834,
+      "newlineCount": 9,
+      "readingTimeInMinutes": 1.4490566037735848,
       "linkCount": 0,
       "embedCount": 0,
       "aliases": null,
-      "createdDate": 1796584170238,
-      "modifiedDate": 1778982238461,
-      "sizeInBytes": 0,
+      "createdDate": 1796584170239,
+      "modifiedDate": 1796570375368,
+      "sizeInBytes": 2261,
       "sessionStart": {
         "noteCount": 1,
-        "pageCount": 0,
-        "wordCount": 0,
-        "characterCount": 0,
-        "nonWhitespaceCharacterCount": 0,
-        "newlineCount": 0
-      }
-    },
-    "Personagens Do RPG/Sociedade Alucard/Lev Morozov.md": {
-      "isCountable": true,
-      "targetNodeType": "file",
-      "noteCount": 1,
-      "wordCount": 0,
-      "wordCountTowardGoal": 0,
-      "wordGoal": null,
-      "pageCount": 0,
-      "characterCount": 0,
-      "nonWhitespaceCharacterCount": 0,
-      "newlineCount": 0,
-      "readingTimeInMinutes": 0,
-      "linkCount": 0,
-      "embedCount": 0,
-      "aliases": null,
-      "createdDate": 1796584170238,
-      "modifiedDate": 1778982214821,
-      "sizeInBytes": 0,
-      "sessionStart": {
-        "noteCount": 1,
-        "pageCount": 0,
-        "wordCount": 0,
-        "characterCount": 0,
-        "nonWhitespaceCharacterCount": 0,
-        "newlineCount": 0
-      }
-    },
-    "Personagens Do RPG/Sociedade Alucard/Isolde.md": {
-      "isCountable": true,
-      "targetNodeType": "file",
-      "noteCount": 1,
-      "wordCount": 0,
-      "wordCountTowardGoal": 0,
-      "wordGoal": null,
-      "pageCount": 0,
-      "characterCount": 0,
-      "nonWhitespaceCharacterCount": 0,
-      "newlineCount": 0,
-      "readingTimeInMinutes": 0,
-      "linkCount": 0,
-      "embedCount": 0,
-      "aliases": null,
-      "createdDate": 1796584170238,
-      "modifiedDate": 1778982226717,
-      "sizeInBytes": 0,
-      "sessionStart": {
-        "noteCount": 1,
-        "pageCount": 0,
-        "wordCount": 0,
-        "characterCount": 0,
-        "nonWhitespaceCharacterCount": 0,
-        "newlineCount": 0
-      }
-    },
-    "Personagens Do RPG/Sociedade Alucard/Aldric Beaumont.md": {
-      "isCountable": true,
-      "targetNodeType": "file",
-      "noteCount": 1,
-      "wordCount": 0,
-      "wordCountTowardGoal": 0,
-      "wordGoal": null,
-      "pageCount": 0,
-      "characterCount": 0,
-      "nonWhitespaceCharacterCount": 0,
-      "newlineCount": 0,
-      "readingTimeInMinutes": 0,
-      "linkCount": 0,
-      "embedCount": 0,
-      "aliases": null,
-      "createdDate": 1796584170237,
-      "modifiedDate": 1778982243161,
-      "sizeInBytes": 0,
-      "sessionStart": {
-        "noteCount": 1,
-        "pageCount": 0,
-        "wordCount": 0,
-        "characterCount": 0,
-        "nonWhitespaceCharacterCount": 0,
-        "newlineCount": 0
+        "pageCount": 1.28,
+        "wordCount": 384,
+        "characterCount": 2221,
+        "nonWhitespaceCharacterCount": 1834,
+        "newlineCount": 9
       }
     },
     "Personagens Do RPG/Convergência/Yomi Fye.md": {
@@ -552,6 +390,33 @@
         "characterCount": 6117,
         "nonWhitespaceCharacterCount": 5054,
         "newlineCount": 82
+      }
+    },
+    "Personagens Do RPG/Convergência/Tsuki Kurayami.md": {
+      "isCountable": true,
+      "targetNodeType": "file",
+      "noteCount": 1,
+      "wordCount": 1013,
+      "wordCountTowardGoal": 0,
+      "wordGoal": null,
+      "pageCount": 3.3766666666666665,
+      "characterCount": 6076,
+      "nonWhitespaceCharacterCount": 5009,
+      "newlineCount": 66,
+      "readingTimeInMinutes": 3.822641509433962,
+      "linkCount": 0,
+      "embedCount": 0,
+      "aliases": null,
+      "createdDate": 1796584170237,
+      "modifiedDate": 1772847400659,
+      "sizeInBytes": 6275,
+      "sessionStart": {
+        "noteCount": 1,
+        "pageCount": 3.3766666666666665,
+        "wordCount": 1013,
+        "characterCount": 6076,
+        "nonWhitespaceCharacterCount": 5009,
+        "newlineCount": 66
       }
     },
     "Personagens Do RPG/Convergência/Lucy.md": {
@@ -608,33 +473,6 @@
         "newlineCount": 86
       }
     },
-    "Personagens Do RPG/Convergência/Tsuki Kurayami.md": {
-      "isCountable": true,
-      "targetNodeType": "file",
-      "noteCount": 1,
-      "wordCount": 1013,
-      "wordCountTowardGoal": 0,
-      "wordGoal": null,
-      "pageCount": 3.3766666666666665,
-      "characterCount": 6076,
-      "nonWhitespaceCharacterCount": 5009,
-      "newlineCount": 66,
-      "readingTimeInMinutes": 3.822641509433962,
-      "linkCount": 0,
-      "embedCount": 0,
-      "aliases": null,
-      "createdDate": 1796584170237,
-      "modifiedDate": 1772847400659,
-      "sizeInBytes": 6275,
-      "sessionStart": {
-        "noteCount": 1,
-        "pageCount": 3.3766666666666665,
-        "wordCount": 1013,
-        "characterCount": 6076,
-        "nonWhitespaceCharacterCount": 5009,
-        "newlineCount": 66
-      }
-    },
     "Personagens Do RPG/Convergência/Gin Yabusane.md": {
       "isCountable": true,
       "targetNodeType": "file",
@@ -660,87 +498,6 @@
         "characterCount": 5804,
         "nonWhitespaceCharacterCount": 4769,
         "newlineCount": 79
-      }
-    },
-    "Personagens Do RPG/Convergência/Hiro Yamada Bushi.md": {
-      "isCountable": true,
-      "targetNodeType": "file",
-      "noteCount": 1,
-      "wordCount": 1379,
-      "wordCountTowardGoal": 0,
-      "wordGoal": null,
-      "pageCount": 4.596666666666667,
-      "characterCount": 8070,
-      "nonWhitespaceCharacterCount": 6600,
-      "newlineCount": 93,
-      "readingTimeInMinutes": 5.203773584905661,
-      "linkCount": 0,
-      "embedCount": 0,
-      "aliases": null,
-      "createdDate": 1796584170236,
-      "modifiedDate": 1772851842351,
-      "sizeInBytes": 8360,
-      "sessionStart": {
-        "noteCount": 1,
-        "pageCount": 4.596666666666667,
-        "wordCount": 1379,
-        "characterCount": 8070,
-        "nonWhitespaceCharacterCount": 6600,
-        "newlineCount": 93
-      }
-    },
-    "Personagens Do RPG/Convergência/David.md": {
-      "isCountable": true,
-      "targetNodeType": "file",
-      "noteCount": 1,
-      "wordCount": 1416,
-      "wordCountTowardGoal": 0,
-      "wordGoal": null,
-      "pageCount": 4.72,
-      "characterCount": 8564,
-      "nonWhitespaceCharacterCount": 7072,
-      "newlineCount": 83,
-      "readingTimeInMinutes": 5.343396226415094,
-      "linkCount": 0,
-      "embedCount": 0,
-      "aliases": null,
-      "createdDate": 1796584170234,
-      "modifiedDate": 1772849383439,
-      "sizeInBytes": 8905,
-      "sessionStart": {
-        "noteCount": 1,
-        "pageCount": 4.72,
-        "wordCount": 1416,
-        "characterCount": 8564,
-        "nonWhitespaceCharacterCount": 7072,
-        "newlineCount": 83
-      }
-    },
-    "Personagens Do RPG/Convergência/Dark Akomoshi.md": {
-      "isCountable": true,
-      "targetNodeType": "file",
-      "noteCount": 1,
-      "wordCount": 1516,
-      "wordCountTowardGoal": 0,
-      "wordGoal": null,
-      "pageCount": 5.053333333333334,
-      "characterCount": 9238,
-      "nonWhitespaceCharacterCount": 7639,
-      "newlineCount": 94,
-      "readingTimeInMinutes": 5.720754716981132,
-      "linkCount": 0,
-      "embedCount": 0,
-      "aliases": null,
-      "createdDate": 1796584170234,
-      "modifiedDate": 1772847241235,
-      "sizeInBytes": 9494,
-      "sessionStart": {
-        "noteCount": 1,
-        "pageCount": 5.053333333333334,
-        "wordCount": 1516,
-        "characterCount": 9238,
-        "nonWhitespaceCharacterCount": 7639,
-        "newlineCount": 94
       }
     },
     "Personagens Do RPG/Convergência/Dylan.md": {
@@ -770,13 +527,94 @@
         "newlineCount": 83
       }
     },
-    "plugins/templater-obsidian/manifest.json": {
-      "isCountable": false,
+    "Personagens Do RPG/Convergência/Hiro Yamada Bushi.md": {
+      "isCountable": true,
       "targetNodeType": "file",
-      "noteCount": 0,
+      "noteCount": 1,
+      "wordCount": 1379,
+      "wordCountTowardGoal": 0,
+      "wordGoal": null,
+      "pageCount": 4.596666666666667,
+      "characterCount": 8070,
+      "nonWhitespaceCharacterCount": 6600,
+      "newlineCount": 93,
+      "readingTimeInMinutes": 5.203773584905661,
+      "linkCount": 0,
+      "embedCount": 0,
+      "aliases": null,
+      "createdDate": 1796584170236,
+      "modifiedDate": 1772851842351,
+      "sizeInBytes": 8360,
+      "sessionStart": {
+        "noteCount": 1,
+        "pageCount": 4.596666666666667,
+        "wordCount": 1379,
+        "characterCount": 8070,
+        "nonWhitespaceCharacterCount": 6600,
+        "newlineCount": 93
+      }
+    },
+    "Personagens Do RPG/Convergência/Dark Akomoshi.md": {
+      "isCountable": true,
+      "targetNodeType": "file",
+      "noteCount": 1,
+      "wordCount": 1516,
+      "wordCountTowardGoal": 0,
+      "wordGoal": null,
+      "pageCount": 5.053333333333334,
+      "characterCount": 9238,
+      "nonWhitespaceCharacterCount": 7639,
+      "newlineCount": 94,
+      "readingTimeInMinutes": 5.720754716981132,
+      "linkCount": 0,
+      "embedCount": 0,
+      "aliases": null,
+      "createdDate": 1796584170234,
+      "modifiedDate": 1772847241235,
+      "sizeInBytes": 9494,
+      "sessionStart": {
+        "noteCount": 1,
+        "pageCount": 5.053333333333334,
+        "wordCount": 1516,
+        "characterCount": 9238,
+        "nonWhitespaceCharacterCount": 7639,
+        "newlineCount": 94
+      }
+    },
+    "Personagens Do RPG/Convergência/David.md": {
+      "isCountable": true,
+      "targetNodeType": "file",
+      "noteCount": 1,
+      "wordCount": 1416,
+      "wordCountTowardGoal": 0,
+      "wordGoal": null,
+      "pageCount": 4.72,
+      "characterCount": 8564,
+      "nonWhitespaceCharacterCount": 7072,
+      "newlineCount": 83,
+      "readingTimeInMinutes": 5.343396226415094,
+      "linkCount": 0,
+      "embedCount": 0,
+      "aliases": null,
+      "createdDate": 1796584170234,
+      "modifiedDate": 1772849383439,
+      "sizeInBytes": 8905,
+      "sessionStart": {
+        "noteCount": 1,
+        "pageCount": 4.72,
+        "wordCount": 1416,
+        "characterCount": 8564,
+        "nonWhitespaceCharacterCount": 7072,
+        "newlineCount": 83
+      }
+    },
+    "Personagens Do RPG/Sociedade Alucard/Lev Morozov.md": {
+      "isCountable": true,
+      "targetNodeType": "file",
+      "noteCount": 1,
       "wordCount": 0,
       "wordCountTowardGoal": 0,
-      "wordGoal": 0,
+      "wordGoal": null,
       "pageCount": 0,
       "characterCount": 0,
       "nonWhitespaceCharacterCount": 0,
@@ -784,12 +622,12 @@
       "readingTimeInMinutes": 0,
       "linkCount": 0,
       "embedCount": 0,
-      "aliases": [],
-      "createdDate": 1796598764585,
-      "modifiedDate": 1796598764585,
-      "sizeInBytes": 341,
+      "aliases": null,
+      "createdDate": 1796584170238,
+      "modifiedDate": 1778982214821,
+      "sizeInBytes": 0,
       "sessionStart": {
-        "noteCount": 0,
+        "noteCount": 1,
         "pageCount": 0,
         "wordCount": 0,
         "characterCount": 0,
@@ -797,13 +635,13 @@
         "newlineCount": 0
       }
     },
-    "plugins/templater-obsidian/styles.css": {
-      "isCountable": false,
+    "Personagens Do RPG/Sociedade Alucard/Isolde.md": {
+      "isCountable": true,
       "targetNodeType": "file",
-      "noteCount": 0,
+      "noteCount": 1,
       "wordCount": 0,
       "wordCountTowardGoal": 0,
-      "wordGoal": 0,
+      "wordGoal": null,
       "pageCount": 0,
       "characterCount": 0,
       "nonWhitespaceCharacterCount": 0,
@@ -811,12 +649,12 @@
       "readingTimeInMinutes": 0,
       "linkCount": 0,
       "embedCount": 0,
-      "aliases": [],
-      "createdDate": 1796598764585,
-      "modifiedDate": 1796598764585,
-      "sizeInBytes": 5158,
+      "aliases": null,
+      "createdDate": 1796584170238,
+      "modifiedDate": 1778982226717,
+      "sizeInBytes": 0,
       "sessionStart": {
-        "noteCount": 0,
+        "noteCount": 1,
         "pageCount": 0,
         "wordCount": 0,
         "characterCount": 0,
@@ -824,13 +662,13 @@
         "newlineCount": 0
       }
     },
-    "plugins/templater-obsidian/main.js": {
-      "isCountable": false,
+    "Personagens Do RPG/Sociedade Alucard/Eloise.md": {
+      "isCountable": true,
       "targetNodeType": "file",
-      "noteCount": 0,
+      "noteCount": 1,
       "wordCount": 0,
       "wordCountTowardGoal": 0,
-      "wordGoal": 0,
+      "wordGoal": null,
       "pageCount": 0,
       "characterCount": 0,
       "nonWhitespaceCharacterCount": 0,
@@ -838,12 +676,12 @@
       "readingTimeInMinutes": 0,
       "linkCount": 0,
       "embedCount": 0,
-      "aliases": [],
-      "createdDate": 1796598764585,
-      "modifiedDate": 1796598764585,
-      "sizeInBytes": 339608,
+      "aliases": null,
+      "createdDate": 1796584170238,
+      "modifiedDate": 1778982238461,
+      "sizeInBytes": 0,
       "sessionStart": {
-        "noteCount": 0,
+        "noteCount": 1,
         "pageCount": 0,
         "wordCount": 0,
         "characterCount": 0,
@@ -851,13 +689,13 @@
         "newlineCount": 0
       }
     },
-    "plugins/templater-obsidian/data.json": {
-      "isCountable": false,
+    "Personagens Do RPG/Sociedade Alucard/Aldric Beaumont.md": {
+      "isCountable": true,
       "targetNodeType": "file",
-      "noteCount": 0,
+      "noteCount": 1,
       "wordCount": 0,
       "wordCountTowardGoal": 0,
-      "wordGoal": 0,
+      "wordGoal": null,
       "pageCount": 0,
       "characterCount": 0,
       "nonWhitespaceCharacterCount": 0,
@@ -865,12 +703,12 @@
       "readingTimeInMinutes": 0,
       "linkCount": 0,
       "embedCount": 0,
-      "aliases": [],
-      "createdDate": 1796598764583,
-      "modifiedDate": 1796598764583,
-      "sizeInBytes": 731,
+      "aliases": null,
+      "createdDate": 1796584170237,
+      "modifiedDate": 1778982243161,
+      "sizeInBytes": 0,
       "sessionStart": {
-        "noteCount": 0,
+        "noteCount": 1,
         "pageCount": 0,
         "wordCount": 0,
         "characterCount": 0,
@@ -878,40 +716,40 @@
         "newlineCount": 0
       }
     },
-    "plugins/obsidian-minimal-settings/styles.css": {
-      "isCountable": false,
+    "Sessão do RPG/Sessão 1 - 'Unidos então pelo Destino'.md": {
+      "isCountable": true,
       "targetNodeType": "file",
-      "noteCount": 0,
-      "wordCount": 0,
+      "noteCount": 1,
+      "wordCount": 690,
       "wordCountTowardGoal": 0,
-      "wordGoal": 0,
-      "pageCount": 0,
-      "characterCount": 0,
-      "nonWhitespaceCharacterCount": 0,
-      "newlineCount": 0,
-      "readingTimeInMinutes": 0,
+      "wordGoal": null,
+      "pageCount": 2.3,
+      "characterCount": 4042,
+      "nonWhitespaceCharacterCount": 3326,
+      "newlineCount": 34,
+      "readingTimeInMinutes": 2.6037735849056602,
       "linkCount": 0,
       "embedCount": 0,
-      "aliases": [],
-      "createdDate": 1796598764582,
-      "modifiedDate": 1796598764583,
-      "sizeInBytes": 91,
+      "aliases": null,
+      "createdDate": 1796600867785,
+      "modifiedDate": 1796613536252,
+      "sizeInBytes": 4109,
       "sessionStart": {
-        "noteCount": 0,
-        "pageCount": 0,
-        "wordCount": 0,
-        "characterCount": 0,
-        "nonWhitespaceCharacterCount": 0,
-        "newlineCount": 0
+        "noteCount": 1,
+        "pageCount": 1.54,
+        "wordCount": 462,
+        "characterCount": 2745,
+        "nonWhitespaceCharacterCount": 2262,
+        "newlineCount": 26
       }
     },
-    "plugins/obsidian-minimal-settings/manifest.json": {
-      "isCountable": false,
+    "Sem título.md": {
+      "isCountable": true,
       "targetNodeType": "file",
-      "noteCount": 0,
+      "noteCount": 1,
       "wordCount": 0,
       "wordCountTowardGoal": 0,
-      "wordGoal": 0,
+      "wordGoal": null,
       "pageCount": 0,
       "characterCount": 0,
       "nonWhitespaceCharacterCount": 0,
@@ -919,552 +757,12 @@
       "readingTimeInMinutes": 0,
       "linkCount": 0,
       "embedCount": 0,
-      "aliases": [],
-      "createdDate": 1796598764582,
-      "modifiedDate": 1796598764582,
-      "sizeInBytes": 358,
+      "aliases": null,
+      "createdDate": 1796600867846,
+      "modifiedDate": 1796600867846,
+      "sizeInBytes": 0,
       "sessionStart": {
-        "noteCount": 0,
-        "pageCount": 0,
-        "wordCount": 0,
-        "characterCount": 0,
-        "nonWhitespaceCharacterCount": 0,
-        "newlineCount": 0
-      }
-    },
-    "plugins/obsidian-minimal-settings/main.js": {
-      "isCountable": false,
-      "targetNodeType": "file",
-      "noteCount": 0,
-      "wordCount": 0,
-      "wordCountTowardGoal": 0,
-      "wordGoal": 0,
-      "pageCount": 0,
-      "characterCount": 0,
-      "nonWhitespaceCharacterCount": 0,
-      "newlineCount": 0,
-      "readingTimeInMinutes": 0,
-      "linkCount": 0,
-      "embedCount": 0,
-      "aliases": [],
-      "createdDate": 1796598764582,
-      "modifiedDate": 1796598764582,
-      "sizeInBytes": 31823,
-      "sessionStart": {
-        "noteCount": 0,
-        "pageCount": 0,
-        "wordCount": 0,
-        "characterCount": 0,
-        "nonWhitespaceCharacterCount": 0,
-        "newlineCount": 0
-      }
-    },
-    "plugins/obsidian-minimal-settings/data.json": {
-      "isCountable": false,
-      "targetNodeType": "file",
-      "noteCount": 0,
-      "wordCount": 0,
-      "wordCountTowardGoal": 0,
-      "wordGoal": 0,
-      "pageCount": 0,
-      "characterCount": 0,
-      "nonWhitespaceCharacterCount": 0,
-      "newlineCount": 0,
-      "readingTimeInMinutes": 0,
-      "linkCount": 0,
-      "embedCount": 0,
-      "aliases": [],
-      "createdDate": 1796598764582,
-      "modifiedDate": 1796598764582,
-      "sizeInBytes": 896,
-      "sessionStart": {
-        "noteCount": 0,
-        "pageCount": 0,
-        "wordCount": 0,
-        "characterCount": 0,
-        "nonWhitespaceCharacterCount": 0,
-        "newlineCount": 0
-      }
-    },
-    "plugins/novel-word-count/styles.css": {
-      "isCountable": false,
-      "targetNodeType": "file",
-      "noteCount": 0,
-      "wordCount": 0,
-      "wordCountTowardGoal": 0,
-      "wordGoal": 0,
-      "pageCount": 0,
-      "characterCount": 0,
-      "nonWhitespaceCharacterCount": 0,
-      "newlineCount": 0,
-      "readingTimeInMinutes": 0,
-      "linkCount": 0,
-      "embedCount": 0,
-      "aliases": [],
-      "createdDate": 1796598764581,
-      "modifiedDate": 1796598764581,
-      "sizeInBytes": 3579,
-      "sessionStart": {
-        "noteCount": 0,
-        "pageCount": 0,
-        "wordCount": 0,
-        "characterCount": 0,
-        "nonWhitespaceCharacterCount": 0,
-        "newlineCount": 0
-      }
-    },
-    "plugins/novel-word-count/data.json": {
-      "isCountable": false,
-      "targetNodeType": "file",
-      "noteCount": 0,
-      "wordCount": 0,
-      "wordCountTowardGoal": 0,
-      "wordGoal": 0,
-      "pageCount": 0,
-      "characterCount": 0,
-      "nonWhitespaceCharacterCount": 0,
-      "newlineCount": 0,
-      "readingTimeInMinutes": 0,
-      "linkCount": 0,
-      "embedCount": 0,
-      "aliases": [],
-      "createdDate": 1796598764580,
-      "modifiedDate": 1796598764580,
-      "sizeInBytes": 106210,
-      "sessionStart": {
-        "noteCount": 0,
-        "pageCount": 0,
-        "wordCount": 0,
-        "characterCount": 0,
-        "nonWhitespaceCharacterCount": 0,
-        "newlineCount": 0
-      }
-    },
-    "plugins/novel-word-count/main.js": {
-      "isCountable": false,
-      "targetNodeType": "file",
-      "noteCount": 0,
-      "wordCount": 0,
-      "wordCountTowardGoal": 0,
-      "wordGoal": 0,
-      "pageCount": 0,
-      "characterCount": 0,
-      "nonWhitespaceCharacterCount": 0,
-      "newlineCount": 0,
-      "readingTimeInMinutes": 0,
-      "linkCount": 0,
-      "embedCount": 0,
-      "aliases": [],
-      "createdDate": 1796598764581,
-      "modifiedDate": 1796598764581,
-      "sizeInBytes": 84701,
-      "sessionStart": {
-        "noteCount": 0,
-        "pageCount": 0,
-        "wordCount": 0,
-        "characterCount": 0,
-        "nonWhitespaceCharacterCount": 0,
-        "newlineCount": 0
-      }
-    },
-    "plugins/novel-word-count/manifest.json": {
-      "isCountable": false,
-      "targetNodeType": "file",
-      "noteCount": 0,
-      "wordCount": 0,
-      "wordCountTowardGoal": 0,
-      "wordGoal": 0,
-      "pageCount": 0,
-      "characterCount": 0,
-      "nonWhitespaceCharacterCount": 0,
-      "newlineCount": 0,
-      "readingTimeInMinutes": 0,
-      "linkCount": 0,
-      "embedCount": 0,
-      "aliases": [],
-      "createdDate": 1796598764581,
-      "modifiedDate": 1796598764581,
-      "sizeInBytes": 368,
-      "sessionStart": {
-        "noteCount": 0,
-        "pageCount": 0,
-        "wordCount": 0,
-        "characterCount": 0,
-        "nonWhitespaceCharacterCount": 0,
-        "newlineCount": 0
-      }
-    },
-    "plugins/metaedit/styles.css": {
-      "isCountable": false,
-      "targetNodeType": "file",
-      "noteCount": 0,
-      "wordCount": 0,
-      "wordCountTowardGoal": 0,
-      "wordGoal": 0,
-      "pageCount": 0,
-      "characterCount": 0,
-      "nonWhitespaceCharacterCount": 0,
-      "newlineCount": 0,
-      "readingTimeInMinutes": 0,
-      "linkCount": 0,
-      "embedCount": 0,
-      "aliases": [],
-      "createdDate": 1796598764579,
-      "modifiedDate": 1796598764579,
-      "sizeInBytes": 269,
-      "sessionStart": {
-        "noteCount": 0,
-        "pageCount": 0,
-        "wordCount": 0,
-        "characterCount": 0,
-        "nonWhitespaceCharacterCount": 0,
-        "newlineCount": 0
-      }
-    },
-    "plugins/metaedit/manifest.json": {
-      "isCountable": false,
-      "targetNodeType": "file",
-      "noteCount": 0,
-      "wordCount": 0,
-      "wordCountTowardGoal": 0,
-      "wordGoal": 0,
-      "pageCount": 0,
-      "characterCount": 0,
-      "nonWhitespaceCharacterCount": 0,
-      "newlineCount": 0,
-      "readingTimeInMinutes": 0,
-      "linkCount": 0,
-      "embedCount": 0,
-      "aliases": [],
-      "createdDate": 1796598764579,
-      "modifiedDate": 1796598764579,
-      "sizeInBytes": 261,
-      "sessionStart": {
-        "noteCount": 0,
-        "pageCount": 0,
-        "wordCount": 0,
-        "characterCount": 0,
-        "nonWhitespaceCharacterCount": 0,
-        "newlineCount": 0
-      }
-    },
-    "plugins/metaedit/main.js": {
-      "isCountable": false,
-      "targetNodeType": "file",
-      "noteCount": 0,
-      "wordCount": 0,
-      "wordCountTowardGoal": 0,
-      "wordGoal": 0,
-      "pageCount": 0,
-      "characterCount": 0,
-      "nonWhitespaceCharacterCount": 0,
-      "newlineCount": 0,
-      "readingTimeInMinutes": 0,
-      "linkCount": 0,
-      "embedCount": 0,
-      "aliases": [],
-      "createdDate": 1796598764579,
-      "modifiedDate": 1796598764579,
-      "sizeInBytes": 180833,
-      "sessionStart": {
-        "noteCount": 0,
-        "pageCount": 0,
-        "wordCount": 0,
-        "characterCount": 0,
-        "nonWhitespaceCharacterCount": 0,
-        "newlineCount": 0
-      }
-    },
-    "plugins/github-sync/manifest.json": {
-      "isCountable": false,
-      "targetNodeType": "file",
-      "noteCount": 0,
-      "wordCount": 0,
-      "wordCountTowardGoal": 0,
-      "wordGoal": 0,
-      "pageCount": 0,
-      "characterCount": 0,
-      "nonWhitespaceCharacterCount": 0,
-      "newlineCount": 0,
-      "readingTimeInMinutes": 0,
-      "linkCount": 0,
-      "embedCount": 0,
-      "aliases": [],
-      "createdDate": 1796598764577,
-      "modifiedDate": 1796598764577,
-      "sizeInBytes": 240,
-      "sessionStart": {
-        "noteCount": 0,
-        "pageCount": 0,
-        "wordCount": 0,
-        "characterCount": 0,
-        "nonWhitespaceCharacterCount": 0,
-        "newlineCount": 0
-      }
-    },
-    "plugins/github-sync/styles.css": {
-      "isCountable": false,
-      "targetNodeType": "file",
-      "noteCount": 0,
-      "wordCount": 0,
-      "wordCountTowardGoal": 0,
-      "wordGoal": 0,
-      "pageCount": 0,
-      "characterCount": 0,
-      "nonWhitespaceCharacterCount": 0,
-      "newlineCount": 0,
-      "readingTimeInMinutes": 0,
-      "linkCount": 0,
-      "embedCount": 0,
-      "aliases": [],
-      "createdDate": 1796598764577,
-      "modifiedDate": 1796598764577,
-      "sizeInBytes": 563,
-      "sessionStart": {
-        "noteCount": 0,
-        "pageCount": 0,
-        "wordCount": 0,
-        "characterCount": 0,
-        "nonWhitespaceCharacterCount": 0,
-        "newlineCount": 0
-      }
-    },
-    "plugins/github-sync/data.json": {
-      "isCountable": false,
-      "targetNodeType": "file",
-      "noteCount": 0,
-      "wordCount": 0,
-      "wordCountTowardGoal": 0,
-      "wordGoal": 0,
-      "pageCount": 0,
-      "characterCount": 0,
-      "nonWhitespaceCharacterCount": 0,
-      "newlineCount": 0,
-      "readingTimeInMinutes": 0,
-      "linkCount": 0,
-      "embedCount": 0,
-      "aliases": [],
-      "createdDate": 1796598764575,
-      "modifiedDate": 1796598764575,
-      "sizeInBytes": 271,
-      "sessionStart": {
-        "noteCount": 0,
-        "pageCount": 0,
-        "wordCount": 0,
-        "characterCount": 0,
-        "nonWhitespaceCharacterCount": 0,
-        "newlineCount": 0
-      }
-    },
-    "plugins/github-sync/main.js": {
-      "isCountable": false,
-      "targetNodeType": "file",
-      "noteCount": 0,
-      "wordCount": 0,
-      "wordCountTowardGoal": 0,
-      "wordGoal": 0,
-      "pageCount": 0,
-      "characterCount": 0,
-      "nonWhitespaceCharacterCount": 0,
-      "newlineCount": 0,
-      "readingTimeInMinutes": 0,
-      "linkCount": 0,
-      "embedCount": 0,
-      "aliases": [],
-      "createdDate": 1796598764576,
-      "modifiedDate": 1796598764576,
-      "sizeInBytes": 164375,
-      "sessionStart": {
-        "noteCount": 0,
-        "pageCount": 0,
-        "wordCount": 0,
-        "characterCount": 0,
-        "nonWhitespaceCharacterCount": 0,
-        "newlineCount": 0
-      }
-    },
-    "plugins/dataview/styles.css": {
-      "isCountable": false,
-      "targetNodeType": "file",
-      "noteCount": 0,
-      "wordCount": 0,
-      "wordCountTowardGoal": 0,
-      "wordGoal": 0,
-      "pageCount": 0,
-      "characterCount": 0,
-      "nonWhitespaceCharacterCount": 0,
-      "newlineCount": 0,
-      "readingTimeInMinutes": 0,
-      "linkCount": 0,
-      "embedCount": 0,
-      "aliases": [],
-      "createdDate": 1796598764575,
-      "modifiedDate": 1796598764575,
-      "sizeInBytes": 3106,
-      "sessionStart": {
-        "noteCount": 0,
-        "pageCount": 0,
-        "wordCount": 0,
-        "characterCount": 0,
-        "nonWhitespaceCharacterCount": 0,
-        "newlineCount": 0
-      }
-    },
-    "plugins/dataview/manifest.json": {
-      "isCountable": false,
-      "targetNodeType": "file",
-      "noteCount": 0,
-      "wordCount": 0,
-      "wordCountTowardGoal": 0,
-      "wordGoal": 0,
-      "pageCount": 0,
-      "characterCount": 0,
-      "nonWhitespaceCharacterCount": 0,
-      "newlineCount": 0,
-      "readingTimeInMinutes": 0,
-      "linkCount": 0,
-      "embedCount": 0,
-      "aliases": [],
-      "createdDate": 1796598764575,
-      "modifiedDate": 1796598764575,
-      "sizeInBytes": 368,
-      "sessionStart": {
-        "noteCount": 0,
-        "pageCount": 0,
-        "wordCount": 0,
-        "characterCount": 0,
-        "nonWhitespaceCharacterCount": 0,
-        "newlineCount": 0
-      }
-    },
-    "plugins/dataview/main.js": {
-      "isCountable": false,
-      "targetNodeType": "file",
-      "noteCount": 0,
-      "wordCount": 0,
-      "wordCountTowardGoal": 0,
-      "wordGoal": 0,
-      "pageCount": 0,
-      "characterCount": 0,
-      "nonWhitespaceCharacterCount": 0,
-      "newlineCount": 0,
-      "readingTimeInMinutes": 0,
-      "linkCount": 0,
-      "embedCount": 0,
-      "aliases": [],
-      "createdDate": 1796598764574,
-      "modifiedDate": 1796598764574,
-      "sizeInBytes": 1322944,
-      "sessionStart": {
-        "noteCount": 0,
-        "pageCount": 0,
-        "wordCount": 0,
-        "characterCount": 0,
-        "nonWhitespaceCharacterCount": 0,
-        "newlineCount": 0
-      }
-    },
-    "plugins/dataview/data.json": {
-      "isCountable": false,
-      "targetNodeType": "file",
-      "noteCount": 0,
-      "wordCount": 0,
-      "wordCountTowardGoal": 0,
-      "wordGoal": 0,
-      "pageCount": 0,
-      "characterCount": 0,
-      "nonWhitespaceCharacterCount": 0,
-      "newlineCount": 0,
-      "readingTimeInMinutes": 0,
-      "linkCount": 0,
-      "embedCount": 0,
-      "aliases": [],
-      "createdDate": 1796598764568,
-      "modifiedDate": 1796598764568,
-      "sizeInBytes": 886,
-      "sessionStart": {
-        "noteCount": 0,
-        "pageCount": 0,
-        "wordCount": 0,
-        "characterCount": 0,
-        "nonWhitespaceCharacterCount": 0,
-        "newlineCount": 0
-      }
-    },
-    "plugins/buttons/styles.css": {
-      "isCountable": false,
-      "targetNodeType": "file",
-      "noteCount": 0,
-      "wordCount": 0,
-      "wordCountTowardGoal": 0,
-      "wordGoal": 0,
-      "pageCount": 0,
-      "characterCount": 0,
-      "nonWhitespaceCharacterCount": 0,
-      "newlineCount": 0,
-      "readingTimeInMinutes": 0,
-      "linkCount": 0,
-      "embedCount": 0,
-      "aliases": [],
-      "createdDate": 1796598764568,
-      "modifiedDate": 1796598764568,
-      "sizeInBytes": 12762,
-      "sessionStart": {
-        "noteCount": 0,
-        "pageCount": 0,
-        "wordCount": 0,
-        "characterCount": 0,
-        "nonWhitespaceCharacterCount": 0,
-        "newlineCount": 0
-      }
-    },
-    "plugins/buttons/manifest.json": {
-      "isCountable": false,
-      "targetNodeType": "file",
-      "noteCount": 0,
-      "wordCount": 0,
-      "wordCountTowardGoal": 0,
-      "wordGoal": 0,
-      "pageCount": 0,
-      "characterCount": 0,
-      "nonWhitespaceCharacterCount": 0,
-      "newlineCount": 0,
-      "readingTimeInMinutes": 0,
-      "linkCount": 0,
-      "embedCount": 0,
-      "aliases": [],
-      "createdDate": 1796598764567,
-      "modifiedDate": 1796598764567,
-      "sizeInBytes": 298,
-      "sessionStart": {
-        "noteCount": 0,
-        "pageCount": 0,
-        "wordCount": 0,
-        "characterCount": 0,
-        "nonWhitespaceCharacterCount": 0,
-        "newlineCount": 0
-      }
-    },
-    "plugins/buttons/main.js": {
-      "isCountable": false,
-      "targetNodeType": "file",
-      "noteCount": 0,
-      "wordCount": 0,
-      "wordCountTowardGoal": 0,
-      "wordGoal": 0,
-      "pageCount": 0,
-      "characterCount": 0,
-      "nonWhitespaceCharacterCount": 0,
-      "newlineCount": 0,
-      "readingTimeInMinutes": 0,
-      "linkCount": 0,
-      "embedCount": 0,
-      "aliases": [],
-      "createdDate": 1796598764567,
-      "modifiedDate": 1796598764567,
-      "sizeInBytes": 196062,
-      "sessionStart": {
-        "noteCount": 0,
+        "noteCount": 1,
         "pageCount": 0,
         "wordCount": 0,
         "characterCount": 0,
@@ -1634,7 +932,7 @@
         "newlineCount": 111
       }
     },
-    "graph.json": {
+    "plugins/metaedit/styles.css": {
       "isCountable": false,
       "targetNodeType": "file",
       "noteCount": 0,
@@ -1649,9 +947,9 @@
       "linkCount": 0,
       "embedCount": 0,
       "aliases": [],
-      "createdDate": 1796598764566,
-      "modifiedDate": 1796598764566,
-      "sizeInBytes": 639,
+      "createdDate": 1796598764579,
+      "modifiedDate": 1796598764579,
+      "sizeInBytes": 269,
       "sessionStart": {
         "noteCount": 0,
         "pageCount": 0,
@@ -1661,686 +959,679 @@
         "newlineCount": 0
       }
     },
-    "História Covenant Souls/Arco 4 - As Engrenagens do Caos.md": {
-      "isCountable": true,
+    "plugins/metaedit/manifest.json": {
+      "isCountable": false,
       "targetNodeType": "file",
-      "noteCount": 1,
-      "wordCount": 12296,
+      "noteCount": 0,
+      "wordCount": 0,
       "wordCountTowardGoal": 0,
-      "wordGoal": null,
-      "pageCount": 40.986666666666665,
-      "characterCount": 71395,
-      "nonWhitespaceCharacterCount": 58493,
-      "newlineCount": 1149,
-      "readingTimeInMinutes": 46.4,
+      "wordGoal": 0,
+      "pageCount": 0,
+      "characterCount": 0,
+      "nonWhitespaceCharacterCount": 0,
+      "newlineCount": 0,
+      "readingTimeInMinutes": 0,
       "linkCount": 0,
       "embedCount": 0,
-      "aliases": null,
-      "createdDate": 1796584170231,
-      "modifiedDate": 1785802274337,
-      "sizeInBytes": 73109,
+      "aliases": [],
+      "createdDate": 1796598764579,
+      "modifiedDate": 1796598764579,
+      "sizeInBytes": 261,
       "sessionStart": {
-        "noteCount": 1,
-        "pageCount": 40.986666666666665,
-        "wordCount": 12296,
-        "characterCount": 71395,
-        "nonWhitespaceCharacterCount": 58493,
-        "newlineCount": 1149
+        "noteCount": 0,
+        "pageCount": 0,
+        "wordCount": 0,
+        "characterCount": 0,
+        "nonWhitespaceCharacterCount": 0,
+        "newlineCount": 0
       }
     },
-    "História Covenant Souls/Arco 3 - O Preço do Coração.md": {
-      "isCountable": true,
+    "plugins/metaedit/main.js": {
+      "isCountable": false,
       "targetNodeType": "file",
-      "noteCount": 1,
-      "wordCount": 12914,
+      "noteCount": 0,
+      "wordCount": 0,
       "wordCountTowardGoal": 0,
-      "wordGoal": null,
-      "pageCount": 43.04666666666667,
-      "characterCount": 75250,
-      "nonWhitespaceCharacterCount": 61718,
-      "newlineCount": 1219,
-      "readingTimeInMinutes": 48.73207547169811,
+      "wordGoal": 0,
+      "pageCount": 0,
+      "characterCount": 0,
+      "nonWhitespaceCharacterCount": 0,
+      "newlineCount": 0,
+      "readingTimeInMinutes": 0,
       "linkCount": 0,
       "embedCount": 0,
-      "aliases": null,
-      "createdDate": 1796584170230,
-      "modifiedDate": 1788285541703,
-      "sizeInBytes": 76836,
+      "aliases": [],
+      "createdDate": 1796598764579,
+      "modifiedDate": 1796598764579,
+      "sizeInBytes": 180833,
       "sessionStart": {
-        "noteCount": 1,
-        "pageCount": 43.04666666666667,
-        "wordCount": 12914,
-        "characterCount": 75250,
-        "nonWhitespaceCharacterCount": 61718,
-        "newlineCount": 1219
+        "noteCount": 0,
+        "pageCount": 0,
+        "wordCount": 0,
+        "characterCount": 0,
+        "nonWhitespaceCharacterCount": 0,
+        "newlineCount": 0
       }
     },
-    "História Covenant Souls/Arco 2 - Herança Gélida.md": {
-      "isCountable": true,
+    "plugins/obsidian-minimal-settings/data.json": {
+      "isCountable": false,
       "targetNodeType": "file",
-      "noteCount": 1,
-      "wordCount": 4668,
+      "noteCount": 0,
+      "wordCount": 0,
       "wordCountTowardGoal": 0,
-      "wordGoal": null,
-      "pageCount": 15.56,
-      "characterCount": 27121,
-      "nonWhitespaceCharacterCount": 22204,
-      "newlineCount": 424,
-      "readingTimeInMinutes": 17.61509433962264,
+      "wordGoal": 0,
+      "pageCount": 0,
+      "characterCount": 0,
+      "nonWhitespaceCharacterCount": 0,
+      "newlineCount": 0,
+      "readingTimeInMinutes": 0,
       "linkCount": 0,
       "embedCount": 0,
-      "aliases": null,
-      "createdDate": 1796584170230,
-      "modifiedDate": 1788284960187,
-      "sizeInBytes": 27757,
+      "aliases": [],
+      "createdDate": 1796598764582,
+      "modifiedDate": 1796598764582,
+      "sizeInBytes": 896,
       "sessionStart": {
-        "noteCount": 1,
-        "pageCount": 15.56,
-        "wordCount": 4668,
-        "characterCount": 27121,
-        "nonWhitespaceCharacterCount": 22204,
-        "newlineCount": 424
+        "noteCount": 0,
+        "pageCount": 0,
+        "wordCount": 0,
+        "characterCount": 0,
+        "nonWhitespaceCharacterCount": 0,
+        "newlineCount": 0
       }
     },
-    "História Covenant Souls/Arco 1 - A Praga de Kyoto.md": {
-      "isCountable": true,
+    "plugins/obsidian-minimal-settings/manifest.json": {
+      "isCountable": false,
       "targetNodeType": "file",
-      "noteCount": 1,
-      "wordCount": 2851,
+      "noteCount": 0,
+      "wordCount": 0,
       "wordCountTowardGoal": 0,
-      "wordGoal": null,
-      "pageCount": 9.503333333333334,
-      "characterCount": 16738,
-      "nonWhitespaceCharacterCount": 13748,
-      "newlineCount": 221,
-      "readingTimeInMinutes": 10.756716981132076,
+      "wordGoal": 0,
+      "pageCount": 0,
+      "characterCount": 0,
+      "nonWhitespaceCharacterCount": 0,
+      "newlineCount": 0,
+      "readingTimeInMinutes": 0,
       "linkCount": 0,
       "embedCount": 0,
-      "aliases": null,
-      "createdDate": 1796584170230,
-      "modifiedDate": 1785636636155,
-      "sizeInBytes": 17177,
+      "aliases": [],
+      "createdDate": 1796598764582,
+      "modifiedDate": 1796598764582,
+      "sizeInBytes": 358,
       "sessionStart": {
-        "noteCount": 1,
-        "pageCount": 9.503333333333334,
-        "wordCount": 2851,
-        "characterCount": 16738,
-        "nonWhitespaceCharacterCount": 13748,
-        "newlineCount": 221
+        "noteCount": 0,
+        "pageCount": 0,
+        "wordCount": 0,
+        "characterCount": 0,
+        "nonWhitespaceCharacterCount": 0,
+        "newlineCount": 0
       }
     },
-    "Fichas de Jogadores/Jogador_Template.md": {
-      "isCountable": true,
+    "plugins/obsidian-minimal-settings/styles.css": {
+      "isCountable": false,
       "targetNodeType": "file",
-      "noteCount": 1,
-      "wordCount": 366,
+      "noteCount": 0,
+      "wordCount": 0,
       "wordCountTowardGoal": 0,
-      "wordGoal": null,
-      "pageCount": 1.22,
-      "characterCount": 16680,
-      "nonWhitespaceCharacterCount": 15942,
-      "newlineCount": 177,
-      "readingTimeInMinutes": 1.381132075471698,
+      "wordGoal": 0,
+      "pageCount": 0,
+      "characterCount": 0,
+      "nonWhitespaceCharacterCount": 0,
+      "newlineCount": 0,
+      "readingTimeInMinutes": 0,
       "linkCount": 0,
       "embedCount": 0,
-      "aliases": null,
-      "createdDate": 1796584170224,
-      "modifiedDate": 1779041204575,
-      "sizeInBytes": 18594,
+      "aliases": [],
+      "createdDate": 1796598764582,
+      "modifiedDate": 1796598764583,
+      "sizeInBytes": 91,
       "sessionStart": {
-        "noteCount": 1,
-        "pageCount": 1.22,
-        "wordCount": 366,
-        "characterCount": 16680,
-        "nonWhitespaceCharacterCount": 15942,
-        "newlineCount": 177
-      },
-      "frontmatter": {
-        "nome": "TEMPLATE",
-        "titulo": "TEMPLATE",
-        "tags": [
-          "personagem",
-          "covenant-souls"
-        ],
-        "raca": "humano",
-        "classe": "lutador",
-        "trilha": "Pé de Aço",
-        "nivel": 1,
-        "xp": 0,
-        "forca": 3,
-        "agilidade": 2,
-        "corpo": 3,
-        "intelecto": 1,
-        "alma": 1,
-        "pa_base": 25,
-        "pa_bonus": 0,
-        "hp_atual": 23,
-        "sta_atual": 38,
-        "pa_atual": 25,
-        "estado": "Normal",
-        "status_alma": "Hibernando",
-        "res_corte": 0,
-        "res_perfuracao": 0,
-        "res_impacto": 0,
-        "res_balistica": 0,
-        "res_almica": 0,
-        "personalidade": null,
-        "backstory": null,
-        "stacks": [
-          {
-            "nome": "",
-            "atual": 5,
-            "max": 7
-          }
-        ],
-        "capacidades": [
-          {
-            "nome": "Corpo-a-Corpo",
-            "nivel": 1
-          },
-          {
-            "nome": "Agilidade",
-            "nivel": 1
-          },
-          {
-            "nome": "Reflexos",
-            "nivel": 1
-          },
-          {
-            "nome": "Furtividade",
-            "nivel": 0
-          },
-          {
-            "nome": "Pontaria",
-            "nivel": 0
-          },
-          {
-            "nome": "Fortitude",
-            "nivel": 0
-          },
-          {
-            "nome": "Base Corporal",
-            "nivel": 1
-          },
-          {
-            "nome": "Resiliencia",
-            "nivel": 0
-          },
-          {
-            "nome": "Analisar",
-            "nivel": 0
-          },
-          {
-            "nome": "Medicina",
-            "nivel": 0
-          },
-          {
-            "nome": "Sanidade",
-            "nivel": 0
-          },
-          {
-            "nome": "Tecnologia",
-            "nivel": 0
-          },
-          {
-            "nome": "Presenca",
-            "nivel": 0
-          },
-          {
-            "nome": "Energia de Alma",
-            "nivel": 0
-          }
-        ],
-        "trilha_habilidades": [
-          {
-            "nome": "",
-            "desbloqueada": true,
-            "desc": ""
-          }
-        ],
-        "habilidades": [
-          {
-            "nome": "Músculos Reforçados",
-            "tipo": "Passiva",
-            "gatilho": "Nenhum",
-            "efeito": "A cada ponto extra alocado no atributo de força, o dano de golpes físicos aumentam um dado a mais",
-            "custo": "Nenhum",
-            "limite": "Nenhum"
-          },
-          {
-            "nome": "Adrenalina",
-            "tipo": "Fundacional",
-            "gatilho": "Ao entrar em combate com HP abaixo de 50%",
-            "efeito": "A cada ponto extra alocado no atributo de força, o dano de golpes físicos aumentam um dado a mais",
-            "custo": "+1 dado em todos os testes de ataque por 2 rodadas.",
-            "limite": "Uma vez por combate. Não acumula com Limiar Ativo."
-          }
-        ],
-        "equipamentos": [
-          {
-            "nome": "Atadura de Combate",
-            "tipo": "Item",
-            "desc": "Ataduras parcialmente sujas e com gotas de sangue, utilizadas para amenizar calos nas mãos em lutas"
-          },
-          {
-            "nome": "Garrafa de Saquê usada",
-            "tipo": "Miscelâneo",
-            "desc": "Uma garrafa de lacre ja violado e com metade ja vazia, o dono provavelmente ama beber"
-          }
-        ],
-        "notas": ""
+        "noteCount": 0,
+        "pageCount": 0,
+        "wordCount": 0,
+        "characterCount": 0,
+        "nonWhitespaceCharacterCount": 0,
+        "newlineCount": 0
       }
     },
-    "Fichas de Jogadores/Ficha de Vitor.md": {
-      "isCountable": true,
+    "plugins/obsidian-minimal-settings/main.js": {
+      "isCountable": false,
       "targetNodeType": "file",
-      "noteCount": 1,
-      "wordCount": 549,
+      "noteCount": 0,
+      "wordCount": 0,
       "wordCountTowardGoal": 0,
-      "wordGoal": null,
-      "pageCount": 1.83,
-      "characterCount": 20555,
-      "nonWhitespaceCharacterCount": 19669,
-      "newlineCount": 234,
-      "readingTimeInMinutes": 2.0716981132075474,
+      "wordGoal": 0,
+      "pageCount": 0,
+      "characterCount": 0,
+      "nonWhitespaceCharacterCount": 0,
+      "newlineCount": 0,
+      "readingTimeInMinutes": 0,
       "linkCount": 0,
       "embedCount": 0,
-      "aliases": null,
-      "createdDate": 1796584170224,
-      "modifiedDate": 1776367033454,
-      "sizeInBytes": 24452,
+      "aliases": [],
+      "createdDate": 1796598764582,
+      "modifiedDate": 1796598764582,
+      "sizeInBytes": 31823,
       "sessionStart": {
-        "noteCount": 1,
-        "pageCount": 1.83,
-        "wordCount": 549,
-        "characterCount": 20555,
-        "nonWhitespaceCharacterCount": 19669,
-        "newlineCount": 234
-      },
-      "frontmatter": {
-        "nome": "Futashi Jin",
-        "titulo": "O Bebado da Capoeira",
-        "tags": [
-          "personagem",
-          "covenant-souls"
-        ],
-        "raca": "humano",
-        "classe": "lutador",
-        "trilha": "Pé de Aço",
-        "nivel": 1,
-        "xp": 0,
-        "forca": 3,
-        "agilidade": 2,
-        "corpo": 3,
-        "intelecto": 1,
-        "alma": 1,
-        "pa_base": 25,
-        "pa_bonus": 0,
-        "hp_atual": 24,
-        "sta_atual": 8,
-        "pa_atual": 25,
-        "estado": "Normal",
-        "status_alma": "Hibernando",
-        "res_corte": 0,
-        "res_perfuracao": 0,
-        "res_impacto": 0,
-        "res_balistica": 0,
-        "res_almica": 0,
-        "personalidade": null,
-        "backstory": "Jin dava aula de capoeira num galpão alugado em Salvador há onze anos. Não era academia chique — era o tipo de espaço que existe porque alguém acreditou o suficiente para alugar um lugar ruim e transformá-lo em algo que importava. Os alunos eram em maioria crianças do bairro que pagavam o que podiam e às vezes não pagavam nada. Jin cobrava o que dava. Quando não dava, deixava passar. Isso explica parte da dívida. A força sobrenatural que entrou no galpão naquela noite não tinha motivo claro. O que sabe é que havia alunos dentro quando aconteceu, que ele chegou depois, e que o que encontrou ao abrir a porta transformou permanentemente a forma como ele processa imagens. Fugiu para o Japão porque era longe o suficiente e porque havia uma dívida que ficaria mais perigosa que qualquer coisa sobrenatural se ele ficasse. O japonês foi aprendido na necessidade. A capoeira ficou no corpo porque o corpo não esquece o que a cabeça tenta abandonar. Sobreviveu como conseguiu — trabalhos que não perguntavam sobre documentação, lugares para dormir sem contrato, e a cachaça que entrou na categoria de essencial num determinado ponto do caminho. A Vigilância da Segurança o encontrou num estado que Jin descreveria como funcional. Viram o que havia sobrado — alguém que tinha visto o sobrenatural de perto, sobrevivido, e ainda estava de pé mesmo que o de pé fosse relativo. Foi contratado. As ordens chegam, ele cumpre, recebe o suficiente para pagar parte do que deve e manter o nível de cachaça necessário para que os dias sejam navegáveis. O olho morto é de quem já viu o suficiente para saber que pode sempre ficar pior. E a capoeira ainda está lá, nos reflexos e no gingado que aparece quando a situação exige, lembrando a todos que aquele homem de aparência cansada foi, em algum lugar e em algum tempo, algo considerável.",
-        "stacks": [
-          {
-            "nome": "",
-            "atual": 5,
-            "max": 7
-          }
-        ],
-        "capacidades": [
-          {
-            "nome": "Corpo-a-Corpo",
-            "nivel": 1
-          },
-          {
-            "nome": "Agilidade",
-            "nivel": 1
-          },
-          {
-            "nome": "Reflexos",
-            "nivel": 1
-          },
-          {
-            "nome": "Furtividade",
-            "nivel": 0
-          },
-          {
-            "nome": "Pontaria",
-            "nivel": 0
-          },
-          {
-            "nome": "Fortitude",
-            "nivel": 0
-          },
-          {
-            "nome": "Base Corporal",
-            "nivel": 1
-          },
-          {
-            "nome": "Resiliencia",
-            "nivel": 0
-          },
-          {
-            "nome": "Analisar",
-            "nivel": 0
-          },
-          {
-            "nome": "Medicina",
-            "nivel": 0
-          },
-          {
-            "nome": "Sanidade",
-            "nivel": 0
-          },
-          {
-            "nome": "Tecnologia",
-            "nivel": 0
-          },
-          {
-            "nome": "Presenca",
-            "nivel": 0
-          },
-          {
-            "nome": "Energia de Alma",
-            "nivel": 0
-          }
-        ],
-        "trilha_habilidades": [
-          {
-            "nome": "",
-            "desbloqueada": true,
-            "desc": ""
-          }
-        ],
-        "habilidades": [
-          {
-            "nome": "Músculos Reforçados",
-            "tipo": "Passiva",
-            "gatilho": "Nenhum",
-            "efeito": "A cada ponto extra alocado no atributo de força, o dano de golpes físicos aumentam um dado a mais",
-            "custo": "Nenhum",
-            "limite": "Nenhum"
-          },
-          {
-            "nome": "Adrenalina",
-            "tipo": "Fundacional",
-            "gatilho": "Ao entrar em combate com HP abaixo de 50%",
-            "efeito": "+1 dado em todos os testes de ataque por 2 rodadas.",
-            "custo": "Nenhum",
-            "limite": "Uma vez por combate. Não acumula com Limiar Ativo."
-          }
-        ],
-        "equipamentos": [
-          {
-            "nome": "Atadura de Combate",
-            "tipo": "Item",
-            "desc": "Ataduras parcialmente sujas e com gotas de sangue, utilizadas para amenizar calos nas mãos em lutas"
-          },
-          {
-            "nome": "Garrafa de Saquê usada",
-            "tipo": "Miscelâneo",
-            "desc": "Uma garrafa de lacre ja violado e com metade ja vazia, o dono provavelmente ama beber"
-          }
-        ],
-        "notas": ""
+        "noteCount": 0,
+        "pageCount": 0,
+        "wordCount": 0,
+        "characterCount": 0,
+        "nonWhitespaceCharacterCount": 0,
+        "newlineCount": 0
       }
     },
-    "Fichas de Jogadores/Ficha de Antoin.md": {
-      "isCountable": true,
+    "plugins/templater-obsidian/manifest.json": {
+      "isCountable": false,
       "targetNodeType": "file",
-      "noteCount": 1,
-      "wordCount": 549,
+      "noteCount": 0,
+      "wordCount": 0,
       "wordCountTowardGoal": 0,
-      "wordGoal": null,
-      "pageCount": 1.83,
-      "characterCount": 20549,
-      "nonWhitespaceCharacterCount": 19666,
-      "newlineCount": 231,
-      "readingTimeInMinutes": 2.0716981132075474,
+      "wordGoal": 0,
+      "pageCount": 0,
+      "characterCount": 0,
+      "nonWhitespaceCharacterCount": 0,
+      "newlineCount": 0,
+      "readingTimeInMinutes": 0,
       "linkCount": 0,
       "embedCount": 0,
-      "aliases": null,
-      "createdDate": 1796584170224,
-      "modifiedDate": 1776207553917,
-      "sizeInBytes": 23882,
+      "aliases": [],
+      "createdDate": 1796598764585,
+      "modifiedDate": 1796598764585,
+      "sizeInBytes": 341,
       "sessionStart": {
-        "noteCount": 1,
-        "pageCount": 1.83,
-        "wordCount": 549,
-        "characterCount": 20549,
-        "nonWhitespaceCharacterCount": 19666,
-        "newlineCount": 231
-      },
-      "frontmatter": {
-        "nome": "Kenchi Fukushu",
-        "titulo": "O Combatente Amargurado",
-        "tags": [
-          "personagem",
-          "covenant-souls"
-        ],
-        "raca": "hibrido",
-        "classe": "combatente",
-        "trilha": "combustao",
-        "nivel": 1,
-        "xp": 0,
-        "forca": 2,
-        "agilidade": 2,
-        "corpo": 1,
-        "intelecto": 2,
-        "alma": 3,
-        "pa_base": 25,
-        "pa_bonus": 0,
-        "hp_atual": 20,
-        "sta_atual": 29,
-        "pa_atual": 25,
-        "estado": "Normal",
-        "status_alma": "Hibernando",
-        "res_corte": 0,
-        "res_perfuracao": 0,
-        "res_impacto": 0,
-        "res_balistica": 0,
-        "res_almica": 0,
-        "personalidade": null,
-        "backstory": "Kenchi Fukushi nasceu de algo que não deveria ter acontecido — uma humana e um demônio infiltrado na sociedade, vivendo uma mentira que durou tempo suficiente para produzir uma criança. Quando sua mãe descobriu o que seu pai era, ele desapareceu sem deixar nada além das adagas e do silêncio. O que sobrou foi uma família desestruturada antes mesmo de ter tempo de ser família, uma mãe que o defendeu com o que tinha e fugiu com o que podia, até que pessoas muito poderosas decidiram que ela precisava responder por algo que não era culpa dela. Kenchi não sabe o que aconteceu depois disso. Só sabe que ela não voltou. Cresceu carregando isso — a raiva, a amargura, e um sonho de vingança enraizado fundo demais para ser arrancado por qualquer coisa que a vida jogasse em cima. As adagas do pai ficaram com ele, não por afeto, mas porque eram tudo que havia sobrado e porque um dia iam ser úteis. Esconder o que era funcionou por um tempo. Não durou. A Vigilância da Segurança o encontrou quando o esconderijo acabou e colocou duas opções na mesa — morrer sem concluir nada, ou viver cumprindo ordens. Morrer nunca foi opção. Agora está aqui, recém contratado, com uma espada no cinto e as adagas do pai no lugar de sempre, esperando a próxima ordem e contando os dias para o momento em que a ordem for sua.",
-        "stacks": [
-          {
-            "nome": "",
-            "atual": 0,
-            "max": 5
-          }
-        ],
-        "capacidades": [
-          {
-            "nome": "Corpo-a-Corpo",
-            "nivel": 1
-          },
-          {
-            "nome": "Agilidade",
-            "nivel": 1
-          },
-          {
-            "nome": "Reflexos",
-            "nivel": 1
-          },
-          {
-            "nome": "Furtividade",
-            "nivel": 1
-          },
-          {
-            "nome": "Pontaria",
-            "nivel": 0
-          },
-          {
-            "nome": "Fortitude",
-            "nivel": 0
-          },
-          {
-            "nome": "Base Corporal",
-            "nivel": 0
-          },
-          {
-            "nome": "Resiliencia",
-            "nivel": 0
-          },
-          {
-            "nome": "Analisar",
-            "nivel": 0
-          },
-          {
-            "nome": "Medicina",
-            "nivel": 0
-          },
-          {
-            "nome": "Sanidade",
-            "nivel": 0
-          },
-          {
-            "nome": "Tecnologia",
-            "nivel": 0
-          },
-          {
-            "nome": "Presenca",
-            "nivel": 0
-          },
-          {
-            "nome": "Energia de Alma",
-            "nivel": 1
-          }
-        ],
-        "trilha_habilidades": [
-          {
-            "nome": "",
-            "desbloqueada": true,
-            "desc": ""
-          }
-        ],
-        "habilidades": [
-          {
-            "nome": "Instinto de Sobrevivência",
-            "tipo": "Fundacional",
-            "gatilho": "Ao entrar em estado de Derrubado",
-            "efeito": "O personagem resiste ao colapso por mais 1 rodada — age normalmente antes de cair. Ao fim da rodada extra, entra em Derrubado normalmente.",
-            "custo": "5 PA",
-            "limite": "Uma vez por combate. Não pode ser usado se o personagem já usou Instinto de Sobrevivência nesta sessão."
-          }
-        ],
-        "equipamentos": [
-          {
-            "nome": "Espada Medieval",
-            "tipo": "Arma Branca",
-            "desc": "Uma arma média de peso razoavel, bastante utilizada em tempos antigos, hoje em dia poucos tem..."
-          },
-          {
-            "nome": "Adagas com Gravura",
-            "tipo": "Arma Branca",
-            "desc": "Adagas com gravuras de dragão nas lâminas, deixadas por um antigo demônio que não se importava com o proprio passado"
-          }
-        ],
-        "notas": ""
+        "noteCount": 0,
+        "pageCount": 0,
+        "wordCount": 0,
+        "characterCount": 0,
+        "nonWhitespaceCharacterCount": 0,
+        "newlineCount": 0
       }
     },
-    "Fichas de NPC/Dylan.md": {
-      "isCountable": true,
+    "plugins/templater-obsidian/styles.css": {
+      "isCountable": false,
       "targetNodeType": "file",
-      "noteCount": 1,
-      "wordCount": 475,
+      "noteCount": 0,
+      "wordCount": 0,
       "wordCountTowardGoal": 0,
-      "wordGoal": null,
-      "pageCount": 1.5833333333333333,
-      "characterCount": 18597,
-      "nonWhitespaceCharacterCount": 17870,
-      "newlineCount": 190,
-      "readingTimeInMinutes": 1.7924528301886793,
+      "wordGoal": 0,
+      "pageCount": 0,
+      "characterCount": 0,
+      "nonWhitespaceCharacterCount": 0,
+      "newlineCount": 0,
+      "readingTimeInMinutes": 0,
       "linkCount": 0,
       "embedCount": 0,
-      "aliases": null,
-      "createdDate": 1796584170226,
-      "modifiedDate": 1776899251286,
-      "sizeInBytes": 22081,
+      "aliases": [],
+      "createdDate": 1796598764585,
+      "modifiedDate": 1796598764585,
+      "sizeInBytes": 5158,
       "sessionStart": {
-        "noteCount": 1,
-        "pageCount": 1.5833333333333333,
-        "wordCount": 475,
-        "characterCount": 18597,
-        "nonWhitespaceCharacterCount": 17870,
-        "newlineCount": 190
-      },
-      "frontmatter": {
-        "nome": "Dylan",
-        "titulo": "O Ceifeiro Carmesim",
-        "versao": "Presente desde o Inicio",
-        "raca": "demonio",
-        "classe": "combatente",
-        "trilha": "supressao",
-        "nivel": 55,
-        "forca": 3,
-        "agilidade": 4,
-        "corpo": 4,
-        "intelecto": 1,
-        "alma": 2,
-        "pa_base": 25,
-        "pa_bonus": 20,
-        "natureza": "Demonio — Ceifeiro potencialmente imortal. Quando morre, volta para consumir o sangue de quem o matou.",
-        "essencia": "Afinidade com sangue despertada ao vingar a morte do pai. Nunca escolheu isso — apenas acordou.",
-        "marca": "Cicatrizes permanentes no rosto e corpo — marcas do dia em que matou os assassinos do pai nas revoltas da Parede da Nevada.",
-        "motivacao": "David esta la. Isso e suficiente.",
-        "habilidades": [
-          {
-            "nome": "Impacto Violento",
-            "tipo": "Trilha",
-            "gatilho": "Acao principal, com deslocamento em direcao ao oponente naquele turno",
-            "efeito": "Ataque com impulso total. Causa dano da arma mais 1d8 adicional. Ganha vantagem no proximo contra-ataque naquele turno.",
-            "custo": "3 STA",
-            "limite": "Disponivel sempre que Dylan se deslocou em direcao ao alvo no mesmo turno."
-          },
-          {
-            "nome": "Foices Sangrentas",
-            "tipo": "Tecnica",
-            "gatilho": "Acao principal — Dylan usa suas foices como arma",
-            "efeito": "Golpe duplo com as foices. Causa 2d8 de dano cortante. Se ambos os golpes acertarem o mesmo alvo, aplica 2 stacks de Sangramento.",
-            "custo": "3 STA",
-            "limite": "Requer duas foices equipadas. 1x por turno."
-          },
-          {
-            "nome": "Manipulacao de Sangue",
-            "tipo": "Alma",
-            "gatilho": "Acao principal — requer sangue visivel no campo (proprio, aliado ou inimigo)",
-            "efeito": "Controle absoluto de sangue no ambiente. Pode usar sangue como projetil (2d6 perfuracao), como barreira (absorve 1 ataque), ou para drenar um alvo sangrando (recupera 1d8 HP por rodada enquanto mantiver contato visual). Apenas um efeito por uso.",
-            "custo": "4 PA",
-            "limite": "Requer sangue presente no campo. 1 efeito por vez."
-          },
-          {
-            "nome": "Retorno Carmesim",
-            "tipo": "Manifestacao",
-            "gatilho": "Quando Dylan e reduzido a 0 HP e nao e finalizado imediatamente",
-            "efeito": "Dylan nao morre. Em vez disso, entra em estado de Nocauteado por 1 rodada e volta com HP igual a 50% do maximo, consumindo o sangue mais proximo disponivel (prioriza quem o feriu). Quem o feriu perde 15% do HP maximo como custo do sangue consumido.",
-            "custo": "—",
-            "limite": "1x por combate. Se for finalizado (golpe especifico de finalizacao) nao funciona."
-          }
-        ],
-        "relacoes": [
-          {
-            "personagem": "David",
-            "tipo": "Lealdade absoluta — a unica pessoa que Dylan respeita de verdade",
-            "desc": "Leal a David mas David nao o controla. Dylan faz o que quer. David e o unico que ele respeita de verdade. Afasta todos os outros por escolha propria."
-          },
-          {
-            "personagem": "Familia Ao Naosu",
-            "tipo": "Tolerado — por David",
-            "desc": "Nao e proximo da familia de David por escolha. Esta presente porque David esta presente."
-          }
-        ],
-        "arco_aparicao": "Presente desde o inicio como protecao historica de David. Aparece quando David precisa de algo que nao quer fazer com as proprias maos.",
-        "dicas": "Referencia Hisoka (HxH). Age por impulso quando o impulso e interessante. Brinca com violencia com prazer genuino. Faz piada no momento errado com consistencia total. Logica interna propria que ninguem mais entende. Alívio comico — mas o humor nao reduz o perigo.",
-        "spoilers": "Origem na Parede da Nevada — a regiao mais pobre e esquecida do Inferno. Viu o pai ser assassinado nas revoltas, matou os assassinos, ganhou as cicatrizes. A afinidade com sangue acordou naquele momento — nao foi escolha, foi consequencia."
+        "noteCount": 0,
+        "pageCount": 0,
+        "wordCount": 0,
+        "characterCount": 0,
+        "nonWhitespaceCharacterCount": 0,
+        "newlineCount": 0
+      }
+    },
+    "plugins/templater-obsidian/main.js": {
+      "isCountable": false,
+      "targetNodeType": "file",
+      "noteCount": 0,
+      "wordCount": 0,
+      "wordCountTowardGoal": 0,
+      "wordGoal": 0,
+      "pageCount": 0,
+      "characterCount": 0,
+      "nonWhitespaceCharacterCount": 0,
+      "newlineCount": 0,
+      "readingTimeInMinutes": 0,
+      "linkCount": 0,
+      "embedCount": 0,
+      "aliases": [],
+      "createdDate": 1796598764585,
+      "modifiedDate": 1796598764585,
+      "sizeInBytes": 339608,
+      "sessionStart": {
+        "noteCount": 0,
+        "pageCount": 0,
+        "wordCount": 0,
+        "characterCount": 0,
+        "nonWhitespaceCharacterCount": 0,
+        "newlineCount": 0
+      }
+    },
+    "plugins/templater-obsidian/data.json": {
+      "isCountable": false,
+      "targetNodeType": "file",
+      "noteCount": 0,
+      "wordCount": 0,
+      "wordCountTowardGoal": 0,
+      "wordGoal": 0,
+      "pageCount": 0,
+      "characterCount": 0,
+      "nonWhitespaceCharacterCount": 0,
+      "newlineCount": 0,
+      "readingTimeInMinutes": 0,
+      "linkCount": 0,
+      "embedCount": 0,
+      "aliases": [],
+      "createdDate": 1796598764583,
+      "modifiedDate": 1796598764583,
+      "sizeInBytes": 731,
+      "sessionStart": {
+        "noteCount": 0,
+        "pageCount": 0,
+        "wordCount": 0,
+        "characterCount": 0,
+        "nonWhitespaceCharacterCount": 0,
+        "newlineCount": 0
+      }
+    },
+    "plugins/novel-word-count/main.js": {
+      "isCountable": false,
+      "targetNodeType": "file",
+      "noteCount": 0,
+      "wordCount": 0,
+      "wordCountTowardGoal": 0,
+      "wordGoal": 0,
+      "pageCount": 0,
+      "characterCount": 0,
+      "nonWhitespaceCharacterCount": 0,
+      "newlineCount": 0,
+      "readingTimeInMinutes": 0,
+      "linkCount": 0,
+      "embedCount": 0,
+      "aliases": [],
+      "createdDate": 1796598764581,
+      "modifiedDate": 1796598764581,
+      "sizeInBytes": 84701,
+      "sessionStart": {
+        "noteCount": 0,
+        "pageCount": 0,
+        "wordCount": 0,
+        "characterCount": 0,
+        "nonWhitespaceCharacterCount": 0,
+        "newlineCount": 0
+      }
+    },
+    "plugins/novel-word-count/styles.css": {
+      "isCountable": false,
+      "targetNodeType": "file",
+      "noteCount": 0,
+      "wordCount": 0,
+      "wordCountTowardGoal": 0,
+      "wordGoal": 0,
+      "pageCount": 0,
+      "characterCount": 0,
+      "nonWhitespaceCharacterCount": 0,
+      "newlineCount": 0,
+      "readingTimeInMinutes": 0,
+      "linkCount": 0,
+      "embedCount": 0,
+      "aliases": [],
+      "createdDate": 1796598764581,
+      "modifiedDate": 1796598764581,
+      "sizeInBytes": 3579,
+      "sessionStart": {
+        "noteCount": 0,
+        "pageCount": 0,
+        "wordCount": 0,
+        "characterCount": 0,
+        "nonWhitespaceCharacterCount": 0,
+        "newlineCount": 0
+      }
+    },
+    "plugins/novel-word-count/manifest.json": {
+      "isCountable": false,
+      "targetNodeType": "file",
+      "noteCount": 0,
+      "wordCount": 0,
+      "wordCountTowardGoal": 0,
+      "wordGoal": 0,
+      "pageCount": 0,
+      "characterCount": 0,
+      "nonWhitespaceCharacterCount": 0,
+      "newlineCount": 0,
+      "readingTimeInMinutes": 0,
+      "linkCount": 0,
+      "embedCount": 0,
+      "aliases": [],
+      "createdDate": 1796598764581,
+      "modifiedDate": 1796598764581,
+      "sizeInBytes": 368,
+      "sessionStart": {
+        "noteCount": 0,
+        "pageCount": 0,
+        "wordCount": 0,
+        "characterCount": 0,
+        "nonWhitespaceCharacterCount": 0,
+        "newlineCount": 0
+      }
+    },
+    "plugins/novel-word-count/data.json": {
+      "isCountable": false,
+      "targetNodeType": "file",
+      "noteCount": 0,
+      "wordCount": 0,
+      "wordCountTowardGoal": 0,
+      "wordGoal": 0,
+      "pageCount": 0,
+      "characterCount": 0,
+      "nonWhitespaceCharacterCount": 0,
+      "newlineCount": 0,
+      "readingTimeInMinutes": 0,
+      "linkCount": 0,
+      "embedCount": 0,
+      "aliases": [],
+      "createdDate": 1796598764580,
+      "modifiedDate": 1796598764580,
+      "sizeInBytes": 106210,
+      "sessionStart": {
+        "noteCount": 0,
+        "pageCount": 0,
+        "wordCount": 0,
+        "characterCount": 0,
+        "nonWhitespaceCharacterCount": 0,
+        "newlineCount": 0
+      }
+    },
+    "plugins/dataview/manifest.json": {
+      "isCountable": false,
+      "targetNodeType": "file",
+      "noteCount": 0,
+      "wordCount": 0,
+      "wordCountTowardGoal": 0,
+      "wordGoal": 0,
+      "pageCount": 0,
+      "characterCount": 0,
+      "nonWhitespaceCharacterCount": 0,
+      "newlineCount": 0,
+      "readingTimeInMinutes": 0,
+      "linkCount": 0,
+      "embedCount": 0,
+      "aliases": [],
+      "createdDate": 1796598764575,
+      "modifiedDate": 1796598764575,
+      "sizeInBytes": 368,
+      "sessionStart": {
+        "noteCount": 0,
+        "pageCount": 0,
+        "wordCount": 0,
+        "characterCount": 0,
+        "nonWhitespaceCharacterCount": 0,
+        "newlineCount": 0
+      }
+    },
+    "plugins/dataview/styles.css": {
+      "isCountable": false,
+      "targetNodeType": "file",
+      "noteCount": 0,
+      "wordCount": 0,
+      "wordCountTowardGoal": 0,
+      "wordGoal": 0,
+      "pageCount": 0,
+      "characterCount": 0,
+      "nonWhitespaceCharacterCount": 0,
+      "newlineCount": 0,
+      "readingTimeInMinutes": 0,
+      "linkCount": 0,
+      "embedCount": 0,
+      "aliases": [],
+      "createdDate": 1796598764575,
+      "modifiedDate": 1796598764575,
+      "sizeInBytes": 3106,
+      "sessionStart": {
+        "noteCount": 0,
+        "pageCount": 0,
+        "wordCount": 0,
+        "characterCount": 0,
+        "nonWhitespaceCharacterCount": 0,
+        "newlineCount": 0
+      }
+    },
+    "plugins/dataview/main.js": {
+      "isCountable": false,
+      "targetNodeType": "file",
+      "noteCount": 0,
+      "wordCount": 0,
+      "wordCountTowardGoal": 0,
+      "wordGoal": 0,
+      "pageCount": 0,
+      "characterCount": 0,
+      "nonWhitespaceCharacterCount": 0,
+      "newlineCount": 0,
+      "readingTimeInMinutes": 0,
+      "linkCount": 0,
+      "embedCount": 0,
+      "aliases": [],
+      "createdDate": 1796598764574,
+      "modifiedDate": 1796598764574,
+      "sizeInBytes": 1322944,
+      "sessionStart": {
+        "noteCount": 0,
+        "pageCount": 0,
+        "wordCount": 0,
+        "characterCount": 0,
+        "nonWhitespaceCharacterCount": 0,
+        "newlineCount": 0
+      }
+    },
+    "plugins/dataview/data.json": {
+      "isCountable": false,
+      "targetNodeType": "file",
+      "noteCount": 0,
+      "wordCount": 0,
+      "wordCountTowardGoal": 0,
+      "wordGoal": 0,
+      "pageCount": 0,
+      "characterCount": 0,
+      "nonWhitespaceCharacterCount": 0,
+      "newlineCount": 0,
+      "readingTimeInMinutes": 0,
+      "linkCount": 0,
+      "embedCount": 0,
+      "aliases": [],
+      "createdDate": 1796598764568,
+      "modifiedDate": 1796598764568,
+      "sizeInBytes": 886,
+      "sessionStart": {
+        "noteCount": 0,
+        "pageCount": 0,
+        "wordCount": 0,
+        "characterCount": 0,
+        "nonWhitespaceCharacterCount": 0,
+        "newlineCount": 0
+      }
+    },
+    "plugins/buttons/styles.css": {
+      "isCountable": false,
+      "targetNodeType": "file",
+      "noteCount": 0,
+      "wordCount": 0,
+      "wordCountTowardGoal": 0,
+      "wordGoal": 0,
+      "pageCount": 0,
+      "characterCount": 0,
+      "nonWhitespaceCharacterCount": 0,
+      "newlineCount": 0,
+      "readingTimeInMinutes": 0,
+      "linkCount": 0,
+      "embedCount": 0,
+      "aliases": [],
+      "createdDate": 1796598764568,
+      "modifiedDate": 1796598764568,
+      "sizeInBytes": 12762,
+      "sessionStart": {
+        "noteCount": 0,
+        "pageCount": 0,
+        "wordCount": 0,
+        "characterCount": 0,
+        "nonWhitespaceCharacterCount": 0,
+        "newlineCount": 0
+      }
+    },
+    "plugins/buttons/manifest.json": {
+      "isCountable": false,
+      "targetNodeType": "file",
+      "noteCount": 0,
+      "wordCount": 0,
+      "wordCountTowardGoal": 0,
+      "wordGoal": 0,
+      "pageCount": 0,
+      "characterCount": 0,
+      "nonWhitespaceCharacterCount": 0,
+      "newlineCount": 0,
+      "readingTimeInMinutes": 0,
+      "linkCount": 0,
+      "embedCount": 0,
+      "aliases": [],
+      "createdDate": 1796598764567,
+      "modifiedDate": 1796598764567,
+      "sizeInBytes": 298,
+      "sessionStart": {
+        "noteCount": 0,
+        "pageCount": 0,
+        "wordCount": 0,
+        "characterCount": 0,
+        "nonWhitespaceCharacterCount": 0,
+        "newlineCount": 0
+      }
+    },
+    "plugins/buttons/main.js": {
+      "isCountable": false,
+      "targetNodeType": "file",
+      "noteCount": 0,
+      "wordCount": 0,
+      "wordCountTowardGoal": 0,
+      "wordGoal": 0,
+      "pageCount": 0,
+      "characterCount": 0,
+      "nonWhitespaceCharacterCount": 0,
+      "newlineCount": 0,
+      "readingTimeInMinutes": 0,
+      "linkCount": 0,
+      "embedCount": 0,
+      "aliases": [],
+      "createdDate": 1796598764567,
+      "modifiedDate": 1796598764567,
+      "sizeInBytes": 196062,
+      "sessionStart": {
+        "noteCount": 0,
+        "pageCount": 0,
+        "wordCount": 0,
+        "characterCount": 0,
+        "nonWhitespaceCharacterCount": 0,
+        "newlineCount": 0
+      }
+    },
+    "plugins/github-sync/styles.css": {
+      "isCountable": false,
+      "targetNodeType": "file",
+      "noteCount": 0,
+      "wordCount": 0,
+      "wordCountTowardGoal": 0,
+      "wordGoal": 0,
+      "pageCount": 0,
+      "characterCount": 0,
+      "nonWhitespaceCharacterCount": 0,
+      "newlineCount": 0,
+      "readingTimeInMinutes": 0,
+      "linkCount": 0,
+      "embedCount": 0,
+      "aliases": [],
+      "createdDate": 1796598764577,
+      "modifiedDate": 1796598764577,
+      "sizeInBytes": 563,
+      "sessionStart": {
+        "noteCount": 0,
+        "pageCount": 0,
+        "wordCount": 0,
+        "characterCount": 0,
+        "nonWhitespaceCharacterCount": 0,
+        "newlineCount": 0
+      }
+    },
+    "plugins/github-sync/manifest.json": {
+      "isCountable": false,
+      "targetNodeType": "file",
+      "noteCount": 0,
+      "wordCount": 0,
+      "wordCountTowardGoal": 0,
+      "wordGoal": 0,
+      "pageCount": 0,
+      "characterCount": 0,
+      "nonWhitespaceCharacterCount": 0,
+      "newlineCount": 0,
+      "readingTimeInMinutes": 0,
+      "linkCount": 0,
+      "embedCount": 0,
+      "aliases": [],
+      "createdDate": 1796598764577,
+      "modifiedDate": 1796598764577,
+      "sizeInBytes": 240,
+      "sessionStart": {
+        "noteCount": 0,
+        "pageCount": 0,
+        "wordCount": 0,
+        "characterCount": 0,
+        "nonWhitespaceCharacterCount": 0,
+        "newlineCount": 0
+      }
+    },
+    "plugins/github-sync/data.json": {
+      "isCountable": false,
+      "targetNodeType": "file",
+      "noteCount": 0,
+      "wordCount": 0,
+      "wordCountTowardGoal": 0,
+      "wordGoal": 0,
+      "pageCount": 0,
+      "characterCount": 0,
+      "nonWhitespaceCharacterCount": 0,
+      "newlineCount": 0,
+      "readingTimeInMinutes": 0,
+      "linkCount": 0,
+      "embedCount": 0,
+      "aliases": [],
+      "createdDate": 1796598764575,
+      "modifiedDate": 1796598764575,
+      "sizeInBytes": 271,
+      "sessionStart": {
+        "noteCount": 0,
+        "pageCount": 0,
+        "wordCount": 0,
+        "characterCount": 0,
+        "nonWhitespaceCharacterCount": 0,
+        "newlineCount": 0
+      }
+    },
+    "plugins/github-sync/main.js": {
+      "isCountable": false,
+      "targetNodeType": "file",
+      "noteCount": 0,
+      "wordCount": 0,
+      "wordCountTowardGoal": 0,
+      "wordGoal": 0,
+      "pageCount": 0,
+      "characterCount": 0,
+      "nonWhitespaceCharacterCount": 0,
+      "newlineCount": 0,
+      "readingTimeInMinutes": 0,
+      "linkCount": 0,
+      "embedCount": 0,
+      "aliases": [],
+      "createdDate": 1796598764576,
+      "modifiedDate": 1796598764576,
+      "sizeInBytes": 164375,
+      "sessionStart": {
+        "noteCount": 0,
+        "pageCount": 0,
+        "wordCount": 0,
+        "characterCount": 0,
+        "nonWhitespaceCharacterCount": 0,
+        "newlineCount": 0
       }
     },
     "Fichas de NPC/Yomi Fye.md": {
@@ -2555,7 +1846,7 @@
         "spoilers": "Portador de Mizuki, Deus da Lua e da Escuridao — irmao divino de Dark/Hikari sem que nenhum dos dois saiba. A ironia maior — o portador do Deus da Escuridao e o humano puro dos dois. O Sedimento de Kyoto os trouxe para o mesmo lugar antes de qualquer escolha consciente."
       }
     },
-    "Fichas de NPC/Hiro Yamada Bushi.md": {
+    "Fichas de NPC/Gin_Yabusane.md": {
       "isCountable": true,
       "targetNodeType": "file",
       "noteCount": 1,
@@ -2570,9 +1861,9 @@
       "linkCount": 0,
       "embedCount": 0,
       "aliases": null,
-      "createdDate": 1796584170228,
-      "modifiedDate": 1776899238610,
-      "sizeInBytes": 22078,
+      "createdDate": 1796584170227,
+      "modifiedDate": 1776899233846,
+      "sizeInBytes": 22197,
       "sessionStart": {
         "noteCount": 1,
         "pageCount": 1.5833333333333333,
@@ -2582,191 +1873,86 @@
         "newlineCount": 190
       },
       "frontmatter": {
-        "nome": "Hiro Yamada Bushi",
-        "titulo": "O Paladino de Ferro",
+        "nome": "Gin Yabusane",
+        "titulo": "O Maior Shinobi do Mundo",
         "versao": "Presente desde o Inicio",
-        "raca": "hibrido",
+        "raca": "humano",
         "classe": "espadachim",
-        "trilha": "samurai_no_michi",
-        "nivel": 22,
+        "trilha": "shinobi_no_kage",
+        "nivel": 75,
         "forca": 3,
-        "agilidade": 3,
-        "corpo": 2,
-        "intelecto": 1,
-        "alma": 3,
+        "agilidade": 5,
+        "corpo": 3,
+        "intelecto": 4,
+        "alma": 1,
         "pa_base": 25,
-        "pa_bonus": 5,
-        "natureza": "Humano — tornou-se Hibrido ao ingerir o coracao de Death. A transicao nao foi limpa.",
-        "essencia": "Death, Revena de Ferro, Paladino da Morte — um dos deuses primais mais poderosos",
-        "marca": "Nenhuma visivel. A essencia de Death se manifesta nos olhos durante uso intenso da Alma.",
-        "motivacao": "Resposta silenciosa ao que nao conseguiu proteger antes.",
+        "pa_bonus": 0,
+        "natureza": "100% humano — nenhuma essencia sobrenatural. Nenhuma excecao ate o final da historia.",
+        "essencia": "Decadas de violencia refinada em algo que parece sobrenatural mas nao e.",
+        "marca": "Braco perdido no ataque ao cla rival — registro permanente de uma escolha, nao arrependimento.",
+        "motivacao": "Exigir muito e a unica forma honesta de respeitar o potencial de alguem.",
         "habilidades": [
           {
-            "nome": "Cortes Profundos",
+            "nome": "Nuvem do Sumico",
             "tipo": "Trilha",
-            "gatilho": "Passiva — ativa automaticamente em criticos de katana",
-            "efeito": "No critico da katana, aplica stack de Sangramento no alvo atingido. Cada critico consecutivo contra o mesmo alvo aumenta o limite do stack em 1.",
+            "gatilho": "Acao principal — estoura bomba de fumaca e entra em modo Furtivo",
+            "efeito": "Desaparece em combate. Em modo Furtivo, o proximo ataque tem vantagem e nao pode ser desviado. Inimigos perdem rastro de posicionamento.",
+            "custo": "1 STA para usar. 2 STA + 1 turno para produzir cada bomba (max 5 carregadas).",
+            "limite": "Modo Furtivo se desfaz ao atacar ou ser detectado."
+          },
+          {
+            "nome": "Defletir",
+            "tipo": "Trilha",
+            "gatilho": "Reacao — quando recebe um ataque",
+            "efeito": "Tenta defletir o golpe. Com 20 natural (sem modificadores), cancela o ataque completamente e quebra a postura do oponente, permitindo Ataque Mortal (50% da vida total do alvo).",
             "custo": "—",
-            "limite": "Passiva. Apenas com katana ou arma de corte equipada."
+            "limite": "1x por rodada."
           },
           {
-            "nome": "Desembainhar",
+            "nome": "Adaptacao de Braco Unico",
             "tipo": "Tecnica",
-            "gatilho": "Acao principal — katana deve estar embainhada",
-            "efeito": "Puxa a katana num unico movimento acumulado. Causa dano da arma mais 1d4 por turno que permaneceu embainhada (max 4d4 acumulado).",
-            "custo": "3 STA",
-            "limite": "Requer katana embainhada. Nao pode ser usada no mesmo turno em que desembainhada."
+            "gatilho": "Passiva — sempre ativa em combate",
+            "efeito": "O estilo de Gin foi completamente reconstruido para um braco. Nao sofre penalidade alguma por ter um braco a menos. Dois bracos observariam o resultado com desconforto.",
+            "custo": "—",
+            "limite": "Passiva permanente."
           },
           {
-            "nome": "Pulso de Death",
-            "tipo": "Alma",
-            "gatilho": "Acao principal, com a Alma Desperta e abaixo de 40% de HP",
-            "efeito": "A essencia de Death pulsa atraves de Hiro. Causa 3d10 de dano e aplica Quebra de Defesa por 2 rodadas. Hiro recupera HP igual a 25% do dano causado.",
-            "custo": "8 PA",
-            "limite": "1x por combate. Apos o uso, Hiro fica Cansado por 1 rodada."
-          },
-          {
-            "nome": "Instinto de Sobrevivencia",
+            "nome": "Leitura de Decadas",
             "tipo": "Fundacional",
-            "gatilho": "Ao entrar em estado Derrubado",
-            "efeito": "Resiste ao colapso por mais 1 rodada — age normalmente antes de cair. Ao fim da rodada extra, entra em Derrubado normalmente.",
-            "custo": "5 PA",
+            "gatilho": "Ao entrar em combate contra qualquer oponente",
+            "efeito": "Gin identifica a escola, o nivel de treinamento e dois pontos fracos do oponente na primeira rodada, sem teste. Pode compartilhar essa informacao com aliados como acao livre.",
+            "custo": "—",
+            "limite": "1x por cena por oponente novo."
+          },
+          {
+            "nome": "O Corte que Encerra",
+            "tipo": "Manifestacao",
+            "gatilho": "Quando Gin decide que o combate deve terminar agora",
+            "efeito": "Um unico movimento que nao pode ser desviado nem bloqueado. Causa dano igual a 40% do HP maximo do alvo, independente de armadura ou resistencia. Gin fica Cansado por 2 rodadas apos o uso.",
+            "custo": "8 STA",
             "limite": "1x por combate."
           }
         ],
         "relacoes": [
           {
-            "personagem": "Dark Akomoshi",
-            "tipo": "Figura paterna",
-            "desc": "Dark funciona como referencia paterna para Hiro de forma instintiva. Hiro nao precisou escolher isso — aconteceu."
+            "personagem": "Hiro Yamada Bushi",
+            "tipo": "Aprendiz — relacao de respeito proporcional ao potencial",
+            "desc": "Desafiou e viu potencial. Trata Hiro como aprendiz com respeito — nao como crianca. Exige muito porque reconhece o que esta ali."
           },
           {
-            "personagem": "Lara Ao Naosu",
-            "tipo": "Figura materna",
-            "desc": "O mesmo processo instintivo. Lara correspondeu sem cerimonia."
+            "personagem": "Aprendiz anterior",
+            "tipo": "Ruptura — ela sofreu demais",
+            "desc": "Ela viu brutalidade demais e quase morreu. Gin entende. Ainda doe. Nome nao definido."
           },
           {
             "personagem": "Tsuki Kurayami",
-            "tipo": "Guia — conexao silenciosa",
-            "desc": "A conexao entre eles nao precisa de muitas palavras. Tsuki orienta com presenca, nao com discurso."
-          },
-          {
-            "personagem": "Gin",
-            "tipo": "Mentor e mestre",
-            "desc": "O maior mentor de Hiro. Gin exige muito — Hiro entende que exigencia e respeito."
-          },
-          {
-            "personagem": "Aiken Einno",
-            "tipo": "Amor da vida",
-            "desc": "Aiken ensinou Hiro a amar, a se esforcar, a aprender. O que aconteceu depois nao cancela o que foi."
+            "tipo": "Respeito mutuo — mesma linguagem",
+            "desc": "Reconhecem um no outro a mesma economia e a mesma precisao. Nao e necessario explicar muito."
           }
         ],
-        "arco_aparicao": "Presente desde o inicio. A transformacao em Hibrido ocorre durante a campanha. O arco de Aiken e o de maior peso emocional de Hiro.",
-        "dicas": "Comeca extrovertido, atencioso, cheio de sorriso aberto. Com o passar dos arcos fica amargo, calado, impulsivo. O arco de Aiken e o ponto de virada. Poderoso alem do que a idade sugere — nao jogue isso como fraqueza ou piada.",
-        "spoilers": "O assedio sexual de quem ofereceu o coracao de Death e parte do custo que Hiro pagou. Revelacao no momento certo, nao como plot twist — como verdade que pesou antes mesmo de ser dita. A familia de Hiro pode ter sido destruida por Zardy — revelacao de arco."
-      }
-    },
-    "Fichas de NPC/Lucy.md": {
-      "isCountable": true,
-      "targetNodeType": "file",
-      "noteCount": 1,
-      "wordCount": 475,
-      "wordCountTowardGoal": 0,
-      "wordGoal": null,
-      "pageCount": 1.5833333333333333,
-      "characterCount": 18597,
-      "nonWhitespaceCharacterCount": 17870,
-      "newlineCount": 190,
-      "readingTimeInMinutes": 1.7924528301886793,
-      "linkCount": 0,
-      "embedCount": 0,
-      "aliases": null,
-      "createdDate": 1796584170228,
-      "modifiedDate": 1776899261478,
-      "sizeInBytes": 22553,
-      "sessionStart": {
-        "noteCount": 1,
-        "pageCount": 1.5833333333333333,
-        "wordCount": 475,
-        "characterCount": 18597,
-        "nonWhitespaceCharacterCount": 17870,
-        "newlineCount": 190
-      },
-      "frontmatter": {
-        "nome": "Lucy",
-        "titulo": "CEO Absoluta do Inferno",
-        "versao": "Presente desde o Inicio",
-        "raca": "demonio",
-        "classe": "",
-        "trilha": "",
-        "nivel": 85,
-        "forca": 2,
-        "agilidade": 3,
-        "corpo": 4,
-        "intelecto": 5,
-        "alma": 5,
-        "pa_base": 25,
-        "pa_bonus": 80,
-        "tipo_ficha": "lore",
-        "natureza": "Demonio de alto escalao — CEO Absoluta do Inferno por capacidade intelectual e manobra politica",
-        "essencia": "A unica a ter descido a Setima Camada da Caveira de Norskov e voltado. Nao fala sobre o que encontrou.",
-        "marca": "Nenhuma visivel. A presenca dela e a marca.",
-        "motivacao": "Alguem complexo que quer amar alguem que nao pode ser amado.",
-        "papel_narrativo": "Ponto de autoridade no substrato, aliada da Convergencia por afeto genuino a Dark. Fonte de informacao e recursos sem igual.",
-        "habilidades": [
-          {
-            "nome": "Autoridade Absoluta",
-            "tipo": "Institucional",
-            "gatilho": "Quando Lucy fala com qualquer demonio ou ser do substrato que reconheca a hierarquia do Inferno",
-            "efeito": "Sua palavra tem peso de lei. Testes de Presenca e Intimidacao sao automaticamente bem-sucedidos contra demônios de patente menor. Demônios de patente igual ou superior ainda resistem, mas com desvantagem.",
-            "custo": "—",
-            "limite": "Nao funciona contra seres do Abismo ou entidades primordiais."
-          },
-          {
-            "nome": "Rede Onisciente",
-            "tipo": "Passiva",
-            "gatilho": "Passiva — sempre ativa",
-            "efeito": "Lucy tem acesso a uma rede de capangas e informantes que transforma projetos de anos em semanas. Qualquer informacao sobre o substrato mundial pode ser obtida por ela em tempo narrativo — o GM define o prazo com base na raridade da informacao.",
-            "custo": "—",
-            "limite": "Informacoes da Setima Camada e do Abismo nao estao na rede."
-          },
-          {
-            "nome": "Sangue Transformador",
-            "tipo": "Alma",
-            "gatilho": "Acao deliberada — Lucy oferece o proprio sangue a alguem",
-            "efeito": "O sangue de Lucy tem propriedades transformadoras. Quem o consome pode desenvolver caracteristicas demonioaces sem escolher. Lucy conhece as consequencias e escolhe quando e para quem oferece.",
-            "custo": "10 PA",
-            "limite": "Uso extremamente raro — Lucy so faz isso quando sente algo que nao consegue expressar de outra forma."
-          },
-          {
-            "nome": "Vislumbre do Abismo",
-            "tipo": "Manifestacao",
-            "gatilho": "Quando Lucy decide encerrar uma discussao ou confronto de forma definitiva",
-            "efeito": "Exibe por um instante o que ela viu na Setima Camada. Todos presentes (aliados e inimigos) fazem teste de Sanidade CD 23. Falha — estado Confuso por 2 rodadas e penalidade narrativa a criterio do GM. Sucesso — impressao permanente de que ha algo muito maior e muito mais antigo do que eles.",
-            "custo": "15 PA",
-            "limite": "1x por sessao. Lucy nao usa isso levianamente."
-          }
-        ],
-        "relacoes": [
-          {
-            "personagem": "Dark Akomoshi",
-            "tipo": "Amizade genuina — sentimentos reprimidos",
-            "desc": "Desenvolveu sentimentos por ele. Reprimiu pela idade e pelo relacionamento com Lara. Como agradecimento por ele ter mostrado seu lado mais humano, deu sangue a ele — a unica forma de dar algo real sem explicar o que sentia."
-          },
-          {
-            "personagem": "David",
-            "tipo": "Relacao entre realeza — sem performance",
-            "desc": "Duas pessoas de nobreza extrema que se conhecem bem e dispensam performance entre si. Amigavel. Funcional."
-          },
-          {
-            "personagem": "Convergencia",
-            "tipo": "Aliada por afeto — nao por obrigacao",
-            "desc": "Apoia a Convergencia por causa de Dark. O afeto e genuino mas os limites sao claros."
-          }
-        ],
-        "arco_aparicao": "Presente desde o inicio como ponto de contato com o Inferno. O backstory do sangue que transformou Dark e revelado gradualmente.",
-        "dicas": "Simplista, estrategista, elegante. Flertativa de forma seletiva — flerte como ferramenta de avaliacao. Age com o conhecimento a mais. Sabe de quase tudo. Quando nao sabe, ja mandou alguem buscar.",
-        "spoilers": "Lucy sabia que o sangue tornaria Dark hibrido. Tinha razoes verdadeiras mas incompletas para nao avisar. A Setima Camada — o que ela viu la e misterio de lore a revelar no momento certo. Nao e uma revelacao de arco menor."
+        "arco_aparicao": "Presente no arco do aprendizado de Hiro. Aparece quando o peso e grande o suficiente para justificar sua presenca.",
+        "dicas": "Severo mas justo. Quieto — fala pelo exemplo. Nao suaviza o que nao precisa ser suavizado. O silencio de Gin e informacao. Quando faz uma pergunta, a resposta importa de verdade.",
+        "spoilers": "100% humano ate o final — isso nao e fraqueza, e a declaracao mais deliberada de toda a Convergencia. O que ele alcancou sem alma e a prova viva de que o sistema nao define o teto."
       }
     },
     "Fichas de NPC/Lara Ao Naosu.md": {
@@ -2883,7 +2069,7 @@
         "spoilers": "A Fenix foi surpresa para David — nao estava no calculo dele ao escolher a familia Ao Naosu. A essencia fenicea de Lara reage ao Sedimento Almico de formas que ela mesma nao compreende ainda — revelacao de arco posterior."
       }
     },
-    "Fichas de NPC/Gin_Yabusane.md": {
+    "Fichas de NPC/Lucy.md": {
       "isCountable": true,
       "targetNodeType": "file",
       "noteCount": 1,
@@ -2898,9 +2084,9 @@
       "linkCount": 0,
       "embedCount": 0,
       "aliases": null,
-      "createdDate": 1796584170227,
-      "modifiedDate": 1776899233846,
-      "sizeInBytes": 22197,
+      "createdDate": 1796584170228,
+      "modifiedDate": 1776899261478,
+      "sizeInBytes": 22553,
       "sessionStart": {
         "noteCount": 1,
         "pageCount": 1.5833333333333333,
@@ -2910,86 +2096,80 @@
         "newlineCount": 190
       },
       "frontmatter": {
-        "nome": "Gin Yabusane",
-        "titulo": "O Maior Shinobi do Mundo",
+        "nome": "Lucy",
+        "titulo": "CEO Absoluta do Inferno",
         "versao": "Presente desde o Inicio",
-        "raca": "humano",
-        "classe": "espadachim",
-        "trilha": "shinobi_no_kage",
-        "nivel": 75,
-        "forca": 3,
-        "agilidade": 5,
-        "corpo": 3,
-        "intelecto": 4,
-        "alma": 1,
+        "raca": "demonio",
+        "classe": "",
+        "trilha": "",
+        "nivel": 85,
+        "forca": 2,
+        "agilidade": 3,
+        "corpo": 4,
+        "intelecto": 5,
+        "alma": 5,
         "pa_base": 25,
-        "pa_bonus": 0,
-        "natureza": "100% humano — nenhuma essencia sobrenatural. Nenhuma excecao ate o final da historia.",
-        "essencia": "Decadas de violencia refinada em algo que parece sobrenatural mas nao e.",
-        "marca": "Braco perdido no ataque ao cla rival — registro permanente de uma escolha, nao arrependimento.",
-        "motivacao": "Exigir muito e a unica forma honesta de respeitar o potencial de alguem.",
+        "pa_bonus": 80,
+        "tipo_ficha": "lore",
+        "natureza": "Demonio de alto escalao — CEO Absoluta do Inferno por capacidade intelectual e manobra politica",
+        "essencia": "A unica a ter descido a Setima Camada da Caveira de Norskov e voltado. Nao fala sobre o que encontrou.",
+        "marca": "Nenhuma visivel. A presenca dela e a marca.",
+        "motivacao": "Alguem complexo que quer amar alguem que nao pode ser amado.",
+        "papel_narrativo": "Ponto de autoridade no substrato, aliada da Convergencia por afeto genuino a Dark. Fonte de informacao e recursos sem igual.",
         "habilidades": [
           {
-            "nome": "Nuvem do Sumico",
-            "tipo": "Trilha",
-            "gatilho": "Acao principal — estoura bomba de fumaca e entra em modo Furtivo",
-            "efeito": "Desaparece em combate. Em modo Furtivo, o proximo ataque tem vantagem e nao pode ser desviado. Inimigos perdem rastro de posicionamento.",
-            "custo": "1 STA para usar. 2 STA + 1 turno para produzir cada bomba (max 5 carregadas).",
-            "limite": "Modo Furtivo se desfaz ao atacar ou ser detectado."
-          },
-          {
-            "nome": "Defletir",
-            "tipo": "Trilha",
-            "gatilho": "Reacao — quando recebe um ataque",
-            "efeito": "Tenta defletir o golpe. Com 20 natural (sem modificadores), cancela o ataque completamente e quebra a postura do oponente, permitindo Ataque Mortal (50% da vida total do alvo).",
+            "nome": "Autoridade Absoluta",
+            "tipo": "Institucional",
+            "gatilho": "Quando Lucy fala com qualquer demonio ou ser do substrato que reconheca a hierarquia do Inferno",
+            "efeito": "Sua palavra tem peso de lei. Testes de Presenca e Intimidacao sao automaticamente bem-sucedidos contra demônios de patente menor. Demônios de patente igual ou superior ainda resistem, mas com desvantagem.",
             "custo": "—",
-            "limite": "1x por rodada."
+            "limite": "Nao funciona contra seres do Abismo ou entidades primordiais."
           },
           {
-            "nome": "Adaptacao de Braco Unico",
-            "tipo": "Tecnica",
-            "gatilho": "Passiva — sempre ativa em combate",
-            "efeito": "O estilo de Gin foi completamente reconstruido para um braco. Nao sofre penalidade alguma por ter um braco a menos. Dois bracos observariam o resultado com desconforto.",
+            "nome": "Rede Onisciente",
+            "tipo": "Passiva",
+            "gatilho": "Passiva — sempre ativa",
+            "efeito": "Lucy tem acesso a uma rede de capangas e informantes que transforma projetos de anos em semanas. Qualquer informacao sobre o substrato mundial pode ser obtida por ela em tempo narrativo — o GM define o prazo com base na raridade da informacao.",
             "custo": "—",
-            "limite": "Passiva permanente."
+            "limite": "Informacoes da Setima Camada e do Abismo nao estao na rede."
           },
           {
-            "nome": "Leitura de Decadas",
-            "tipo": "Fundacional",
-            "gatilho": "Ao entrar em combate contra qualquer oponente",
-            "efeito": "Gin identifica a escola, o nivel de treinamento e dois pontos fracos do oponente na primeira rodada, sem teste. Pode compartilhar essa informacao com aliados como acao livre.",
-            "custo": "—",
-            "limite": "1x por cena por oponente novo."
+            "nome": "Sangue Transformador",
+            "tipo": "Alma",
+            "gatilho": "Acao deliberada — Lucy oferece o proprio sangue a alguem",
+            "efeito": "O sangue de Lucy tem propriedades transformadoras. Quem o consome pode desenvolver caracteristicas demonioaces sem escolher. Lucy conhece as consequencias e escolhe quando e para quem oferece.",
+            "custo": "10 PA",
+            "limite": "Uso extremamente raro — Lucy so faz isso quando sente algo que nao consegue expressar de outra forma."
           },
           {
-            "nome": "O Corte que Encerra",
+            "nome": "Vislumbre do Abismo",
             "tipo": "Manifestacao",
-            "gatilho": "Quando Gin decide que o combate deve terminar agora",
-            "efeito": "Um unico movimento que nao pode ser desviado nem bloqueado. Causa dano igual a 40% do HP maximo do alvo, independente de armadura ou resistencia. Gin fica Cansado por 2 rodadas apos o uso.",
-            "custo": "8 STA",
-            "limite": "1x por combate."
+            "gatilho": "Quando Lucy decide encerrar uma discussao ou confronto de forma definitiva",
+            "efeito": "Exibe por um instante o que ela viu na Setima Camada. Todos presentes (aliados e inimigos) fazem teste de Sanidade CD 23. Falha — estado Confuso por 2 rodadas e penalidade narrativa a criterio do GM. Sucesso — impressao permanente de que ha algo muito maior e muito mais antigo do que eles.",
+            "custo": "15 PA",
+            "limite": "1x por sessao. Lucy nao usa isso levianamente."
           }
         ],
         "relacoes": [
           {
-            "personagem": "Hiro Yamada Bushi",
-            "tipo": "Aprendiz — relacao de respeito proporcional ao potencial",
-            "desc": "Desafiou e viu potencial. Trata Hiro como aprendiz com respeito — nao como crianca. Exige muito porque reconhece o que esta ali."
+            "personagem": "Dark Akomoshi",
+            "tipo": "Amizade genuina — sentimentos reprimidos",
+            "desc": "Desenvolveu sentimentos por ele. Reprimiu pela idade e pelo relacionamento com Lara. Como agradecimento por ele ter mostrado seu lado mais humano, deu sangue a ele — a unica forma de dar algo real sem explicar o que sentia."
           },
           {
-            "personagem": "Aprendiz anterior",
-            "tipo": "Ruptura — ela sofreu demais",
-            "desc": "Ela viu brutalidade demais e quase morreu. Gin entende. Ainda doe. Nome nao definido."
+            "personagem": "David",
+            "tipo": "Relacao entre realeza — sem performance",
+            "desc": "Duas pessoas de nobreza extrema que se conhecem bem e dispensam performance entre si. Amigavel. Funcional."
           },
           {
-            "personagem": "Tsuki Kurayami",
-            "tipo": "Respeito mutuo — mesma linguagem",
-            "desc": "Reconhecem um no outro a mesma economia e a mesma precisao. Nao e necessario explicar muito."
+            "personagem": "Convergencia",
+            "tipo": "Aliada por afeto — nao por obrigacao",
+            "desc": "Apoia a Convergencia por causa de Dark. O afeto e genuino mas os limites sao claros."
           }
         ],
-        "arco_aparicao": "Presente no arco do aprendizado de Hiro. Aparece quando o peso e grande o suficiente para justificar sua presenca.",
-        "dicas": "Severo mas justo. Quieto — fala pelo exemplo. Nao suaviza o que nao precisa ser suavizado. O silencio de Gin e informacao. Quando faz uma pergunta, a resposta importa de verdade.",
-        "spoilers": "100% humano ate o final — isso nao e fraqueza, e a declaracao mais deliberada de toda a Convergencia. O que ele alcancou sem alma e a prova viva de que o sistema nao define o teto."
+        "arco_aparicao": "Presente desde o inicio como ponto de contato com o Inferno. O backstory do sangue que transformou Dark e revelado gradualmente.",
+        "dicas": "Simplista, estrategista, elegante. Flertativa de forma seletiva — flerte como ferramenta de avaliacao. Age com o conhecimento a mais. Sabe de quase tudo. Quando nao sabe, ja mandou alguem buscar.",
+        "spoilers": "Lucy sabia que o sangue tornaria Dark hibrido. Tinha razoes verdadeiras mas incompletas para nao avisar. A Setima Camada — o que ela viu la e misterio de lore a revelar no momento certo. Nao e uma revelacao de arco menor."
       }
     },
     "Fichas de NPC/Ficha_NPC_Template.md": {
@@ -3097,6 +2277,117 @@
         "arco_aparicao": "Presente desde o início. Referência constante de combate e mentor central de Hiro.",
         "dicas": "Gin fala pouco e move muito. A linha 'Agressivo. Previsível. Tente de novo.' captura o tom dele. O braço que falta não é fraqueza — é contexto. Gin é o único que viu o que os PJs ainda não são.",
         "spoilers": "Gin conhece o teto de cada personagem antes que eles mesmos saibam. A aprendiz anterior pode retornar como arco secundário. Sua humanidade pura num mundo sobrenatural é uma declaração — não uma limitação."
+      }
+    },
+    "Fichas de NPC/Hiro Yamada Bushi.md": {
+      "isCountable": true,
+      "targetNodeType": "file",
+      "noteCount": 1,
+      "wordCount": 475,
+      "wordCountTowardGoal": 0,
+      "wordGoal": null,
+      "pageCount": 1.5833333333333333,
+      "characterCount": 18597,
+      "nonWhitespaceCharacterCount": 17870,
+      "newlineCount": 190,
+      "readingTimeInMinutes": 1.7924528301886793,
+      "linkCount": 0,
+      "embedCount": 0,
+      "aliases": null,
+      "createdDate": 1796584170228,
+      "modifiedDate": 1776899238610,
+      "sizeInBytes": 22078,
+      "sessionStart": {
+        "noteCount": 1,
+        "pageCount": 1.5833333333333333,
+        "wordCount": 475,
+        "characterCount": 18597,
+        "nonWhitespaceCharacterCount": 17870,
+        "newlineCount": 190
+      },
+      "frontmatter": {
+        "nome": "Hiro Yamada Bushi",
+        "titulo": "O Paladino de Ferro",
+        "versao": "Presente desde o Inicio",
+        "raca": "hibrido",
+        "classe": "espadachim",
+        "trilha": "samurai_no_michi",
+        "nivel": 22,
+        "forca": 3,
+        "agilidade": 3,
+        "corpo": 2,
+        "intelecto": 1,
+        "alma": 3,
+        "pa_base": 25,
+        "pa_bonus": 5,
+        "natureza": "Humano — tornou-se Hibrido ao ingerir o coracao de Death. A transicao nao foi limpa.",
+        "essencia": "Death, Revena de Ferro, Paladino da Morte — um dos deuses primais mais poderosos",
+        "marca": "Nenhuma visivel. A essencia de Death se manifesta nos olhos durante uso intenso da Alma.",
+        "motivacao": "Resposta silenciosa ao que nao conseguiu proteger antes.",
+        "habilidades": [
+          {
+            "nome": "Cortes Profundos",
+            "tipo": "Trilha",
+            "gatilho": "Passiva — ativa automaticamente em criticos de katana",
+            "efeito": "No critico da katana, aplica stack de Sangramento no alvo atingido. Cada critico consecutivo contra o mesmo alvo aumenta o limite do stack em 1.",
+            "custo": "—",
+            "limite": "Passiva. Apenas com katana ou arma de corte equipada."
+          },
+          {
+            "nome": "Desembainhar",
+            "tipo": "Tecnica",
+            "gatilho": "Acao principal — katana deve estar embainhada",
+            "efeito": "Puxa a katana num unico movimento acumulado. Causa dano da arma mais 1d4 por turno que permaneceu embainhada (max 4d4 acumulado).",
+            "custo": "3 STA",
+            "limite": "Requer katana embainhada. Nao pode ser usada no mesmo turno em que desembainhada."
+          },
+          {
+            "nome": "Pulso de Death",
+            "tipo": "Alma",
+            "gatilho": "Acao principal, com a Alma Desperta e abaixo de 40% de HP",
+            "efeito": "A essencia de Death pulsa atraves de Hiro. Causa 3d10 de dano e aplica Quebra de Defesa por 2 rodadas. Hiro recupera HP igual a 25% do dano causado.",
+            "custo": "8 PA",
+            "limite": "1x por combate. Apos o uso, Hiro fica Cansado por 1 rodada."
+          },
+          {
+            "nome": "Instinto de Sobrevivencia",
+            "tipo": "Fundacional",
+            "gatilho": "Ao entrar em estado Derrubado",
+            "efeito": "Resiste ao colapso por mais 1 rodada — age normalmente antes de cair. Ao fim da rodada extra, entra em Derrubado normalmente.",
+            "custo": "5 PA",
+            "limite": "1x por combate."
+          }
+        ],
+        "relacoes": [
+          {
+            "personagem": "Dark Akomoshi",
+            "tipo": "Figura paterna",
+            "desc": "Dark funciona como referencia paterna para Hiro de forma instintiva. Hiro nao precisou escolher isso — aconteceu."
+          },
+          {
+            "personagem": "Lara Ao Naosu",
+            "tipo": "Figura materna",
+            "desc": "O mesmo processo instintivo. Lara correspondeu sem cerimonia."
+          },
+          {
+            "personagem": "Tsuki Kurayami",
+            "tipo": "Guia — conexao silenciosa",
+            "desc": "A conexao entre eles nao precisa de muitas palavras. Tsuki orienta com presenca, nao com discurso."
+          },
+          {
+            "personagem": "Gin",
+            "tipo": "Mentor e mestre",
+            "desc": "O maior mentor de Hiro. Gin exige muito — Hiro entende que exigencia e respeito."
+          },
+          {
+            "personagem": "Aiken Einno",
+            "tipo": "Amor da vida",
+            "desc": "Aiken ensinou Hiro a amar, a se esforcar, a aprender. O que aconteceu depois nao cancela o que foi."
+          }
+        ],
+        "arco_aparicao": "Presente desde o inicio. A transformacao em Hibrido ocorre durante a campanha. O arco de Aiken e o de maior peso emocional de Hiro.",
+        "dicas": "Comeca extrovertido, atencioso, cheio de sorriso aberto. Com o passar dos arcos fica amargo, calado, impulsivo. O arco de Aiken e o ponto de virada. Poderoso alem do que a idade sugere — nao jogue isso como fraqueza ou piada.",
+        "spoilers": "O assedio sexual de quem ofereceu o coracao de Death e parte do custo que Hiro pagou. Revelacao no momento certo, nao como plot twist — como verdade que pesou antes mesmo de ser dita. A familia de Hiro pode ter sido destruida por Zardy — revelacao de arco."
       }
     },
     "Fichas de NPC/David.md": {
@@ -3211,6 +2502,104 @@
         "arco_aparicao": "Presente desde o inicio como irmao adotivo de Lara. A historia de como escolheu a familia Ao Naosu e revelada gradualmente.",
         "dicas": "Calculista e frio — sempre tres passos a frente. Fala o suficiente. Silencio e informacao. O unico lugar onde o controle escorrega completamente e quando fuma. Nao demonstra afeto diretamente — demonstra atraves de protecao e antecipacao.",
         "spoilers": "David reescreveu as memorias de toda a familia Ao Naosu para se inserir como irmao. A Fenix de Lara foi uma surpresa genuina — nao estava no calculo. Escolheu a familia por motivos pessoais de seguranca, nao estrategicos."
+      }
+    },
+    "Fichas de NPC/Aiken Einno.md": {
+      "isCountable": true,
+      "targetNodeType": "file",
+      "noteCount": 1,
+      "wordCount": 475,
+      "wordCountTowardGoal": 0,
+      "wordGoal": null,
+      "pageCount": 1.5833333333333333,
+      "characterCount": 18597,
+      "nonWhitespaceCharacterCount": 17870,
+      "newlineCount": 190,
+      "readingTimeInMinutes": 1.7924528301886793,
+      "linkCount": 0,
+      "embedCount": 0,
+      "aliases": null,
+      "createdDate": 1796584170225,
+      "modifiedDate": 1776899492467,
+      "sizeInBytes": 22313,
+      "sessionStart": {
+        "noteCount": 1,
+        "pageCount": 1.5833333333333333,
+        "wordCount": 475,
+        "characterCount": 18597,
+        "nonWhitespaceCharacterCount": 17870,
+        "newlineCount": 190
+      },
+      "frontmatter": {
+        "nome": "Aiken Einno",
+        "titulo": "O Amor que Ensina",
+        "versao": "Quarto Arco — Versao Lore",
+        "raca": "hibrido",
+        "classe": "",
+        "trilha": "",
+        "nivel": 18,
+        "forca": 2,
+        "agilidade": 4,
+        "corpo": 2,
+        "intelecto": 3,
+        "alma": 3,
+        "pa_base": 25,
+        "pa_bonus": 10,
+        "tipo_ficha": "lore",
+        "natureza": "Hibrido — ligada ao demonio do assassinato. A ligacao nao e escolha nem heranca — e algo que habita nela.",
+        "essencia": "Ai = Amor / Naosu = Incondicional. O nome nao e coincidencia.",
+        "marca": "Nenhuma visivel em condicoes normais. Quando o demonio do assassinato se manifesta, algo muda nos olhos.",
+        "motivacao": "Amar, ensinar, ancorar. Enquanto puder.",
+        "papel_narrativo": "Amor da vida de Hiro. Ensinou-o a amar, a se esforcar, a aprender. Referencia ao arco da Reze (Chainsaw Man). Ficha de ameaca disponivel separadamente no Bestiario.",
+        "habilidades": [
+          {
+            "nome": "Ligacao com o Demonio do Assassinato",
+            "tipo": "Passiva",
+            "gatilho": "Passiva — sempre presente, geralmente dormente",
+            "efeito": "Aiken carrega o demonio do assassinato em estado latente. Em situacoes de ameaca extrema ao seu corpo ou a alguem que ama, o demonio pode emergir sem controle dela. Quando emerge, o GM assume controle temporario de suas acoes.",
+            "custo": "—",
+            "limite": "O demonio nao emerge por escolha de Aiken. Apenas em condicoes de estresse extremo definidas pelo GM."
+          },
+          {
+            "nome": "Ancora Emocional",
+            "tipo": "Fundacional",
+            "gatilho": "Em qualquer cena de vinculo com Hiro ou outro membro da Convergencia",
+            "efeito": "A presenca de Aiken estabiliza o estado emocional do personagem afetado. Remove estados de Confuso e Concussao de origem psicologica. Em termos narrativos, Hiro funciona melhor quando ela esta presente — e pior quando nao esta.",
+            "custo": "—",
+            "limite": "Efeito narrativo. O GM aplica conforme a cena."
+          },
+          {
+            "nome": "Instinto Fatal",
+            "tipo": "Tecnica",
+            "gatilho": "Quando Aiken ou alguem proximo esta em perigo imediato de morte",
+            "efeito": "Aiken reage com precisao cirurgica que ela mesma nao consegue explicar. Um unico ataque que causa 3d8 de dano e ignora DEF do alvo. Depois do ataque, Aiken fica Paralisada por 1 rodada — o demonio se retrai.",
+            "custo": "6 PA",
+            "limite": "1x por cena. Apos o uso, Aiken nao tem memoria clara do que fez."
+          },
+          {
+            "nome": "Ensinamentos",
+            "tipo": "Fundacional",
+            "gatilho": "Em cenas de treinamento ou aprendizado com Hiro",
+            "efeito": "Aiken transfere aprendizado de forma que se fixa fundo demais para ser esquecido. Qualquer capacidade que Hiro aprender com Aiken presente tem o bonus de nivel aplicado com 1 ponto adicional de eficiencia.",
+            "custo": "—",
+            "limite": "Efeito permanente — persiste mesmo apos Aiken nao estar mais presente."
+          }
+        ],
+        "relacoes": [
+          {
+            "personagem": "Hiro Yamada Bushi",
+            "tipo": "Amor da vida",
+            "desc": "Ensinou Hiro a amar, a se esforcar, a aprender. A ligacao deles e o eixo emocional do arco de Hiro."
+          },
+          {
+            "personagem": "Demonio do Assassinato",
+            "tipo": "Habitante interno — nao e aliado nem inimigo",
+            "desc": "O demonio existe nela. Nao conversa com ela, nao a guia. Apenas habita. E acorda quando precisa."
+          }
+        ],
+        "arco_aparicao": "Quarto arco — presente e central. Lute contra Hiro para salvar civis. O que aconteceu depois com o cadaver de Aiken e uma das cenas mais pesadas da campanha.",
+        "dicas": "Nao e fragil. Nao e vitima. E alguem que amou completamente e pagou por isso. Tratar Aiken como plot device para o trauma de Hiro diminui quem ela e — ela e uma pessoa inteira, nao um instrumento narrativo.",
+        "spoilers": "A luta de Hiro contra Aiken foi para salvar civis — nao havia outra saida. O cadaver foi esquartejado brutalmente. O peso disso em Hiro e um dos traumas cronologicos listados no perfil dele. Ficha de ameaca de Aiken possuida pelo demonio do assassinato esta no Bestiario."
       }
     },
     "Fichas de NPC/Dark Akomoshi.md": {
@@ -3350,7 +2739,7 @@
         "spoilers": "Portador de Hikari — revelacao no momento de maior peso narrativo. Lucy sabia que o sangue o tornaria hibrido. A marca reage a outros portadores de essencias divinas."
       }
     },
-    "Fichas de NPC/Aiken Einno.md": {
+    "Fichas de NPC/Dylan.md": {
       "isCountable": true,
       "targetNodeType": "file",
       "noteCount": 1,
@@ -3365,9 +2754,9 @@
       "linkCount": 0,
       "embedCount": 0,
       "aliases": null,
-      "createdDate": 1796584170225,
-      "modifiedDate": 1776899492467,
-      "sizeInBytes": 22313,
+      "createdDate": 1796584170226,
+      "modifiedDate": 1776899251286,
+      "sizeInBytes": 22081,
       "sessionStart": {
         "noteCount": 1,
         "pageCount": 1.5833333333333333,
@@ -3377,75 +2766,686 @@
         "newlineCount": 190
       },
       "frontmatter": {
-        "nome": "Aiken Einno",
-        "titulo": "O Amor que Ensina",
-        "versao": "Quarto Arco — Versao Lore",
-        "raca": "hibrido",
-        "classe": "",
-        "trilha": "",
-        "nivel": 18,
-        "forca": 2,
+        "nome": "Dylan",
+        "titulo": "O Ceifeiro Carmesim",
+        "versao": "Presente desde o Inicio",
+        "raca": "demonio",
+        "classe": "combatente",
+        "trilha": "supressao",
+        "nivel": 55,
+        "forca": 3,
         "agilidade": 4,
-        "corpo": 2,
-        "intelecto": 3,
-        "alma": 3,
+        "corpo": 4,
+        "intelecto": 1,
+        "alma": 2,
         "pa_base": 25,
-        "pa_bonus": 10,
-        "tipo_ficha": "lore",
-        "natureza": "Hibrido — ligada ao demonio do assassinato. A ligacao nao e escolha nem heranca — e algo que habita nela.",
-        "essencia": "Ai = Amor / Naosu = Incondicional. O nome nao e coincidencia.",
-        "marca": "Nenhuma visivel em condicoes normais. Quando o demonio do assassinato se manifesta, algo muda nos olhos.",
-        "motivacao": "Amar, ensinar, ancorar. Enquanto puder.",
-        "papel_narrativo": "Amor da vida de Hiro. Ensinou-o a amar, a se esforcar, a aprender. Referencia ao arco da Reze (Chainsaw Man). Ficha de ameaca disponivel separadamente no Bestiario.",
+        "pa_bonus": 20,
+        "natureza": "Demonio — Ceifeiro potencialmente imortal. Quando morre, volta para consumir o sangue de quem o matou.",
+        "essencia": "Afinidade com sangue despertada ao vingar a morte do pai. Nunca escolheu isso — apenas acordou.",
+        "marca": "Cicatrizes permanentes no rosto e corpo — marcas do dia em que matou os assassinos do pai nas revoltas da Parede da Nevada.",
+        "motivacao": "David esta la. Isso e suficiente.",
         "habilidades": [
           {
-            "nome": "Ligacao com o Demonio do Assassinato",
-            "tipo": "Passiva",
-            "gatilho": "Passiva — sempre presente, geralmente dormente",
-            "efeito": "Aiken carrega o demonio do assassinato em estado latente. Em situacoes de ameaca extrema ao seu corpo ou a alguem que ama, o demonio pode emergir sem controle dela. Quando emerge, o GM assume controle temporario de suas acoes.",
-            "custo": "—",
-            "limite": "O demonio nao emerge por escolha de Aiken. Apenas em condicoes de estresse extremo definidas pelo GM."
+            "nome": "Impacto Violento",
+            "tipo": "Trilha",
+            "gatilho": "Acao principal, com deslocamento em direcao ao oponente naquele turno",
+            "efeito": "Ataque com impulso total. Causa dano da arma mais 1d8 adicional. Ganha vantagem no proximo contra-ataque naquele turno.",
+            "custo": "3 STA",
+            "limite": "Disponivel sempre que Dylan se deslocou em direcao ao alvo no mesmo turno."
           },
           {
-            "nome": "Ancora Emocional",
-            "tipo": "Fundacional",
-            "gatilho": "Em qualquer cena de vinculo com Hiro ou outro membro da Convergencia",
-            "efeito": "A presenca de Aiken estabiliza o estado emocional do personagem afetado. Remove estados de Confuso e Concussao de origem psicologica. Em termos narrativos, Hiro funciona melhor quando ela esta presente — e pior quando nao esta.",
-            "custo": "—",
-            "limite": "Efeito narrativo. O GM aplica conforme a cena."
-          },
-          {
-            "nome": "Instinto Fatal",
+            "nome": "Foices Sangrentas",
             "tipo": "Tecnica",
-            "gatilho": "Quando Aiken ou alguem proximo esta em perigo imediato de morte",
-            "efeito": "Aiken reage com precisao cirurgica que ela mesma nao consegue explicar. Um unico ataque que causa 3d8 de dano e ignora DEF do alvo. Depois do ataque, Aiken fica Paralisada por 1 rodada — o demonio se retrai.",
-            "custo": "6 PA",
-            "limite": "1x por cena. Apos o uso, Aiken nao tem memoria clara do que fez."
+            "gatilho": "Acao principal — Dylan usa suas foices como arma",
+            "efeito": "Golpe duplo com as foices. Causa 2d8 de dano cortante. Se ambos os golpes acertarem o mesmo alvo, aplica 2 stacks de Sangramento.",
+            "custo": "3 STA",
+            "limite": "Requer duas foices equipadas. 1x por turno."
           },
           {
-            "nome": "Ensinamentos",
-            "tipo": "Fundacional",
-            "gatilho": "Em cenas de treinamento ou aprendizado com Hiro",
-            "efeito": "Aiken transfere aprendizado de forma que se fixa fundo demais para ser esquecido. Qualquer capacidade que Hiro aprender com Aiken presente tem o bonus de nivel aplicado com 1 ponto adicional de eficiencia.",
+            "nome": "Manipulacao de Sangue",
+            "tipo": "Alma",
+            "gatilho": "Acao principal — requer sangue visivel no campo (proprio, aliado ou inimigo)",
+            "efeito": "Controle absoluto de sangue no ambiente. Pode usar sangue como projetil (2d6 perfuracao), como barreira (absorve 1 ataque), ou para drenar um alvo sangrando (recupera 1d8 HP por rodada enquanto mantiver contato visual). Apenas um efeito por uso.",
+            "custo": "4 PA",
+            "limite": "Requer sangue presente no campo. 1 efeito por vez."
+          },
+          {
+            "nome": "Retorno Carmesim",
+            "tipo": "Manifestacao",
+            "gatilho": "Quando Dylan e reduzido a 0 HP e nao e finalizado imediatamente",
+            "efeito": "Dylan nao morre. Em vez disso, entra em estado de Nocauteado por 1 rodada e volta com HP igual a 50% do maximo, consumindo o sangue mais proximo disponivel (prioriza quem o feriu). Quem o feriu perde 15% do HP maximo como custo do sangue consumido.",
             "custo": "—",
-            "limite": "Efeito permanente — persiste mesmo apos Aiken nao estar mais presente."
+            "limite": "1x por combate. Se for finalizado (golpe especifico de finalizacao) nao funciona."
           }
         ],
         "relacoes": [
           {
-            "personagem": "Hiro Yamada Bushi",
-            "tipo": "Amor da vida",
-            "desc": "Ensinou Hiro a amar, a se esforcar, a aprender. A ligacao deles e o eixo emocional do arco de Hiro."
+            "personagem": "David",
+            "tipo": "Lealdade absoluta — a unica pessoa que Dylan respeita de verdade",
+            "desc": "Leal a David mas David nao o controla. Dylan faz o que quer. David e o unico que ele respeita de verdade. Afasta todos os outros por escolha propria."
           },
           {
-            "personagem": "Demonio do Assassinato",
-            "tipo": "Habitante interno — nao e aliado nem inimigo",
-            "desc": "O demonio existe nela. Nao conversa com ela, nao a guia. Apenas habita. E acorda quando precisa."
+            "personagem": "Familia Ao Naosu",
+            "tipo": "Tolerado — por David",
+            "desc": "Nao e proximo da familia de David por escolha. Esta presente porque David esta presente."
           }
         ],
-        "arco_aparicao": "Quarto arco — presente e central. Lute contra Hiro para salvar civis. O que aconteceu depois com o cadaver de Aiken e uma das cenas mais pesadas da campanha.",
-        "dicas": "Nao e fragil. Nao e vitima. E alguem que amou completamente e pagou por isso. Tratar Aiken como plot device para o trauma de Hiro diminui quem ela e — ela e uma pessoa inteira, nao um instrumento narrativo.",
-        "spoilers": "A luta de Hiro contra Aiken foi para salvar civis — nao havia outra saida. O cadaver foi esquartejado brutalmente. O peso disso em Hiro e um dos traumas cronologicos listados no perfil dele. Ficha de ameaca de Aiken possuida pelo demonio do assassinato esta no Bestiario."
+        "arco_aparicao": "Presente desde o inicio como protecao historica de David. Aparece quando David precisa de algo que nao quer fazer com as proprias maos.",
+        "dicas": "Referencia Hisoka (HxH). Age por impulso quando o impulso e interessante. Brinca com violencia com prazer genuino. Faz piada no momento errado com consistencia total. Logica interna propria que ninguem mais entende. Alívio comico — mas o humor nao reduz o perigo.",
+        "spoilers": "Origem na Parede da Nevada — a regiao mais pobre e esquecida do Inferno. Viu o pai ser assassinado nas revoltas, matou os assassinos, ganhou as cicatrizes. A afinidade com sangue acordou naquele momento — nao foi escolha, foi consequencia."
+      }
+    },
+    "História Covenant Souls/Arco 2 - Herança Gélida.md": {
+      "isCountable": true,
+      "targetNodeType": "file",
+      "noteCount": 1,
+      "wordCount": 4668,
+      "wordCountTowardGoal": 0,
+      "wordGoal": null,
+      "pageCount": 15.56,
+      "characterCount": 27121,
+      "nonWhitespaceCharacterCount": 22204,
+      "newlineCount": 424,
+      "readingTimeInMinutes": 17.61509433962264,
+      "linkCount": 0,
+      "embedCount": 0,
+      "aliases": null,
+      "createdDate": 1796584170230,
+      "modifiedDate": 1788284960187,
+      "sizeInBytes": 27757,
+      "sessionStart": {
+        "noteCount": 1,
+        "pageCount": 15.56,
+        "wordCount": 4668,
+        "characterCount": 27121,
+        "nonWhitespaceCharacterCount": 22204,
+        "newlineCount": 424
+      }
+    },
+    "História Covenant Souls/Arco 4 - As Engrenagens do Caos.md": {
+      "isCountable": true,
+      "targetNodeType": "file",
+      "noteCount": 1,
+      "wordCount": 12296,
+      "wordCountTowardGoal": 0,
+      "wordGoal": null,
+      "pageCount": 40.986666666666665,
+      "characterCount": 71395,
+      "nonWhitespaceCharacterCount": 58493,
+      "newlineCount": 1149,
+      "readingTimeInMinutes": 46.4,
+      "linkCount": 0,
+      "embedCount": 0,
+      "aliases": null,
+      "createdDate": 1796584170231,
+      "modifiedDate": 1785802274337,
+      "sizeInBytes": 73109,
+      "sessionStart": {
+        "noteCount": 1,
+        "pageCount": 40.986666666666665,
+        "wordCount": 12296,
+        "characterCount": 71395,
+        "nonWhitespaceCharacterCount": 58493,
+        "newlineCount": 1149
+      }
+    },
+    "História Covenant Souls/Arco 3 - O Preço do Coração.md": {
+      "isCountable": true,
+      "targetNodeType": "file",
+      "noteCount": 1,
+      "wordCount": 12914,
+      "wordCountTowardGoal": 0,
+      "wordGoal": null,
+      "pageCount": 43.04666666666667,
+      "characterCount": 75250,
+      "nonWhitespaceCharacterCount": 61718,
+      "newlineCount": 1219,
+      "readingTimeInMinutes": 48.73207547169811,
+      "linkCount": 0,
+      "embedCount": 0,
+      "aliases": null,
+      "createdDate": 1796584170230,
+      "modifiedDate": 1788285541703,
+      "sizeInBytes": 76836,
+      "sessionStart": {
+        "noteCount": 1,
+        "pageCount": 43.04666666666667,
+        "wordCount": 12914,
+        "characterCount": 75250,
+        "nonWhitespaceCharacterCount": 61718,
+        "newlineCount": 1219
+      }
+    },
+    "História Covenant Souls/Arco 1 - A Praga de Kyoto.md": {
+      "isCountable": true,
+      "targetNodeType": "file",
+      "noteCount": 1,
+      "wordCount": 2851,
+      "wordCountTowardGoal": 0,
+      "wordGoal": null,
+      "pageCount": 9.503333333333334,
+      "characterCount": 16738,
+      "nonWhitespaceCharacterCount": 13748,
+      "newlineCount": 221,
+      "readingTimeInMinutes": 10.756716981132076,
+      "linkCount": 0,
+      "embedCount": 0,
+      "aliases": null,
+      "createdDate": 1796584170230,
+      "modifiedDate": 1785636636155,
+      "sizeInBytes": 17177,
+      "sessionStart": {
+        "noteCount": 1,
+        "pageCount": 9.503333333333334,
+        "wordCount": 2851,
+        "characterCount": 16738,
+        "nonWhitespaceCharacterCount": 13748,
+        "newlineCount": 221
+      }
+    },
+    "Fichas de Jogadores/Ficha de Vitor.md": {
+      "isCountable": true,
+      "targetNodeType": "file",
+      "noteCount": 1,
+      "wordCount": 549,
+      "wordCountTowardGoal": 0,
+      "wordGoal": null,
+      "pageCount": 1.83,
+      "characterCount": 20555,
+      "nonWhitespaceCharacterCount": 19669,
+      "newlineCount": 234,
+      "readingTimeInMinutes": 2.0716981132075474,
+      "linkCount": 0,
+      "embedCount": 0,
+      "aliases": null,
+      "createdDate": 1796584170224,
+      "modifiedDate": 1776367033454,
+      "sizeInBytes": 24452,
+      "sessionStart": {
+        "noteCount": 1,
+        "pageCount": 1.83,
+        "wordCount": 549,
+        "characterCount": 20555,
+        "nonWhitespaceCharacterCount": 19669,
+        "newlineCount": 234
+      },
+      "frontmatter": {
+        "nome": "Futashi Jin",
+        "titulo": "O Bebado da Capoeira",
+        "tags": [
+          "personagem",
+          "covenant-souls"
+        ],
+        "raca": "humano",
+        "classe": "lutador",
+        "trilha": "Pé de Aço",
+        "nivel": 1,
+        "xp": 0,
+        "forca": 3,
+        "agilidade": 2,
+        "corpo": 3,
+        "intelecto": 1,
+        "alma": 1,
+        "pa_base": 25,
+        "pa_bonus": 0,
+        "hp_atual": 24,
+        "sta_atual": 8,
+        "pa_atual": 25,
+        "estado": "Normal",
+        "status_alma": "Hibernando",
+        "res_corte": 0,
+        "res_perfuracao": 0,
+        "res_impacto": 0,
+        "res_balistica": 0,
+        "res_almica": 0,
+        "personalidade": null,
+        "backstory": "Jin dava aula de capoeira num galpão alugado em Salvador há onze anos. Não era academia chique — era o tipo de espaço que existe porque alguém acreditou o suficiente para alugar um lugar ruim e transformá-lo em algo que importava. Os alunos eram em maioria crianças do bairro que pagavam o que podiam e às vezes não pagavam nada. Jin cobrava o que dava. Quando não dava, deixava passar. Isso explica parte da dívida. A força sobrenatural que entrou no galpão naquela noite não tinha motivo claro. O que sabe é que havia alunos dentro quando aconteceu, que ele chegou depois, e que o que encontrou ao abrir a porta transformou permanentemente a forma como ele processa imagens. Fugiu para o Japão porque era longe o suficiente e porque havia uma dívida que ficaria mais perigosa que qualquer coisa sobrenatural se ele ficasse. O japonês foi aprendido na necessidade. A capoeira ficou no corpo porque o corpo não esquece o que a cabeça tenta abandonar. Sobreviveu como conseguiu — trabalhos que não perguntavam sobre documentação, lugares para dormir sem contrato, e a cachaça que entrou na categoria de essencial num determinado ponto do caminho. A Vigilância da Segurança o encontrou num estado que Jin descreveria como funcional. Viram o que havia sobrado — alguém que tinha visto o sobrenatural de perto, sobrevivido, e ainda estava de pé mesmo que o de pé fosse relativo. Foi contratado. As ordens chegam, ele cumpre, recebe o suficiente para pagar parte do que deve e manter o nível de cachaça necessário para que os dias sejam navegáveis. O olho morto é de quem já viu o suficiente para saber que pode sempre ficar pior. E a capoeira ainda está lá, nos reflexos e no gingado que aparece quando a situação exige, lembrando a todos que aquele homem de aparência cansada foi, em algum lugar e em algum tempo, algo considerável.",
+        "stacks": [
+          {
+            "nome": "",
+            "atual": 5,
+            "max": 7
+          }
+        ],
+        "capacidades": [
+          {
+            "nome": "Corpo-a-Corpo",
+            "nivel": 1
+          },
+          {
+            "nome": "Agilidade",
+            "nivel": 1
+          },
+          {
+            "nome": "Reflexos",
+            "nivel": 1
+          },
+          {
+            "nome": "Furtividade",
+            "nivel": 0
+          },
+          {
+            "nome": "Pontaria",
+            "nivel": 0
+          },
+          {
+            "nome": "Fortitude",
+            "nivel": 0
+          },
+          {
+            "nome": "Base Corporal",
+            "nivel": 1
+          },
+          {
+            "nome": "Resiliencia",
+            "nivel": 0
+          },
+          {
+            "nome": "Analisar",
+            "nivel": 0
+          },
+          {
+            "nome": "Medicina",
+            "nivel": 0
+          },
+          {
+            "nome": "Sanidade",
+            "nivel": 0
+          },
+          {
+            "nome": "Tecnologia",
+            "nivel": 0
+          },
+          {
+            "nome": "Presenca",
+            "nivel": 0
+          },
+          {
+            "nome": "Energia de Alma",
+            "nivel": 0
+          }
+        ],
+        "trilha_habilidades": [
+          {
+            "nome": "",
+            "desbloqueada": true,
+            "desc": ""
+          }
+        ],
+        "habilidades": [
+          {
+            "nome": "Músculos Reforçados",
+            "tipo": "Passiva",
+            "gatilho": "Nenhum",
+            "efeito": "A cada ponto extra alocado no atributo de força, o dano de golpes físicos aumentam um dado a mais",
+            "custo": "Nenhum",
+            "limite": "Nenhum"
+          },
+          {
+            "nome": "Adrenalina",
+            "tipo": "Fundacional",
+            "gatilho": "Ao entrar em combate com HP abaixo de 50%",
+            "efeito": "+1 dado em todos os testes de ataque por 2 rodadas.",
+            "custo": "Nenhum",
+            "limite": "Uma vez por combate. Não acumula com Limiar Ativo."
+          }
+        ],
+        "equipamentos": [
+          {
+            "nome": "Atadura de Combate",
+            "tipo": "Item",
+            "desc": "Ataduras parcialmente sujas e com gotas de sangue, utilizadas para amenizar calos nas mãos em lutas"
+          },
+          {
+            "nome": "Garrafa de Saquê usada",
+            "tipo": "Miscelâneo",
+            "desc": "Uma garrafa de lacre ja violado e com metade ja vazia, o dono provavelmente ama beber"
+          }
+        ],
+        "notas": ""
+      }
+    },
+    "Fichas de Jogadores/Jogador_Template.md": {
+      "isCountable": true,
+      "targetNodeType": "file",
+      "noteCount": 1,
+      "wordCount": 366,
+      "wordCountTowardGoal": 0,
+      "wordGoal": null,
+      "pageCount": 1.22,
+      "characterCount": 16680,
+      "nonWhitespaceCharacterCount": 15942,
+      "newlineCount": 177,
+      "readingTimeInMinutes": 1.381132075471698,
+      "linkCount": 0,
+      "embedCount": 0,
+      "aliases": null,
+      "createdDate": 1796584170224,
+      "modifiedDate": 1779041204575,
+      "sizeInBytes": 18594,
+      "sessionStart": {
+        "noteCount": 1,
+        "pageCount": 1.22,
+        "wordCount": 366,
+        "characterCount": 16680,
+        "nonWhitespaceCharacterCount": 15942,
+        "newlineCount": 177
+      },
+      "frontmatter": {
+        "nome": "TEMPLATE",
+        "titulo": "TEMPLATE",
+        "tags": [
+          "personagem",
+          "covenant-souls"
+        ],
+        "raca": "humano",
+        "classe": "lutador",
+        "trilha": "Pé de Aço",
+        "nivel": 1,
+        "xp": 0,
+        "forca": 3,
+        "agilidade": 2,
+        "corpo": 3,
+        "intelecto": 1,
+        "alma": 1,
+        "pa_base": 25,
+        "pa_bonus": 0,
+        "hp_atual": 23,
+        "sta_atual": 38,
+        "pa_atual": 25,
+        "estado": "Normal",
+        "status_alma": "Hibernando",
+        "res_corte": 0,
+        "res_perfuracao": 0,
+        "res_impacto": 0,
+        "res_balistica": 0,
+        "res_almica": 0,
+        "personalidade": null,
+        "backstory": null,
+        "stacks": [
+          {
+            "nome": "",
+            "atual": 5,
+            "max": 7
+          }
+        ],
+        "capacidades": [
+          {
+            "nome": "Corpo-a-Corpo",
+            "nivel": 1
+          },
+          {
+            "nome": "Agilidade",
+            "nivel": 1
+          },
+          {
+            "nome": "Reflexos",
+            "nivel": 1
+          },
+          {
+            "nome": "Furtividade",
+            "nivel": 0
+          },
+          {
+            "nome": "Pontaria",
+            "nivel": 0
+          },
+          {
+            "nome": "Fortitude",
+            "nivel": 0
+          },
+          {
+            "nome": "Base Corporal",
+            "nivel": 1
+          },
+          {
+            "nome": "Resiliencia",
+            "nivel": 0
+          },
+          {
+            "nome": "Analisar",
+            "nivel": 0
+          },
+          {
+            "nome": "Medicina",
+            "nivel": 0
+          },
+          {
+            "nome": "Sanidade",
+            "nivel": 0
+          },
+          {
+            "nome": "Tecnologia",
+            "nivel": 0
+          },
+          {
+            "nome": "Presenca",
+            "nivel": 0
+          },
+          {
+            "nome": "Energia de Alma",
+            "nivel": 0
+          }
+        ],
+        "trilha_habilidades": [
+          {
+            "nome": "",
+            "desbloqueada": true,
+            "desc": ""
+          }
+        ],
+        "habilidades": [
+          {
+            "nome": "Músculos Reforçados",
+            "tipo": "Passiva",
+            "gatilho": "Nenhum",
+            "efeito": "A cada ponto extra alocado no atributo de força, o dano de golpes físicos aumentam um dado a mais",
+            "custo": "Nenhum",
+            "limite": "Nenhum"
+          },
+          {
+            "nome": "Adrenalina",
+            "tipo": "Fundacional",
+            "gatilho": "Ao entrar em combate com HP abaixo de 50%",
+            "efeito": "A cada ponto extra alocado no atributo de força, o dano de golpes físicos aumentam um dado a mais",
+            "custo": "+1 dado em todos os testes de ataque por 2 rodadas.",
+            "limite": "Uma vez por combate. Não acumula com Limiar Ativo."
+          }
+        ],
+        "equipamentos": [
+          {
+            "nome": "Atadura de Combate",
+            "tipo": "Item",
+            "desc": "Ataduras parcialmente sujas e com gotas de sangue, utilizadas para amenizar calos nas mãos em lutas"
+          },
+          {
+            "nome": "Garrafa de Saquê usada",
+            "tipo": "Miscelâneo",
+            "desc": "Uma garrafa de lacre ja violado e com metade ja vazia, o dono provavelmente ama beber"
+          }
+        ],
+        "notas": ""
+      }
+    },
+    "Fichas de Jogadores/Ficha de Antoin.md": {
+      "isCountable": true,
+      "targetNodeType": "file",
+      "noteCount": 1,
+      "wordCount": 549,
+      "wordCountTowardGoal": 0,
+      "wordGoal": null,
+      "pageCount": 1.83,
+      "characterCount": 20549,
+      "nonWhitespaceCharacterCount": 19666,
+      "newlineCount": 231,
+      "readingTimeInMinutes": 2.0716981132075474,
+      "linkCount": 0,
+      "embedCount": 0,
+      "aliases": null,
+      "createdDate": 1796584170224,
+      "modifiedDate": 1776207553917,
+      "sizeInBytes": 23882,
+      "sessionStart": {
+        "noteCount": 1,
+        "pageCount": 1.83,
+        "wordCount": 549,
+        "characterCount": 20549,
+        "nonWhitespaceCharacterCount": 19666,
+        "newlineCount": 231
+      },
+      "frontmatter": {
+        "nome": "Kenchi Fukushu",
+        "titulo": "O Combatente Amargurado",
+        "tags": [
+          "personagem",
+          "covenant-souls"
+        ],
+        "raca": "hibrido",
+        "classe": "combatente",
+        "trilha": "combustao",
+        "nivel": 1,
+        "xp": 0,
+        "forca": 2,
+        "agilidade": 2,
+        "corpo": 1,
+        "intelecto": 2,
+        "alma": 3,
+        "pa_base": 25,
+        "pa_bonus": 0,
+        "hp_atual": 20,
+        "sta_atual": 29,
+        "pa_atual": 25,
+        "estado": "Normal",
+        "status_alma": "Hibernando",
+        "res_corte": 0,
+        "res_perfuracao": 0,
+        "res_impacto": 0,
+        "res_balistica": 0,
+        "res_almica": 0,
+        "personalidade": null,
+        "backstory": "Kenchi Fukushi nasceu de algo que não deveria ter acontecido — uma humana e um demônio infiltrado na sociedade, vivendo uma mentira que durou tempo suficiente para produzir uma criança. Quando sua mãe descobriu o que seu pai era, ele desapareceu sem deixar nada além das adagas e do silêncio. O que sobrou foi uma família desestruturada antes mesmo de ter tempo de ser família, uma mãe que o defendeu com o que tinha e fugiu com o que podia, até que pessoas muito poderosas decidiram que ela precisava responder por algo que não era culpa dela. Kenchi não sabe o que aconteceu depois disso. Só sabe que ela não voltou. Cresceu carregando isso — a raiva, a amargura, e um sonho de vingança enraizado fundo demais para ser arrancado por qualquer coisa que a vida jogasse em cima. As adagas do pai ficaram com ele, não por afeto, mas porque eram tudo que havia sobrado e porque um dia iam ser úteis. Esconder o que era funcionou por um tempo. Não durou. A Vigilância da Segurança o encontrou quando o esconderijo acabou e colocou duas opções na mesa — morrer sem concluir nada, ou viver cumprindo ordens. Morrer nunca foi opção. Agora está aqui, recém contratado, com uma espada no cinto e as adagas do pai no lugar de sempre, esperando a próxima ordem e contando os dias para o momento em que a ordem for sua.",
+        "stacks": [
+          {
+            "nome": "",
+            "atual": 0,
+            "max": 5
+          }
+        ],
+        "capacidades": [
+          {
+            "nome": "Corpo-a-Corpo",
+            "nivel": 1
+          },
+          {
+            "nome": "Agilidade",
+            "nivel": 1
+          },
+          {
+            "nome": "Reflexos",
+            "nivel": 1
+          },
+          {
+            "nome": "Furtividade",
+            "nivel": 1
+          },
+          {
+            "nome": "Pontaria",
+            "nivel": 0
+          },
+          {
+            "nome": "Fortitude",
+            "nivel": 0
+          },
+          {
+            "nome": "Base Corporal",
+            "nivel": 0
+          },
+          {
+            "nome": "Resiliencia",
+            "nivel": 0
+          },
+          {
+            "nome": "Analisar",
+            "nivel": 0
+          },
+          {
+            "nome": "Medicina",
+            "nivel": 0
+          },
+          {
+            "nome": "Sanidade",
+            "nivel": 0
+          },
+          {
+            "nome": "Tecnologia",
+            "nivel": 0
+          },
+          {
+            "nome": "Presenca",
+            "nivel": 0
+          },
+          {
+            "nome": "Energia de Alma",
+            "nivel": 1
+          }
+        ],
+        "trilha_habilidades": [
+          {
+            "nome": "",
+            "desbloqueada": true,
+            "desc": ""
+          }
+        ],
+        "habilidades": [
+          {
+            "nome": "Instinto de Sobrevivência",
+            "tipo": "Fundacional",
+            "gatilho": "Ao entrar em estado de Derrubado",
+            "efeito": "O personagem resiste ao colapso por mais 1 rodada — age normalmente antes de cair. Ao fim da rodada extra, entra em Derrubado normalmente.",
+            "custo": "5 PA",
+            "limite": "Uma vez por combate. Não pode ser usado se o personagem já usou Instinto de Sobrevivência nesta sessão."
+          }
+        ],
+        "equipamentos": [
+          {
+            "nome": "Espada Medieval",
+            "tipo": "Arma Branca",
+            "desc": "Uma arma média de peso razoavel, bastante utilizada em tempos antigos, hoje em dia poucos tem..."
+          },
+          {
+            "nome": "Adagas com Gravura",
+            "tipo": "Arma Branca",
+            "desc": "Adagas com gravuras de dragão nas lâminas, deixadas por um antigo demônio que não se importava com o proprio passado"
+          }
+        ],
+        "notas": ""
+      }
+    },
+    "graph.json": {
+      "isCountable": false,
+      "targetNodeType": "file",
+      "noteCount": 0,
+      "wordCount": 0,
+      "wordCountTowardGoal": 0,
+      "wordGoal": 0,
+      "pageCount": 0,
+      "characterCount": 0,
+      "nonWhitespaceCharacterCount": 0,
+      "newlineCount": 0,
+      "readingTimeInMinutes": 0,
+      "linkCount": 0,
+      "embedCount": 0,
+      "aliases": [],
+      "createdDate": 1796598764566,
+      "modifiedDate": 1796598764566,
+      "sizeInBytes": 639,
+      "sessionStart": {
+        "noteCount": 0,
+        "pageCount": 0,
+        "wordCount": 0,
+        "characterCount": 0,
+        "nonWhitespaceCharacterCount": 0,
+        "newlineCount": 0
       }
     },
     "core-plugins.json": {
@@ -3556,31 +3556,58 @@
         "newlineCount": 0
       }
     },
-    "Anotações Gerais/Atualizar_XP_Em_Massa.md": {
+    "Anotações Gerais/Arco 4 - Parte 1.md": {
       "isCountable": true,
       "targetNodeType": "file",
       "noteCount": 1,
-      "wordCount": 127,
+      "wordCount": 14016,
       "wordCountTowardGoal": 0,
       "wordGoal": null,
-      "pageCount": 0.42333333333333334,
-      "characterCount": 1563,
-      "nonWhitespaceCharacterCount": 1297,
-      "newlineCount": 51,
-      "readingTimeInMinutes": 0.47924528301886793,
+      "pageCount": 46.72,
+      "characterCount": 80710,
+      "nonWhitespaceCharacterCount": 66638,
+      "newlineCount": 121,
+      "readingTimeInMinutes": 52.89056603773585,
       "linkCount": 0,
       "embedCount": 0,
       "aliases": null,
-      "createdDate": 1796584170222,
-      "modifiedDate": 1773420958007,
-      "sizeInBytes": 1579,
+      "createdDate": 1796584170219,
+      "modifiedDate": 1785640098411,
+      "sizeInBytes": 82087,
       "sessionStart": {
         "noteCount": 1,
-        "pageCount": 0.42333333333333334,
-        "wordCount": 127,
-        "characterCount": 1563,
-        "nonWhitespaceCharacterCount": 1297,
-        "newlineCount": 51
+        "pageCount": 46.72,
+        "wordCount": 14016,
+        "characterCount": 80710,
+        "nonWhitespaceCharacterCount": 66638,
+        "newlineCount": 121
+      }
+    },
+    "Anotações Gerais/Painel_da_Campanha.md": {
+      "isCountable": true,
+      "targetNodeType": "file",
+      "noteCount": 1,
+      "wordCount": 217,
+      "wordCountTowardGoal": 0,
+      "wordGoal": null,
+      "pageCount": 0.7233333333333334,
+      "characterCount": 1758,
+      "nonWhitespaceCharacterCount": 1384,
+      "newlineCount": 93,
+      "readingTimeInMinutes": 0.8188679245283019,
+      "linkCount": 0,
+      "embedCount": 0,
+      "aliases": null,
+      "createdDate": 1796584170223,
+      "modifiedDate": 1773420951919,
+      "sizeInBytes": 1787,
+      "sessionStart": {
+        "noteCount": 1,
+        "pageCount": 0.7233333333333334,
+        "wordCount": 217,
+        "characterCount": 1758,
+        "nonWhitespaceCharacterCount": 1384,
+        "newlineCount": 93
       }
     },
     "Anotações Gerais/Sem título.md": {
@@ -3637,33 +3664,6 @@
         "newlineCount": 74
       }
     },
-    "Anotações Gerais/Painel_da_Campanha.md": {
-      "isCountable": true,
-      "targetNodeType": "file",
-      "noteCount": 1,
-      "wordCount": 217,
-      "wordCountTowardGoal": 0,
-      "wordGoal": null,
-      "pageCount": 0.7233333333333334,
-      "characterCount": 1758,
-      "nonWhitespaceCharacterCount": 1384,
-      "newlineCount": 93,
-      "readingTimeInMinutes": 0.8188679245283019,
-      "linkCount": 0,
-      "embedCount": 0,
-      "aliases": null,
-      "createdDate": 1796584170223,
-      "modifiedDate": 1773420951919,
-      "sizeInBytes": 1787,
-      "sessionStart": {
-        "noteCount": 1,
-        "pageCount": 0.7233333333333334,
-        "wordCount": 217,
-        "characterCount": 1758,
-        "nonWhitespaceCharacterCount": 1384,
-        "newlineCount": 93
-      }
-    },
     "Anotações Gerais/COMANDO_ANALISE_ARCOS.md": {
       "isCountable": true,
       "targetNodeType": "file",
@@ -3691,6 +3691,33 @@
         "newlineCount": 90
       }
     },
+    "Anotações Gerais/Atualizar_XP_Em_Massa.md": {
+      "isCountable": true,
+      "targetNodeType": "file",
+      "noteCount": 1,
+      "wordCount": 127,
+      "wordCountTowardGoal": 0,
+      "wordGoal": null,
+      "pageCount": 0.42333333333333334,
+      "characterCount": 1563,
+      "nonWhitespaceCharacterCount": 1297,
+      "newlineCount": 51,
+      "readingTimeInMinutes": 0.47924528301886793,
+      "linkCount": 0,
+      "embedCount": 0,
+      "aliases": null,
+      "createdDate": 1796584170222,
+      "modifiedDate": 1773420958007,
+      "sizeInBytes": 1579,
+      "sessionStart": {
+        "noteCount": 1,
+        "pageCount": 0.42333333333333334,
+        "wordCount": 127,
+        "characterCount": 1563,
+        "nonWhitespaceCharacterCount": 1297,
+        "newlineCount": 51
+      }
+    },
     "Anotações Gerais/Arco 4 - Parte 2.md": {
       "isCountable": true,
       "targetNodeType": "file",
@@ -3716,6 +3743,33 @@
         "characterCount": 53160,
         "nonWhitespaceCharacterCount": 43912,
         "newlineCount": 28
+      }
+    },
+    "Anotações Gerais/Arcos.md": {
+      "isCountable": true,
+      "targetNodeType": "file",
+      "noteCount": 1,
+      "wordCount": 12315,
+      "wordCountTowardGoal": 0,
+      "wordGoal": null,
+      "pageCount": 41.05,
+      "characterCount": 70258,
+      "nonWhitespaceCharacterCount": 57902,
+      "newlineCount": 145,
+      "readingTimeInMinutes": 46.471698113207545,
+      "linkCount": 0,
+      "embedCount": 0,
+      "aliases": null,
+      "createdDate": 1796584170221,
+      "modifiedDate": 1779134234990,
+      "sizeInBytes": 71457,
+      "sessionStart": {
+        "noteCount": 1,
+        "pageCount": 41.05,
+        "wordCount": 12315,
+        "characterCount": 70258,
+        "nonWhitespaceCharacterCount": 57902,
+        "newlineCount": 145
       }
     },
     "Anotações Gerais/Arco_03_-_O_Preco_do_Coracao_Expandido.md": {
@@ -3795,60 +3849,6 @@
           "Arco 2",
           "Arco 4"
         ]
-      }
-    },
-    "Anotações Gerais/Arcos.md": {
-      "isCountable": true,
-      "targetNodeType": "file",
-      "noteCount": 1,
-      "wordCount": 12315,
-      "wordCountTowardGoal": 0,
-      "wordGoal": null,
-      "pageCount": 41.05,
-      "characterCount": 70258,
-      "nonWhitespaceCharacterCount": 57902,
-      "newlineCount": 145,
-      "readingTimeInMinutes": 46.471698113207545,
-      "linkCount": 0,
-      "embedCount": 0,
-      "aliases": null,
-      "createdDate": 1796584170221,
-      "modifiedDate": 1779134234990,
-      "sizeInBytes": 71457,
-      "sessionStart": {
-        "noteCount": 1,
-        "pageCount": 41.05,
-        "wordCount": 12315,
-        "characterCount": 70258,
-        "nonWhitespaceCharacterCount": 57902,
-        "newlineCount": 145
-      }
-    },
-    "Anotações Gerais/Arco 4 - Parte 1.md": {
-      "isCountable": true,
-      "targetNodeType": "file",
-      "noteCount": 1,
-      "wordCount": 14016,
-      "wordCountTowardGoal": 0,
-      "wordGoal": null,
-      "pageCount": 46.72,
-      "characterCount": 80710,
-      "nonWhitespaceCharacterCount": 66638,
-      "newlineCount": 121,
-      "readingTimeInMinutes": 52.89056603773585,
-      "linkCount": 0,
-      "embedCount": 0,
-      "aliases": null,
-      "createdDate": 1796584170219,
-      "modifiedDate": 1785640098411,
-      "sizeInBytes": 82087,
-      "sessionStart": {
-        "noteCount": 1,
-        "pageCount": 46.72,
-        "wordCount": 14016,
-        "characterCount": 80710,
-        "nonWhitespaceCharacterCount": 66638,
-        "newlineCount": 121
       }
     }
   }
